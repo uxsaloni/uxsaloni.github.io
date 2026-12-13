@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes · Saloni Agrawal</title>
+  <meta name="description" content="Living notes from Saloni&#x27;s thoughts. Small, unfinished thoughts about philosophy, life and movies.">
+  <meta name="author" content="Saloni Agrawal">
+  <meta name="theme-color" content="#EFECE6">
+  <link rel="canonical" href="https://uxsaloni.github.io/notes.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saloni Agrawal">
+  <meta property="og:title" content="Notes · Saloni Agrawal">
+  <meta property="og:description" content="Living notes from Saloni&#x27;s thoughts. Small, unfinished thoughts about philosophy, life and movies.">
+  <meta property="og:url" content="https://uxsaloni.github.io/notes.html">
+  <meta property="og:image" content="https://uxsaloni.github.io/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Saloni Agrawal, UI/UX Designer: I make complex things feel warm and simple.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Notes · Saloni Agrawal">
+  <meta name="twitter:description" content="Living notes from Saloni&#x27;s thoughts. Small, unfinished thoughts about philosophy, life and movies.">
+  <meta name="twitter:image" content="https://uxsaloni.github.io/assets/og-image.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a href="index.html" class="logo" aria-label="Saloni Agrawal, home">
+        <span class="logo-name">Saloni Agrawal</span>
+      </a>
+      <div class="nav-right">
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#work">Work</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="shelf shelf-current">
+              <button class="shelf-btn" aria-expanded="false" aria-controls="shelf-menu">Shelf <span class="chev" aria-hidden="true">▾</span></button>
+              <div class="shelf-menu" id="shelf-menu">
+                <a href="figjam.html">FigJam</a>
+                <a href="bookmarks.html">Bookmarks</a>
+                <a href="notes.html" aria-current="page">Notes</a>
+                <a href="series.html">Series</a>
+                <a href="movies.html">Movies</a>
+              </div>
+            </li>
+            <li class="sep" aria-hidden="true"></li>
+            <li><a href="https://drive.google.com/file/d/1QYzkHcyzvQpgTW3pFAuO6JiXIlmEHwbt/view?usp=drive_link" target="_blank" rel="noopener">Resume ↗</a></li>
+          </ul>
+        </nav>
+        <button class="psst" id="psst" aria-haspopup="dialog">
+          <span>Psst</span>
+          <span class="eyes" aria-hidden="true"><span class="eye"><i></i></span><span class="eye"><i></i></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <div class="page-head">
+        <h1>Notes<span class="note" style="font-size:.3em;margin-left:12px">✍️</span></h1>
+        <p>Living notes from my thoughts. Small, unfinished thoughts about philosophy, life and movies.</p>
+      </div>
+      <p class="sample-note note" id="sample-note" hidden>(the Design note is a placeholder — more of my real writing is coming soon!)</p>
+      <div class="chips-filter" id="note-filters" role="group" aria-label="Filter notes by topic"></div>
+      <div class="notes-grid" id="notes"></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span class="year"></span> Saloni Agrawal · made with warmth (and chai)</span>
+      <a href="mailto:saloniagrawal601@gmail.com">saloniagrawal601@gmail.com</a>
+    </div>
+  </footer>
+  <script src="data/notes.js"></script>
+  <script src="pages.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
