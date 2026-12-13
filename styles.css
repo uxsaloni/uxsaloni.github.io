@@ -824,3 +824,6 @@ body { letter-spacing: -.014em; }
   .film > :not(.thumb), .bm > :not(.thumb) { grid-column: 2; width: auto !important; }
   .film .rule, .bm .rule, .film .go { display: none; }
 }
+
+/* the page can't be scrolled underneath the "HI, I'M SALONI" intro */
+body.intro-on { overflow: hidden; touch-action: none; }

@@ -43,6 +43,19 @@ const SLIDES = !!document.getElementById('hi') && !reduced
   && window.matchMedia('(min-width: 900px) and (min-height: 560px) and (hover: hover)').matches;
 if (SLIDES) document.body.classList.add('slides');
 
+// The home page always opens at the top ("hello"), even after a reload or from a link ending in #work
+if (document.getElementById('hi')) {
+  // keep #work / #hi only when coming from one of my own pages (e.g. "Work" in the menu on About)
+  let fromMySite = false;
+  try { fromMySite = !!document.referrer && new URL(document.referrer).host === location.host; } catch (e) {}
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (location.hash && !fromMySite) history.replaceState(null, '', location.pathname + location.search);
+  if (!location.hash) {
+    window.scrollTo(0, 0);
+    window.addEventListener('pageshow', () => window.scrollTo(0, 0));
+  }
+}
+
 // Nav background on scroll
 const nav = $('#nav');
 if (nav) {
@@ -62,7 +75,7 @@ document.addEventListener('click', (e) => {
   if (SLIDES && window.slideGo) { window.slideGo(id); return; }
   const y = id === 'top' ? 0 : target.getBoundingClientRect().top + window.scrollY;
   window.scrollTo({ top: y, behavior: reduced ? 'auto' : 'smooth' });
-  history.replaceState(null, '', '#' + id);
+  if (!document.getElementById('hi')) history.replaceState(null, '', '#' + id);
 });
 
 // Reveal on scroll
@@ -541,7 +554,7 @@ if (SLIDES) {
 
   const setDots = () => {
     dots.forEach((a) => a.classList.toggle('active', a.dataset.for === order[cur]));
-    history.replaceState(null, '', cur ? '#' + order[cur] : location.pathname);
+    /* address bar stays clean so a copied link always opens on hello */
   };
 
   const enter = (i, from) => {
