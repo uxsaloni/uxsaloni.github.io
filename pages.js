@@ -1,3 +1,4 @@
+const TOUCH = window.matchMedia('(hover: none)').matches;
 /* Builds the Films log and the Notes wall from the files in /data */
 
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -57,6 +58,7 @@ if (logEl && window.LOG) {
       <ul class="film-list">
         ${items.map((f) => `
           <li data-genres="${esc((f.genres || []).join('|'))}"><a class="film" href="${esc(f.url)}" target="_blank" rel="noopener" data-poster="${esc(f.poster || '')}" data-title="${esc(f.title)}">
+            ${TOUCH && f.poster ? `<img class="thumb" src="${esc(f.poster)}" alt="" loading="lazy" decoding="async">` : ''}
             <span class="ttl">${esc(f.title)}</span>
             ${f.year ? `<span class="yr">${f.year}</span>` : ''}
             <span class="g">${(f.genres || []).map(esc).join(' · ')}</span>
@@ -99,6 +101,7 @@ if (bmEl && window.BOOKMARKS) {
   const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } };
   bmEl.innerHTML = items.map((b) => `
     <li data-tags="${esc(b.tags.join(' '))}"><a class="bm" href="${esc(b.url)}" target="_blank" rel="noopener" data-image="${esc(b.image)}" data-title="${esc(b.title)}" data-host="${esc(host(b.url))}">
+      ${TOUCH && b.image ? `<img class="thumb" src="${esc(b.image)}" alt="" loading="lazy" decoding="async">` : ''}
       <span class="ttl">${esc(b.title)}</span>
       <span class="bm-tags">${b.tags.map((t) => `#${esc(t)}`).join(' ')}</span>
       <span class="rule" aria-hidden="true"></span>
