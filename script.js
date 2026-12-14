@@ -532,7 +532,7 @@ if (SLIDES) {
   const PIECES = {
     top: '.stage > .nc, .stage > .doodle, .hello-cta',
     work: '.wk, .wk-more',
-    hi: '.hi-copy, .receipt-stage, .hi-foot',
+    hi: '.hi-copy, .hi-art, .hi-foot',
   };
   const dots = $$('.dots a');
   let cur = Math.max(0, order.indexOf(location.hash.slice(1)));

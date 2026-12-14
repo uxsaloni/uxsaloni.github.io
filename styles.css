@@ -842,3 +842,10 @@ body.intro-on { overflow: hidden; touch-action: none; }
 body.slides .hi { padding-top: clamp(80px, 10vh, 110px); }
 body.slides .hi-copy p { margin-bottom: 12px; }
 body.slides .credits { margin-top: 22px; padding: 16px 20px; }
+
+/* ---------- Say hi: Tamasha cut-out ---------- */
+.hi-art { margin: 0; justify-self: center; width: 100%; max-width: 420px; }
+.hi-art img { display: block; width: 100%; height: auto; rotate: 2deg; transition: rotate .6s var(--spring), scale .6s var(--spring); filter: drop-shadow(0 14px 22px rgba(90,60,20,.16)); }
+.hi-art:hover img { rotate: 0deg; scale: 1.02; }
+body.slides .hi-art { max-width: min(420px, calc((100svh - 230px) * .86)); }
+@media (max-width: 820px) { .hi-art { max-width: 340px; margin-top: 10px; } }
