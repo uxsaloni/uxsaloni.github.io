@@ -827,3 +827,18 @@ body { letter-spacing: -.014em; }
 
 /* the page can't be scrolled underneath the "HI, I'M SALONI" intro */
 body.intro-on { overflow: hidden; touch-action: none; }
+
+/* ---------- Say hi copy + credits ---------- */
+.hi-copy h2 { font-size: clamp(44px, 5.6vw, 76px); margin-bottom: 10px; }
+.hi-eyebrow { font-size: 13px !important; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 14px !important; }
+.hi-copy .hi-lede { font-family: var(--font-display); font-style: italic; color: var(--ink-soft); margin-bottom: 18px; }
+.hi-copy .hi-write { font-weight: 600; margin: 0 0 8px; }
+.credits { margin-top: 34px; padding: 22px 24px; background: var(--paper); border-radius: 18px; box-shadow: 0 10px 30px -18px rgba(60,40,20,.35); max-width: 520px; }
+.credits p { font-size: 15px !important; line-height: 1.55; margin: 0 0 8px !important; }
+.credits strong { color: var(--accent); font-weight: 600; }
+.credits blockquote { margin: 4px 0 12px; font-family: var(--font-display); font-style: italic; font-size: 16px; line-height: 1.5; text-indent: -.45em; }
+.credits .credits-end { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin: 0 !important; }
+.credits .credits-end span { color: var(--accent); }
+body.slides .hi { padding-top: clamp(80px, 10vh, 110px); }
+body.slides .hi-copy p { margin-bottom: 12px; }
+body.slides .credits { margin-top: 22px; padding: 16px 20px; }
