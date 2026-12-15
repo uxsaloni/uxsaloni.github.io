@@ -292,16 +292,6 @@ window.LOG = [
   "poster": "assets/posters/tv-the-ba-ds-of-bollywood.jpg"
  },
  {
-  "title": "The Boys",
-  "year": 2019,
-  "genres": [
-   "Action",
-   "Fantasy"
-  ],
-  "url": "https://letterboxd.com/search/The%20Boys/",
-  "poster": "assets/posters/tv-the-boys.jpg"
- },
- {
   "title": "The Crown",
   "year": 2016,
   "genres": [
