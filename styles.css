@@ -1043,3 +1043,11 @@ body.slides .hi-foot { padding-right: 150px; }
   .jx-body { padding: 12px 14px 14px 28px; }
 }
 @media (prefers-reduced-motion: reduce) { .jx-body { animation: none; } }
+
+/* journey + playlist share one row height; the playlist scrolls inside like Spotify */
+@media (min-width: 961px) {
+  .ab-journey, .sp { align-self: stretch; }
+  .sp { contain: size; min-height: 520px; }
+  .sp-table { flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: rgba(253,252,250,.25) transparent; }
+  .sp-th { position: sticky; top: 0; background: var(--ink); z-index: 1; }
+}
