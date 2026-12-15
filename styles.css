@@ -1051,3 +1051,40 @@ body.slides .hi-foot { padding-right: 150px; }
   .sp-table { flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: rgba(253,252,250,.25) transparent; }
   .sp-th { position: sticky; top: 0; background: var(--ink); z-index: 1; }
 }
+
+/* =========================================================
+   ABOUT v3: hello + flip stack (like Rebecca's), journey + tools
+   ========================================================= */
+.ab-wrap { display: grid; gap: clamp(60px, 8vw, 110px); }
+.ab-head2 { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+.ab-hello h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(40px, 4.4vw, 64px); line-height: 1.02; letter-spacing: -.03em; margin: 0 0 14px; }
+.ab-hello .ab-sub { font-size: 17px; font-weight: 600; margin: 0 0 16px; }
+.ab-hello > p:not(.ab-sub) { font-size: 15px; line-height: 1.6; color: var(--ink-soft); margin: 0 0 12px; max-width: 560px; }
+.ab-pillars { margin: 22px 0 26px; padding: 0; border-top: 1px solid var(--line); max-width: 560px; }
+.ab-pillars > div { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 16px; align-items: baseline; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.ab-pillars dt { font-size: 13px; color: var(--ink-soft); }
+.ab-pillars dd { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.4; }
+.ab-side { justify-self: end; width: min(100%, 360px); display: flex; flex-direction: column; align-items: center; gap: 26px; }
+.ab-stack { position: relative; width: 100%; aspect-ratio: 360 / 488; touch-action: pan-y; }
+.fl-card { --x: 0px; --y: 0px; --r: 0deg; position: absolute; inset: 0; display: flex; flex-direction: column; padding: 12px 12px 0; border: 0; background: var(--paper); box-shadow: 0 10px 24px rgba(40,38,34,.1); cursor: none; transform: translate(var(--x), var(--y)) rotate(var(--r)); transition: transform .55s cubic-bezier(.2,.8,.2,1), box-shadow .3s; user-select: none; -webkit-user-select: none; font: inherit; color: inherit; text-align: left; }
+.fl-card::before { content: ""; position: absolute; left: 50%; top: -11px; width: 92px; height: 22px; transform: translateX(-50%) rotate(-3deg); background: rgba(255,255,255,.6); box-shadow: 0 1px 2px rgba(40,38,34,.08); }
+.fl-card img, .fl-card .ab-ph { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 35%; pointer-events: none; }
+.fl-card .ab-ph { background: var(--ph); display: grid; place-items: center; font-size: 13px; color: rgba(40,38,34,.6); }
+.fl-card .sig { display: block; margin: 14px 0 0 3px; font-size: 13px; font-weight: 500; letter-spacing: -.01em; line-height: 1; }
+.fl-card.top:hover { box-shadow: 0 2px 4px rgba(40,38,34,.06), 0 22px 40px -12px rgba(40,38,34,.32); }
+.fl-card.dragging { transition: none; cursor: none; }
+.fl-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.ab-count { font-size: 12px; color: var(--ink-soft); margin: 0; }
+.flip-cursor { position: fixed; left: 0; top: 0; z-index: 90; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; background: var(--yellow); color: var(--ink); display: grid; place-items: center; font-size: 12px; font-weight: 600; pointer-events: none; scale: 0; transition: scale .3s var(--spring); }
+.flip-cursor.show { scale: 1; }
+.flip-cursor.down { scale: .85; }
+.ab-row2 { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.ab-row2 .ab-journey, .ab-row2 .ab-tools { grid-column: auto; grid-row: auto; }
+@media (max-width: 900px) {
+  .ab-head2, .ab-row2 { grid-template-columns: 1fr; }
+  .ab-side { justify-self: center; width: min(100%, 320px); }
+  .fl-card { cursor: grab; }
+}
+@media (hover: none) { .fl-card { cursor: grab; } }
+@media (prefers-reduced-motion: reduce) { .fl-card { transition: none; } }
+.ab-hello h1 { font-size: clamp(36px, 3.5vw, 52px); }

@@ -864,3 +864,69 @@ setPan();
   document.addEventListener('radio:change', sync);
   sync();
 })();
+
+/* ---------- About: flip-through photo stack ---------- */
+(() => {
+  const stack = document.getElementById('ab-stack');
+  if (!stack) return;
+  const cards = [...stack.querySelectorAll('.fl-card')];
+  const counter = document.getElementById('ab-n');
+  let order = cards.map((_, i) => i); // order[0] is on top
+  const POSE = [{ x: 0, y: 0, r: -2 }, { x: 16, y: 8, r: 4 }, { x: -14, y: 10, r: -5 }, { x: 10, y: 14, r: 3 }];
+  const layout = () => {
+    order.forEach((ci, pos) => {
+      const c = cards[ci], p = POSE[Math.min(pos, POSE.length - 1)];
+      c.style.setProperty('--x', p.x + 'px'); c.style.setProperty('--y', p.y + 'px'); c.style.setProperty('--r', p.r + 'deg');
+      c.style.zIndex = cards.length - pos;
+      c.classList.toggle('top', pos === 0);
+      c.tabIndex = pos === 0 ? 0 : -1;
+      c.setAttribute('aria-hidden', pos === 0 ? 'false' : 'true');
+    });
+    counter.textContent = `${order[0] + 1} / ${cards.length}`;
+  };
+  // the top photo flies off to one side, then tucks in at the back
+  const flip = (dir = 1) => {
+    const c = cards[order[0]];
+    c.style.setProperty('--x', `${dir * 115}%`); c.style.setProperty('--y', '-4%'); c.style.setProperty('--r', `${dir * 16}deg`);
+    setTimeout(() => { order.push(order.shift()); c.style.zIndex = 0; layout(); }, 260);
+  };
+  layout();
+
+  // yellow "Flip" cursor
+  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const cur = document.createElement('div');
+  cur.className = 'flip-cursor'; cur.setAttribute('aria-hidden', 'true'); cur.textContent = 'Flip';
+  if (fine) document.body.appendChild(cur);
+  const move = (e) => { cur.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`; };
+
+  let drag = null;
+  stack.addEventListener('pointerenter', (e) => { move(e); cur.classList.add('show'); });
+  stack.addEventListener('pointerleave', () => cur.classList.remove('show', 'down'));
+  stack.addEventListener('pointerdown', (e) => {
+    const c = e.target.closest('.fl-card');
+    if (!c || !c.classList.contains('top')) return;
+    drag = { c, x0: e.clientX, y0: e.clientY, dx: 0, dy: 0 };
+    c.classList.add('dragging'); c.setPointerCapture(e.pointerId);
+    cur.classList.add('down');
+  });
+  addEventListener('pointermove', (e) => {
+    move(e);
+    if (!drag) return;
+    drag.dx = e.clientX - drag.x0; drag.dy = e.clientY - drag.y0;
+    drag.c.style.setProperty('--x', drag.dx + 'px'); drag.c.style.setProperty('--y', drag.dy * 0.4 + 'px'); drag.c.style.setProperty('--r', (-2 + drag.dx / 14) + 'deg');
+  });
+  const end = () => {
+    if (!drag) return;
+    const { c, dx, dy } = drag; drag = null;
+    c.classList.remove('dragging'); cur.classList.remove('down');
+    if (Math.abs(dx) > 70) flip(Math.sign(dx));
+    else if (Math.abs(dx) < 6 && Math.abs(dy) < 6) flip(1); // a click
+    else layout(); // not far enough: spring back
+  };
+  addEventListener('pointerup', end);
+  addEventListener('pointercancel', end);
+  stack.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowRight') { e.preventDefault(); flip(1); requestAnimationFrame(() => cards[order[0]].focus()); }
+  });
+  stack.addEventListener('click', (e) => e.preventDefault());
+})();

@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Inter:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=202612151531">
+  <link rel="stylesheet" href="styles.css?v=202612151536">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -65,34 +65,34 @@
 
   <main id="main">
     <section class="section ab" style="padding-top:140px">
-      <div class="wrap ab-grid">
-
-        <div class="ab-intro reveal">
-          <h1 class="ab-eyebrow">About me</h1>
-          <div class="about-text">
+      <div class="wrap ab-wrap">
+        <div class="ab-head2">
+          <div class="ab-hello reveal">
+            <h1>Hi! I'm Saloni Agrawal</h1>
+            <p class="ab-sub">I make complex things feel warm &amp; simple.</p>
             <p>I started designing in Jaipur, co-founding a design agency while still in college, which taught me to own things end to end, from the first sketch to the final pixel.</p>
             <p>Since then I've been the founding designer at a fintech startup, built design systems from scratch, and now work on healthcare and governance products at Goldenflitch. My favourite problems are the complicated ones, the ones where a little clarity changes how people feel.</p>
             <p>I believe good design should feel like a warm conversation: honest, clear, and never cold. (Which is also why you'll never catch me in grey.)</p>
+            <dl class="ab-pillars">
+              <div><dt>my background</dt><dd>From co-founding a design agency to founding designer at a fintech startup.</dd></div>
+              <div><dt>my approach</dt><dd>Research first, clarity always, warmth in every detail.</dd></div>
+              <div><dt>my passion</dt><dd>Untangling complex systems in healthcare, fintech &amp; governance.</dd></div>
+            </dl>
+            <a class="btn btn-primary" href="https://drive.google.com/file/d/1QYzkHcyzvQpgTW3pFAuO6JiXIlmEHwbt/view?usp=drive_link" target="_blank" rel="noopener">Download Resume <span class="arrow">↗</span></a>
+          </div>
+
+          <div class="ab-side reveal">
+            <!-- ✏️ the flip stack: each card = one photo + its caption -->
+            <div class="ab-stack" id="ab-stack" aria-label="Photos of me. Click or drag the top photo to flip to the next one.">
+              <button class="fl-card" type="button"><img src="assets/saloni.jpg" alt="Saloni smiling, chin resting on her hands" draggable="false"><span class="sig">chai lover</span></button>
+              <button class="fl-card ph" type="button" style="--ph:var(--lilac)"><span class="ab-ph">photo coming soon</span><span class="sig">movie buff</span></button>
+              <button class="fl-card ph" type="button" style="--ph:var(--mint)"><span class="ab-ph">photo coming soon</span><span class="sig">home chef</span></button>
+            </div>
+            <p class="ab-count" aria-live="polite"><span id="ab-n">1 / 3</span> · click or drag to flip →</p>
           </div>
         </div>
 
-        <div class="ab-card ab-tools reveal">
-          <div class="ab-head"><span>Tools I use</span><span>9 tools</span></div>
-          <ul class="tool-grid">
-              <li><img src="assets/tools/figma.svg" alt="" width="34" height="34"><b>Figma</b></li>
-              <li><img src="assets/tools/figma.svg" alt="" width="34" height="34"><b>FigJam</b></li>
-              <li><img src="assets/tools/miro.svg" alt="" width="34" height="34"><b>Miro</b></li>
-              <li><img src="assets/tools/notion.svg" alt="" width="34" height="34"><b>Notion</b></li>
-              <li><span class="mono" style="background:#001E36;color:#31A8FF">Ps</span><b>Photoshop</b></li>
-              <li><span class="mono" style="background:#330000;color:#FF9A00">Ai</span><b>Illustrator</b></li>
-              <li><span class="mono" style="background:#282724;color:#FDFCFA">Mj</span><b>Midjourney</b></li>
-              <li><img src="assets/tools/clarity.png" alt="" width="34" height="34"><b>Microsoft Clarity</b></li>
-              <li><img src="assets/tools/claude.svg" alt="" width="34" height="34"><b>Claude Code</b></li>
-          </ul>
-        </div>
-
-        <div class="ab-card sp reveal" id="playlist" aria-label="My playlist"></div>
-
+        <div class="ab-row2">
         <div class="ab-card ab-journey reveal">
           <div class="ab-head"><span>The journey so far</span></div>
           <div class="jx-list">
@@ -166,6 +166,30 @@
             </details>
           </div>
         </div>
+        <div class="ab-card ab-tools reveal">
+          <div class="ab-head"><span>Tools I use</span><span>9 tools</span></div>
+          <ul class="tool-grid">
+              <li><img src="assets/tools/figma.svg" alt="" width="34" height="34"><b>Figma</b></li>
+              <li><img src="assets/tools/figma.svg" alt="" width="34" height="34"><b>FigJam</b></li>
+              <li><img src="assets/tools/miro.svg" alt="" width="34" height="34"><b>Miro</b></li>
+              <li><img src="assets/tools/notion.svg" alt="" width="34" height="34"><b>Notion</b></li>
+              <li><span class="mono" style="background:#001E36;color:#31A8FF">Ps</span><b>Photoshop</b></li>
+              <li><span class="mono" style="background:#330000;color:#FF9A00">Ai</span><b>Illustrator</b></li>
+              <li><span class="mono" style="background:#282724;color:#FDFCFA">Mj</span><b>Midjourney</b></li>
+              <li><img src="assets/tools/clarity.png" alt="" width="34" height="34"><b>Microsoft Clarity</b></li>
+              <li><img src="assets/tools/claude.svg" alt="" width="34" height="34"><b>Claude Code</b></li>
+          </ul>
+        </div>
+        </div>
+
+
+
+
+
+
+
+
+
 
       </div>
     </section>
@@ -178,7 +202,6 @@
     </div>
   </footer>
 
-  <script src="data/playlist.js?v=202612151531"></script>
-  <script src="script.js?v=202612151531"></script>
+  <script src="script.js?v=202612151536"></script>
 </body>
 </html>
