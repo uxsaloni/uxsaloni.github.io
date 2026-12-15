@@ -1673,6 +1673,16 @@ window.LOG = [
   "poster": "assets/posters/the-lunchbox.jpg"
  },
  {
+  "title": "Karwaan",
+  "year": 2018,
+  "genres": [
+   "Comedy",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/karwaan/",
+  "poster": "assets/posters/karwaan.jpg"
+ },
+ {
   "title": "Slumdog Millionaire",
   "year": 2008,
   "genres": [
