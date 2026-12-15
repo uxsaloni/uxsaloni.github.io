@@ -7,14 +7,730 @@ window.LOG_SAMPLE = false;
 
 window.LOG = [
  {
-  "title": "Harry Potter and the Philosopher's Stone",
-  "year": 2001,
+  "title": "A Death in the Gunj",
+  "year": 2016,
   "genres": [
-   "Adventure",
+   "Thriller",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/a-death-in-the-gunj/",
+  "poster": "assets/posters/a-death-in-the-gunj.jpg"
+ },
+ {
+  "title": "Aaina",
+  "year": 1993,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/aaina/",
+  "poster": "assets/posters/aaina.jpg"
+ },
+ {
+  "title": "Aaja Nachle",
+  "year": 2007,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/aaja-nachle/",
+  "poster": "assets/posters/aaja-nachle.jpg"
+ },
+ {
+  "title": "Agneepath",
+  "year": 2012,
+  "genres": [
+   "Drama",
+   "Action",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/agneepath-2012/",
+  "poster": "assets/posters/agneepath-2012.jpg"
+ },
+ {
+  "title": "Ajeeb Daastaans",
+  "year": 2021,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/ajeeb-daastaans/",
+  "poster": "assets/posters/ajeeb-daastaans.jpg"
+ },
+ {
+  "title": "Article 370",
+  "year": 2024,
+  "genres": [
+   "Action",
+   "Thriller",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/article-370/",
+  "poster": "assets/posters/article-370.jpg"
+ },
+ {
+  "title": "Awarapan",
+  "year": 2007,
+  "genres": [
+   "Drama",
+   "Action",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/awarapan/",
+  "poster": "assets/posters/awarapan.jpg"
+ },
+ {
+  "title": "Bachna Ae Haseeno",
+  "year": 2008,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/bachna-ae-haseeno-2008/",
+  "poster": "assets/posters/bachna-ae-haseeno-2008.jpg"
+ },
+ {
+  "title": "Badhaai Do",
+  "year": 2022,
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/badhaai-do/",
+  "poster": "assets/posters/badhaai-do.jpg"
+ },
+ {
+  "title": "Badla",
+  "year": 2019,
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/badla/",
+  "poster": "assets/posters/badla.jpg"
+ },
+ {
+  "title": "Badmaash Company",
+  "year": 2010,
+  "genres": [
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/badmaash-company/",
+  "poster": "assets/posters/badmaash-company.jpg"
+ },
+ {
+  "title": "Badrinath Ki Dulhania",
+  "year": 2017,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/badrinath-ki-dulhania-2017/",
+  "poster": "assets/posters/badrinath-ki-dulhania-2017.jpg"
+ },
+ {
+  "title": "Bajrangi Bhaijaan",
+  "year": 2015,
+  "genres": [
+   "Drama",
+   "Music"
+  ],
+  "url": "https://letterboxd.com/film/bajrangi-bhaijaan/",
+  "poster": "assets/posters/bajrangi-bhaijaan.jpg"
+ },
+ {
+  "title": "Band Baaja Baaraat",
+  "year": 2010,
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/band-baaja-baaraat/",
+  "poster": "assets/posters/band-baaja-baaraat.jpg"
+ },
+ {
+  "title": "Bhool Bhulaiyaa",
+  "year": 2007,
+  "genres": [
+   "Thriller",
+   "Comedy",
+   "Horror"
+  ],
+  "url": "https://letterboxd.com/film/bhool-bhulaiyaa/",
+  "poster": "assets/posters/bhool-bhulaiyaa.jpg"
+ },
+ {
+  "title": "Billu",
+  "year": 2009,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/billu/",
+  "poster": "assets/posters/billu.jpg"
+ },
+ {
+  "title": "Blonde",
+  "year": 2022,
+  "genres": [
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/blonde-2022/",
+  "poster": "assets/posters/blonde-2022.jpg"
+ },
+ {
+  "title": "Bulbbul",
+  "year": 2020,
+  "genres": [
+   "Thriller",
+   "Horror",
    "Fantasy"
   ],
-  "url": "https://letterboxd.com/film/harry-potter-and-the-philosophers-stone/",
-  "poster": "assets/posters/harry-potter-and-the-philosophers-stone.jpg"
+  "url": "https://letterboxd.com/film/bulbbul/",
+  "poster": "assets/posters/bulbbul.jpg"
+ },
+ {
+  "title": "Bunty Aur Babli",
+  "year": 2005,
+  "genres": [
+   "Crime",
+   "Romance",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/bunty-aur-babli/",
+  "poster": "assets/posters/bunty-aur-babli.jpg"
+ },
+ {
+  "title": "Bunty Aur Babli 2",
+  "year": 2021,
+  "genres": [
+   "Drama",
+   "Crime",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/bunty-aur-babli-2/",
+  "poster": "assets/posters/bunty-aur-babli-2.jpg"
+ },
+ {
+  "title": "Chak De! India",
+  "year": 2007,
+  "genres": [
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/chak-de-india/",
+  "poster": "assets/posters/chak-de-india.jpg"
+ },
+ {
+  "title": "Chalte Chalte",
+  "year": 2003,
+  "genres": [
+   "Comedy",
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/chalte-chalte/",
+  "poster": "assets/posters/chalte-chalte.jpg"
+ },
+ {
+  "title": "Chennai Express",
+  "year": 2013,
+  "genres": [
+   "Comedy",
+   "Action",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/chennai-express-2013/",
+  "poster": "assets/posters/chennai-express-2013.jpg"
+ },
+ {
+  "title": "Chor Nikal Ke Bhaga",
+  "year": 2023,
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/chor-nikal-ke-bhaga/",
+  "poster": "assets/posters/chor-nikal-ke-bhaga.jpg"
+ },
+ {
+  "title": "Cocktail",
+  "year": 2012,
+  "genres": [
+   "Comedy",
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/cocktail-2012/",
+  "poster": "assets/posters/cocktail-2012.jpg"
+ },
+ {
+  "title": "Crew",
+  "year": 2024,
+  "genres": [
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/crew-2024/",
+  "poster": "assets/posters/crew-2024.jpg"
+ },
+ {
+  "title": "Curry & Cyanide: The Jolly Joseph Case",
+  "year": 2023,
+  "genres": [
+   "Documentary",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/curry-cyanide-the-jolly-joseph-case/",
+  "poster": "assets/posters/curry-cyanide-the-jolly-joseph-case.jpg"
+ },
+ {
+  "title": "Daawat-e-Ishq",
+  "year": 2014,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/daawat-e-ishq/",
+  "poster": "assets/posters/daawat-e-ishq.jpg"
+ },
+ {
+  "title": "Daayra",
+  "year": 2026,
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/daayra/",
+  "poster": "assets/posters/daayra.jpg"
+ },
+ {
+  "title": "Dangal",
+  "year": 2016,
+  "genres": [
+   "Comedy",
+   "Family",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/dangal/",
+  "poster": "assets/posters/dangal.jpg"
+ },
+ {
+  "title": "Darlings",
+  "year": 2022,
+  "genres": [
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/darlings-2022/",
+  "poster": "assets/posters/darlings-2022.jpg"
+ },
+ {
+  "title": "Darr",
+  "year": 1993,
+  "genres": [
+   "Romance",
+   "Action",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/darr/",
+  "poster": "assets/posters/darr.jpg"
+ },
+ {
+  "title": "De De Pyaar De",
+  "year": 2019,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/de-de-pyaar-de/",
+  "poster": "assets/posters/de-de-pyaar-de.jpg"
+ },
+ {
+  "title": "De De Pyaar De 2",
+  "year": 2025,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/de-de-pyaar-de-2/",
+  "poster": "assets/posters/de-de-pyaar-de-2.jpg"
+ },
+ {
+  "title": "Dear Zindagi",
+  "year": 2016,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/dear-zindagi/",
+  "poster": "assets/posters/dear-zindagi.jpg"
+ },
+ {
+  "title": "Dev.D",
+  "year": 2009,
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/dev-d/",
+  "poster": "assets/posters/dev-d.jpg"
+ },
+ {
+  "title": "Dhadak 2",
+  "year": 2025,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/dhadak-2/",
+  "poster": "assets/posters/dhadak-2.jpg"
+ },
+ {
+  "title": "Dhoom",
+  "year": 2004,
+  "genres": [
+   "Drama",
+   "Crime",
+   "Action",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/dhoom-2004/",
+  "poster": "assets/posters/dhoom-2004.jpg"
+ },
+ {
+  "title": "Dhoom 2",
+  "year": 2006,
+  "genres": [
+   "Action",
+   "Thriller",
+   "Crime",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/dhoom-2-2006/",
+  "poster": "assets/posters/dhoom-2-2006.jpg"
+ },
+ {
+  "title": "Dhoom 3",
+  "year": 2013,
+  "genres": [
+   "Action",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/dhoom-3/",
+  "poster": "assets/posters/dhoom-3.jpg"
+ },
+ {
+  "title": "Dhoom Dhaam",
+  "year": 2025,
+  "genres": [
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/dhoom-dhaam/",
+  "poster": "assets/posters/dhoom-dhaam.jpg"
+ },
+ {
+  "title": "Dhurandhar",
+  "year": 2025,
+  "genres": [
+   "Thriller",
+   "Crime",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/dhurandhar/",
+  "poster": "assets/posters/dhurandhar.jpg"
+ },
+ {
+  "title": "Dhurandhar 2",
+  "year": 2026,
+  "genres": [
+   "Crime",
+   "Action",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/dhurandhar-the-revenge/",
+  "poster": "assets/posters/dhurandhar-the-revenge.jpg"
+ },
+ {
+  "title": "Dil Chahta Hai",
+  "year": 2001,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/dil-chahta-hai/",
+  "poster": "assets/posters/dil-chahta-hai.jpg"
+ },
+ {
+  "title": "Dil To Pagal Hai",
+  "year": 1997,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/dil-to-pagal-hai/",
+  "poster": "assets/posters/dil-to-pagal-hai.jpg"
+ },
+ {
+  "title": "Dilwale",
+  "year": 2015,
+  "genres": [
+   "Crime",
+   "Comedy",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/dilwale-2015/",
+  "poster": "assets/posters/dilwale-2015.jpg"
+ },
+ {
+  "title": "Do Patti",
+  "year": 2024,
+  "genres": [
+   "Thriller",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/do-patti/",
+  "poster": "assets/posters/do-patti.jpg"
+ },
+ {
+  "title": "Doctor G",
+  "year": 2022,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/doctor-g/",
+  "poster": "assets/posters/doctor-g.jpg"
+ },
+ {
+  "title": "Dolly Kitty Aur Woh Chamakte Sitare",
+  "year": 2020,
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/dolly-kitty-aur-woh-chamakte-sitare/",
+  "poster": "assets/posters/dolly-kitty-aur-woh-chamakte-sitare.jpg"
+ },
+ {
+  "title": "Don",
+  "year": 2006,
+  "genres": [
+   "Drama",
+   "Action",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/don-2006/",
+  "poster": "assets/posters/don-2006.jpg"
+ },
+ {
+  "title": "Don 2",
+  "year": 2011,
+  "genres": [
+   "Thriller",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/don-2/",
+  "poster": "assets/posters/don-2.jpg"
+ },
+ {
+  "title": "Dream Girl",
+  "year": 2019,
+  "genres": [],
+  "url": "https://letterboxd.com/film/dream-girl-2019/",
+  "poster": "assets/posters/dream-girl-2019.jpg"
+ },
+ {
+  "title": "Drishyam",
+  "year": 2015,
+  "genres": [
+   "Thriller",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/drishyam-2015/",
+  "poster": "assets/posters/drishyam-2015.jpg"
+ },
+ {
+  "title": "Drishyam 2",
+  "year": 2022,
+  "genres": [
+   "Drama",
+   "Thriller",
+   "Mystery"
+  ],
+  "url": "https://letterboxd.com/film/drishyam-2-2022/",
+  "poster": "assets/posters/drishyam-2-2022.jpg"
+ },
+ {
+  "title": "Dum Laga Ke Haisha",
+  "year": 2015,
+  "genres": [
+   "Drama",
+   "Romance",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/dum-laga-ke-haisha/",
+  "poster": "assets/posters/dum-laga-ke-haisha.jpg"
+ },
+ {
+  "title": "Dune",
+  "year": 2021,
+  "genres": [
+   "Sci-fi",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/dune-2021/",
+  "poster": "assets/posters/dune-2021.jpg"
+ },
+ {
+  "title": "Dune: Part Two",
+  "year": 2024,
+  "genres": [
+   "Adventure",
+   "Sci-fi"
+  ],
+  "url": "https://letterboxd.com/film/dune-part-two/",
+  "poster": "assets/posters/dune-part-two.jpg"
+ },
+ {
+  "title": "Dunki",
+  "year": 2023,
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/dunki/",
+  "poster": "assets/posters/dunki.jpg"
+ },
+ {
+  "title": "Ek Chatur Naar",
+  "year": 2025,
+  "genres": [
+   "Crime",
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/ek-chatur-naar/",
+  "poster": "assets/posters/ek-chatur-naar.jpg"
+ },
+ {
+  "title": "Ek Ladki Ko Dekha Toh Aisa Laga",
+  "year": 2019,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/ek-ladki-ko-dekha-toh-aisa-laga/",
+  "poster": "assets/posters/ek-ladki-ko-dekha-toh-aisa-laga.jpg"
+ },
+ {
+  "title": "English Vinglish",
+  "year": 2012,
+  "genres": [
+   "Family",
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/english-vinglish/",
+  "poster": "assets/posters/english-vinglish.jpg"
+ },
+ {
+  "title": "Fan",
+  "year": 2016,
+  "genres": [
+   "Thriller",
+   "Action",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/fan-2016/",
+  "poster": "assets/posters/fan-2016.jpg"
+ },
+ {
+  "title": "Fukrey",
+  "year": 2013,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/fukrey/",
+  "poster": "assets/posters/fukrey.jpg"
+ },
+ {
+  "title": "Gajab Raat",
+  "year": 2026,
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/gajab-raat/",
+  "poster": "assets/posters/gajab-raat.jpg"
+ },
+ {
+  "title": "Gangubai Kathiawadi",
+  "year": 2022,
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/gangubai-kathiawadi/",
+  "poster": "assets/posters/gangubai-kathiawadi.jpg"
+ },
+ {
+  "title": "Ginny Weds Sunny",
+  "year": 2020,
+  "genres": [
+   "Family",
+   "Comedy",
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/ginny-weds-sunny/",
+  "poster": "assets/posters/ginny-weds-sunny.jpg"
+ },
+ {
+  "title": "Gori Tere Pyaar Mein",
+  "year": 2013,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/gori-tere-pyaar-mein/",
+  "poster": "assets/posters/gori-tere-pyaar-mein.jpg"
+ },
+ {
+  "title": "Guru",
+  "year": 2007,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/guru-2007/",
+  "poster": "assets/posters/guru-2007.jpg"
+ },
+ {
+  "title": "Happy New Year",
+  "year": 2014,
+  "genres": [
+   "Crime",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/happy-new-year-2014/",
+  "poster": "assets/posters/happy-new-year-2014.jpg"
+ },
+ {
+  "title": "Haq",
+  "year": 2025,
+  "genres": [
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/haq-2025/",
+  "poster": "assets/posters/haq-2025.jpg"
  },
  {
   "title": "Harry Potter and the Chamber of Secrets",
@@ -25,46 +741,6 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/harry-potter-and-the-chamber-of-secrets/",
   "poster": "assets/posters/harry-potter-and-the-chamber-of-secrets.jpg"
- },
- {
-  "title": "Harry Potter and the Prisoner of Azkaban",
-  "year": 2004,
-  "genres": [
-   "Adventure",
-   "Fantasy"
-  ],
-  "url": "https://letterboxd.com/film/harry-potter-and-the-prisoner-of-azkaban-2004/",
-  "poster": "assets/posters/harry-potter-and-the-prisoner-of-azkaban-2004.jpg"
- },
- {
-  "title": "Harry Potter and the Goblet of Fire",
-  "year": 2005,
-  "genres": [
-   "Adventure",
-   "Fantasy"
-  ],
-  "url": "https://letterboxd.com/film/harry-potter-and-the-goblet-of-fire/",
-  "poster": "assets/posters/harry-potter-and-the-goblet-of-fire.jpg"
- },
- {
-  "title": "Harry Potter and the Order of the Phoenix",
-  "year": 2007,
-  "genres": [
-   "Adventure",
-   "Fantasy"
-  ],
-  "url": "https://letterboxd.com/film/harry-potter-and-the-order-of-the-phoenix/",
-  "poster": "assets/posters/harry-potter-and-the-order-of-the-phoenix.jpg"
- },
- {
-  "title": "Harry Potter and the Half-Blood Prince",
-  "year": 2009,
-  "genres": [
-   "Adventure",
-   "Fantasy"
-  ],
-  "url": "https://letterboxd.com/film/harry-potter-and-the-half-blood-prince/",
-  "poster": "assets/posters/harry-potter-and-the-half-blood-prince.jpg"
  },
  {
   "title": "Harry Potter and the Deathly Hallows – Part 1",
@@ -87,215 +763,199 @@ window.LOG = [
   "poster": "assets/posters/harry-potter-and-the-deathly-hallows-part-2.jpg"
  },
  {
-  "title": "The Lord of the Rings: The Fellowship of the Ring",
+  "title": "Harry Potter and the Goblet of Fire",
+  "year": 2005,
+  "genres": [
+   "Adventure",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/harry-potter-and-the-goblet-of-fire/",
+  "poster": "assets/posters/harry-potter-and-the-goblet-of-fire.jpg"
+ },
+ {
+  "title": "Harry Potter and the Half-Blood Prince",
+  "year": 2009,
+  "genres": [
+   "Adventure",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/harry-potter-and-the-half-blood-prince/",
+  "poster": "assets/posters/harry-potter-and-the-half-blood-prince.jpg"
+ },
+ {
+  "title": "Harry Potter and the Order of the Phoenix",
+  "year": 2007,
+  "genres": [
+   "Adventure",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/harry-potter-and-the-order-of-the-phoenix/",
+  "poster": "assets/posters/harry-potter-and-the-order-of-the-phoenix.jpg"
+ },
+ {
+  "title": "Harry Potter and the Philosopher's Stone",
   "year": 2001,
   "genres": [
    "Adventure",
-   "Action",
    "Fantasy"
   ],
-  "url": "https://letterboxd.com/film/the-lord-of-the-rings-the-fellowship-of-the-ring/",
-  "poster": "assets/posters/the-lord-of-the-rings-the-fellowship-of-the-ring.jpg"
+  "url": "https://letterboxd.com/film/harry-potter-and-the-philosophers-stone/",
+  "poster": "assets/posters/harry-potter-and-the-philosophers-stone.jpg"
  },
  {
-  "title": "The Lord of the Rings: The Two Towers",
-  "year": 2002,
-  "genres": [
-   "Action",
-   "Fantasy",
-   "Adventure"
-  ],
-  "url": "https://letterboxd.com/film/the-lord-of-the-rings-the-two-towers/",
-  "poster": "assets/posters/the-lord-of-the-rings-the-two-towers.jpg"
- },
- {
-  "title": "The Lord of the Rings: The Return of the King",
-  "year": 2003,
-  "genres": [
-   "Action",
-   "Fantasy",
-   "Adventure"
-  ],
-  "url": "https://letterboxd.com/film/the-lord-of-the-rings-the-return-of-the-king/",
-  "poster": "assets/posters/the-lord-of-the-rings-the-return-of-the-king.jpg"
- },
- {
-  "title": "The Hobbit: An Unexpected Journey",
-  "year": 2012,
-  "genres": [
-   "Fantasy",
-   "Action",
-   "Adventure"
-  ],
-  "url": "https://letterboxd.com/film/the-hobbit-an-unexpected-journey/",
-  "poster": "assets/posters/the-hobbit-an-unexpected-journey.jpg"
- },
- {
-  "title": "The Hobbit: The Desolation of Smaug",
-  "year": 2013,
-  "genres": [
-   "Action",
-   "Fantasy",
-   "Adventure"
-  ],
-  "url": "https://letterboxd.com/film/the-hobbit-the-desolation-of-smaug/",
-  "poster": "assets/posters/the-hobbit-the-desolation-of-smaug.jpg"
- },
- {
-  "title": "The Hobbit: The Battle of the Five Armies",
-  "year": 2014,
-  "genres": [
-   "Fantasy",
-   "Action",
-   "Adventure"
-  ],
-  "url": "https://letterboxd.com/film/the-hobbit-the-battle-of-the-five-armies-2014/",
-  "poster": "assets/posters/the-hobbit-the-battle-of-the-five-armies-2014.jpg"
- },
- {
-  "title": "Spider-Man",
-  "year": 2002,
-  "genres": [
-   "Action",
-   "Sci-fi"
-  ],
-  "url": "https://letterboxd.com/film/spider-man-2002/",
-  "poster": "assets/posters/spider-man-2002.jpg"
- },
- {
-  "title": "Spider-Man 2",
+  "title": "Harry Potter and the Prisoner of Azkaban",
   "year": 2004,
   "genres": [
-   "Action",
-   "Sci-fi",
-   "Adventure"
+   "Adventure",
+   "Fantasy"
   ],
-  "url": "https://letterboxd.com/film/spider-man-2/",
-  "poster": "assets/posters/spider-man-2.jpg"
+  "url": "https://letterboxd.com/film/harry-potter-and-the-prisoner-of-azkaban-2004/",
+  "poster": "assets/posters/harry-potter-and-the-prisoner-of-azkaban-2004.jpg"
  },
  {
-  "title": "Spider-Man 3",
+  "title": "Hasee Toh Phasee",
+  "year": 2014,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/hasee-toh-phasee/",
+  "poster": "assets/posters/hasee-toh-phasee.jpg"
+ },
+ {
+  "title": "Haseen Dillruba",
+  "year": 2021,
+  "genres": [
+   "Thriller",
+   "Romance",
+   "Mystery"
+  ],
+  "url": "https://letterboxd.com/film/haseen-dillruba/",
+  "poster": "assets/posters/haseen-dillruba.jpg"
+ },
+ {
+  "title": "HIT: The First Case",
+  "year": 2022,
+  "genres": [
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/hit-the-first-case-2022/",
+  "poster": "assets/posters/hit-the-first-case-2022.jpg"
+ },
+ {
+  "title": "Honeymoon Travels Pvt. Ltd.",
   "year": 2007,
   "genres": [
-   "Sci-fi",
-   "Action",
-   "Adventure"
+   "Comedy",
+   "Romance",
+   "Drama"
   ],
-  "url": "https://letterboxd.com/film/spider-man-3/",
-  "poster": "assets/posters/spider-man-3.jpg"
+  "url": "https://letterboxd.com/film/honeymoon-travels-pvt-ltd/",
+  "poster": "assets/posters/honeymoon-travels-pvt-ltd.jpg"
  },
  {
-  "title": "The Amazing Spider-Man",
-  "year": 2012,
+  "title": "Housefull",
+  "year": 2010,
   "genres": [
-   "Sci-fi",
-   "Adventure",
-   "Action"
+   "Comedy",
+   "Romance"
   ],
-  "url": "https://letterboxd.com/film/the-amazing-spider-man-2012/",
-  "poster": "assets/posters/the-amazing-spider-man-2012.jpg"
+  "url": "https://letterboxd.com/film/housefull-2010/",
+  "poster": "assets/posters/housefull-2010.jpg"
  },
  {
-  "title": "The Amazing Spider-Man 2",
+  "title": "How to Lose a Guy in 10 Days",
+  "year": 2003,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/how-to-lose-a-guy-in-10-days/",
+  "poster": "assets/posters/how-to-lose-a-guy-in-10-days.jpg"
+ },
+ {
+  "title": "Humpty Sharma Ki Dulhania",
+  "year": 2014,
+  "genres": [
+   "Romance",
+   "Drama",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/humpty-sharma-ki-dulhania/",
+  "poster": "assets/posters/humpty-sharma-ki-dulhania.jpg"
+ },
+ {
+  "title": "I Feel Pretty",
+  "year": 2018,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/i-feel-pretty/",
+  "poster": "assets/posters/i-feel-pretty.jpg"
+ },
+ {
+  "title": "If Anything Happens I Love You",
+  "year": 2020,
+  "genres": [
+   "Drama",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/if-anything-happens-i-love-you/",
+  "poster": "assets/posters/if-anything-happens-i-love-you.jpg"
+ },
+ {
+  "title": "Ikka",
+  "year": 2026,
+  "genres": [
+   "Thriller",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/ikka-2026/",
+  "poster": "assets/posters/ikka-2026.jpg"
+ },
+ {
+  "title": "Interstellar",
   "year": 2014,
   "genres": [
    "Sci-fi",
-   "Action",
+   "Drama",
    "Adventure"
   ],
-  "url": "https://letterboxd.com/film/the-amazing-spider-man-2/",
-  "poster": "assets/posters/the-amazing-spider-man-2.jpg"
+  "url": "https://letterboxd.com/film/interstellar-2014/",
+  "poster": "assets/posters/interstellar-2014.jpg"
  },
  {
-  "title": "Spider-Man: Homecoming",
+  "title": "Ittefaq",
   "year": 2017,
   "genres": [
-   "Action",
-   "Adventure",
-   "Sci-fi"
+   "Thriller",
+   "Crime"
   ],
-  "url": "https://letterboxd.com/film/spider-man-homecoming/",
-  "poster": "assets/posters/spider-man-homecoming.jpg"
+  "url": "https://letterboxd.com/film/ittefaq/",
+  "poster": "assets/posters/ittefaq.jpg"
  },
  {
-  "title": "Spider-Man: Far From Home",
-  "year": 2019,
-  "genres": [
-   "Sci-fi",
-   "Adventure",
-   "Action"
-  ],
-  "url": "https://letterboxd.com/film/spider-man-far-from-home/",
-  "poster": "assets/posters/spider-man-far-from-home.jpg"
- },
- {
-  "title": "Spider-Man: No Way Home",
-  "year": 2021,
-  "genres": [
-   "Adventure",
-   "Action",
-   "Sci-fi"
-  ],
-  "url": "https://letterboxd.com/film/spider-man-no-way-home-2021/",
-  "poster": "assets/posters/spider-man-no-way-home-2021.jpg"
- },
- {
-  "title": "Spider-Man: Across the Spider-Verse",
+  "title": "Jaane Jaan",
   "year": 2023,
   "genres": [
-   "Animation",
-   "Sci-fi",
-   "Adventure",
-   "Action"
+   "Drama",
+   "Thriller",
+   "Crime"
   ],
-  "url": "https://letterboxd.com/film/spider-man-across-the-spider-verse/",
-  "poster": "assets/posters/spider-man-across-the-spider-verse.jpg"
+  "url": "https://letterboxd.com/film/jaane-jaan/",
+  "poster": "assets/posters/jaane-jaan.jpg"
  },
  {
-  "title": "Men in Black",
-  "year": 1997,
-  "genres": [
-   "Sci-fi",
-   "Comedy",
-   "Action",
-   "Adventure"
-  ],
-  "url": "https://letterboxd.com/film/men-in-black/",
-  "poster": "assets/posters/men-in-black.jpg"
- },
- {
-  "title": "Men in Black II",
-  "year": 2002,
-  "genres": [
-   "Sci-fi",
-   "Comedy",
-   "Action"
-  ],
-  "url": "https://letterboxd.com/film/men-in-black-ii/",
-  "poster": "assets/posters/men-in-black-ii.jpg"
- },
- {
-  "title": "Men in Black 3",
+  "title": "Jab Tak Hai Jaan",
   "year": 2012,
   "genres": [
-   "Comedy",
-   "Action",
-   "Sci-fi"
+   "Music",
+   "Drama",
+   "Romance"
   ],
-  "url": "https://letterboxd.com/film/men-in-black-3-2012/",
-  "poster": "assets/posters/men-in-black-3-2012.jpg"
- },
- {
-  "title": "Men in Black: International",
-  "year": 2019,
-  "genres": [
-   "Adventure",
-   "Sci-fi",
-   "Comedy",
-   "Action"
-  ],
-  "url": "https://letterboxd.com/film/men-in-black-international/",
-  "poster": "assets/posters/men-in-black-international.jpg"
+  "url": "https://letterboxd.com/film/jab-tak-hai-jaan/",
+  "poster": "assets/posters/jab-tak-hai-jaan.jpg"
  },
  {
   "title": "John Wick",
@@ -341,80 +1001,34 @@ window.LOG = [
   "poster": "assets/posters/john-wick-chapter-4.jpg"
  },
  {
-  "title": "Dhoom",
-  "year": 2004,
-  "genres": [
-   "Drama",
-   "Crime",
-   "Action",
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/dhoom-2004/",
-  "poster": "assets/posters/dhoom-2004.jpg"
- },
- {
-  "title": "Dhoom 2",
+  "title": "Kabhi Alvida Naa Kehna",
   "year": 2006,
   "genres": [
-   "Action",
-   "Thriller",
-   "Crime",
+   "Romance",
    "Drama"
   ],
-  "url": "https://letterboxd.com/film/dhoom-2-2006/",
-  "poster": "assets/posters/dhoom-2-2006.jpg"
+  "url": "https://letterboxd.com/film/kabhi-alvida-naa-kehna/",
+  "poster": "assets/posters/kabhi-alvida-naa-kehna.jpg"
  },
  {
-  "title": "Dhoom 3",
-  "year": 2013,
+  "title": "Kabhi Khushi Kabhie Gham",
+  "year": 2001,
   "genres": [
-   "Action",
-   "Crime"
+   "Comedy",
+   "Drama"
   ],
-  "url": "https://letterboxd.com/film/dhoom-3/",
-  "poster": "assets/posters/dhoom-3.jpg"
+  "url": "https://letterboxd.com/film/kabhi-khushi-kabhie-gham/",
+  "poster": "assets/posters/kabhi-khushi-kabhie-gham.jpg"
  },
  {
-  "title": "Don",
-  "year": 2006,
+  "title": "Kalank",
+  "year": 2019,
   "genres": [
-   "Drama",
-   "Action",
-   "Thriller"
+   "Romance",
+   "Drama"
   ],
-  "url": "https://letterboxd.com/film/don-2006/",
-  "poster": "assets/posters/don-2006.jpg"
- },
- {
-  "title": "Don 2",
-  "year": 2011,
-  "genres": [
-   "Thriller",
-   "Action"
-  ],
-  "url": "https://letterboxd.com/film/don-2/",
-  "poster": "assets/posters/don-2.jpg"
- },
- {
-  "title": "Drishyam",
-  "year": 2015,
-  "genres": [
-   "Thriller",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/drishyam-2015/",
-  "poster": "assets/posters/drishyam-2015.jpg"
- },
- {
-  "title": "Drishyam 2",
-  "year": 2022,
-  "genres": [
-   "Drama",
-   "Thriller",
-   "Mystery"
-  ],
-  "url": "https://letterboxd.com/film/drishyam-2-2022/",
-  "poster": "assets/posters/drishyam-2-2022.jpg"
+  "url": "https://letterboxd.com/film/kalank/",
+  "poster": "assets/posters/kalank.jpg"
  },
  {
   "title": "Kantara",
@@ -439,6 +1053,767 @@ window.LOG = [
   "poster": "assets/posters/kantara-chapter-1.jpg"
  },
  {
+  "title": "Karthik Calling Karthik",
+  "year": 2010,
+  "genres": [
+   "Mystery",
+   "Romance",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/karthik-calling-karthik/",
+  "poster": "assets/posters/karthik-calling-karthik.jpg"
+ },
+ {
+  "title": "Karwaan",
+  "year": 2018,
+  "genres": [
+   "Comedy",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/karwaan/",
+  "poster": "assets/posters/karwaan.jpg"
+ },
+ {
+  "title": "Khel Khel Mein",
+  "year": 2024,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/khel-khel-mein-2024/",
+  "poster": "assets/posters/khel-khel-mein-2024.jpg"
+ },
+ {
+  "title": "Kho Gaye Hum Kahan",
+  "year": 2023,
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/kho-gaye-hum-kahan/",
+  "poster": "assets/posters/kho-gaye-hum-kahan.jpg"
+ },
+ {
+  "title": "Khufiya",
+  "year": 2023,
+  "genres": [
+   "Crime",
+   "Mystery",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/khufiya/",
+  "poster": "assets/posters/khufiya.jpg"
+ },
+ {
+  "title": "Kuch Kuch Hota Hai",
+  "year": 1998,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance",
+   "Music"
+  ],
+  "url": "https://letterboxd.com/film/kuch-kuch-hota-hai/",
+  "poster": "assets/posters/kuch-kuch-hota-hai.jpg"
+ },
+ {
+  "title": "Laapataa Ladies",
+  "year": 2023,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/laapataa-ladies/",
+  "poster": "assets/posters/laapataa-ladies.jpg"
+ },
+ {
+  "title": "Ladies vs Ricky Bahl",
+  "year": 2011,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/ladies-vs-ricky-bahl/",
+  "poster": "assets/posters/ladies-vs-ricky-bahl.jpg"
+ },
+ {
+  "title": "Laila Majnu",
+  "year": 2018,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/laila-majnu-2018/",
+  "poster": "assets/posters/laila-majnu-2018.jpg"
+ },
+ {
+  "title": "Lamhe",
+  "year": 1991,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/lamhe/",
+  "poster": "assets/posters/lamhe.jpg"
+ },
+ {
+  "title": "Life in a... Metro",
+  "year": 2007,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/life-in-a-metro/",
+  "poster": "assets/posters/life-in-a-metro.jpg"
+ },
+ {
+  "title": "Luck by Chance",
+  "year": 2009,
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/luck-by-chance/",
+  "poster": "assets/posters/luck-by-chance.jpg"
+ },
+ {
+  "title": "Ludo",
+  "year": 2020,
+  "genres": [
+   "Comedy",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/ludo-2020/",
+  "poster": "assets/posters/ludo-2020.jpg"
+ },
+ {
+  "title": "Luv Ka The End",
+  "year": 2011,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/luv-ka-the-end/",
+  "poster": "assets/posters/luv-ka-the-end.jpg"
+ },
+ {
+  "title": "Maa Behen",
+  "year": 2026,
+  "genres": [
+   "Comedy",
+   "Thriller",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/maa-behen/",
+  "poster": "assets/posters/maa-behen.jpg"
+ },
+ {
+  "title": "Maharaj",
+  "year": 2024,
+  "genres": [
+   "History",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/maharaj/",
+  "poster": "assets/posters/maharaj.jpg"
+ },
+ {
+  "title": "Maharaja",
+  "year": 2024,
+  "genres": [
+   "Mystery",
+   "Thriller",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/maharaja-2024/",
+  "poster": "assets/posters/maharaja-2024.jpg"
+ },
+ {
+  "title": "Main Hoon Na",
+  "year": 2004,
+  "genres": [
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/main-hoon-na/",
+  "poster": "assets/posters/main-hoon-na.jpg"
+ },
+ {
+  "title": "Main Vaapas Aaunga",
+  "year": 2026,
+  "genres": [
+   "Romance",
+   "Mystery",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/main-vaapas-aaunga/",
+  "poster": "assets/posters/main-vaapas-aaunga.jpg"
+ },
+ {
+  "title": "Man of Steel",
+  "year": 2013,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-fi"
+  ],
+  "url": "https://letterboxd.com/film/man-of-steel/",
+  "poster": "assets/posters/man-of-steel.jpg"
+ },
+ {
+  "title": "Mandala Murders",
+  "year": 2025,
+  "genres": [
+   "Mystery",
+   "Drama",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/mandala-murders/",
+  "poster": "assets/posters/mandala-murders.jpg"
+ },
+ {
+  "title": "Manmarziyaan",
+  "year": 2018,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/manmarziyaan/",
+  "poster": "assets/posters/manmarziyaan.jpg"
+ },
+ {
+  "title": "Margarita with a Straw",
+  "year": 2015,
+  "genres": [
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/margarita-with-a-straw/",
+  "poster": "assets/posters/margarita-with-a-straw.jpg"
+ },
+ {
+  "title": "Men in Black",
+  "year": 1997,
+  "genres": [
+   "Sci-fi",
+   "Comedy",
+   "Action",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/men-in-black/",
+  "poster": "assets/posters/men-in-black.jpg"
+ },
+ {
+  "title": "Men in Black 3",
+  "year": 2012,
+  "genres": [
+   "Comedy",
+   "Action",
+   "Sci-fi"
+  ],
+  "url": "https://letterboxd.com/film/men-in-black-3-2012/",
+  "poster": "assets/posters/men-in-black-3-2012.jpg"
+ },
+ {
+  "title": "Men in Black II",
+  "year": 2002,
+  "genres": [
+   "Sci-fi",
+   "Comedy",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/men-in-black-ii/",
+  "poster": "assets/posters/men-in-black-ii.jpg"
+ },
+ {
+  "title": "Men in Black: International",
+  "year": 2019,
+  "genres": [
+   "Adventure",
+   "Sci-fi",
+   "Comedy",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/men-in-black-international/",
+  "poster": "assets/posters/men-in-black-international.jpg"
+ },
+ {
+  "title": "Mere Brother Ki Dulhan",
+  "year": 2011,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/mere-brother-ki-dulhan/",
+  "poster": "assets/posters/mere-brother-ki-dulhan.jpg"
+ },
+ {
+  "title": "Metro... In Dino",
+  "year": 2025,
+  "genres": [
+   "Comedy",
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/metro-in-dino/",
+  "poster": "assets/posters/metro-in-dino.jpg"
+ },
+ {
+  "title": "Mimi",
+  "year": 2021,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/mimi-2021/",
+  "poster": "assets/posters/mimi-2021.jpg"
+ },
+ {
+  "title": "Mohabbatein",
+  "year": 2000,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/mohabbatein/",
+  "poster": "assets/posters/mohabbatein.jpg"
+ },
+ {
+  "title": "Monica, O My Darling",
+  "year": 2022,
+  "genres": [
+   "Thriller",
+   "Drama",
+   "Mystery",
+   "Comedy",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/monica-o-my-darling/",
+  "poster": "assets/posters/monica-o-my-darling.jpg"
+ },
+ {
+  "title": "Mujhse Dosti Karoge",
+  "year": 2002,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/mujhse-dosti-karoge/",
+  "poster": "assets/posters/mujhse-dosti-karoge.jpg"
+ },
+ {
+  "title": "Murder Mubarak",
+  "year": 2024,
+  "genres": [
+   "Comedy",
+   "Thriller",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/murder-mubarak/",
+  "poster": "assets/posters/murder-mubarak.jpg"
+ },
+ {
+  "title": "New York",
+  "year": 2009,
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/new-york/",
+  "poster": "assets/posters/new-york.jpg"
+ },
+ {
+  "title": "OK Jaanu",
+  "year": 2017,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/ok-jaanu/",
+  "poster": "assets/posters/ok-jaanu.jpg"
+ },
+ {
+  "title": "Om Shanti Om",
+  "year": 2007,
+  "genres": [
+   "Comedy",
+   "Fantasy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/om-shanti-om/",
+  "poster": "assets/posters/om-shanti-om.jpg"
+ },
+ {
+  "title": "OMG 2",
+  "year": 2023,
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/omg-2/",
+  "poster": "assets/posters/omg-2.jpg"
+ },
+ {
+  "title": "OMG: Oh My God!",
+  "year": 2012,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/omg-oh-my-god/",
+  "poster": "assets/posters/omg-oh-my-god.jpg"
+ },
+ {
+  "title": "Omkara",
+  "year": 2006,
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/omkara/",
+  "poster": "assets/posters/omkara.jpg"
+ },
+ {
+  "title": "Padmaavat",
+  "year": 2018,
+  "genres": [
+   "History",
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/padmaavat/",
+  "poster": "assets/posters/padmaavat.jpg"
+ },
+ {
+  "title": "Pagglait",
+  "year": 2021,
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/pagglait-2021/",
+  "poster": "assets/posters/pagglait-2021.jpg"
+ },
+ {
+  "title": "Paheli",
+  "year": 2005,
+  "genres": [
+   "Drama",
+   "Romance",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/paheli/",
+  "poster": "assets/posters/paheli.jpg"
+ },
+ {
+  "title": "Pati Patni Aur Woh",
+  "year": 2019,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/pati-patni-aur-woh-2019/",
+  "poster": "assets/posters/pati-patni-aur-woh-2019.jpg"
+ },
+ {
+  "title": "Phir Aayi Hasseen Dillruba",
+  "year": 2024,
+  "genres": [
+   "Mystery",
+   "Romance",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/phir-aayi-hasseen-dillruba/",
+  "poster": "assets/posters/phir-aayi-hasseen-dillruba.jpg"
+ },
+ {
+  "title": "Photograph",
+  "year": 2019,
+  "genres": [
+   "Thriller",
+   "Mystery"
+  ],
+  "url": "https://letterboxd.com/film/photograph-2019/",
+  "poster": "assets/posters/photograph-2019.jpg"
+ },
+ {
+  "title": "PK",
+  "year": 2014,
+  "genres": [
+   "Comedy",
+   "Sci-fi",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/pk/",
+  "poster": "assets/posters/pk.jpg"
+ },
+ {
+  "title": "Qala",
+  "year": 2022,
+  "genres": [
+   "Drama",
+   "Music"
+  ],
+  "url": "https://letterboxd.com/film/qala/",
+  "poster": "assets/posters/qala.jpg"
+ },
+ {
+  "title": "Qarib Qarib Singlle",
+  "year": 2017,
+  "genres": [
+   "Drama",
+   "Romance",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/qarib-qarib-singlle/",
+  "poster": "assets/posters/qarib-qarib-singlle.jpg"
+ },
+ {
+  "title": "Raanjhanaa",
+  "year": 2013,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/raanjhanaa/",
+  "poster": "assets/posters/raanjhanaa.jpg"
+ },
+ {
+  "title": "Raat Akeli Hai",
+  "year": 2020,
+  "genres": [
+   "Mystery",
+   "Thriller",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/raat-akeli-hai/",
+  "poster": "assets/posters/raat-akeli-hai.jpg"
+ },
+ {
+  "title": "Raazi",
+  "year": 2018,
+  "genres": [
+   "History",
+   "Drama",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/raazi/",
+  "poster": "assets/posters/raazi.jpg"
+ },
+ {
+  "title": "Rab Ne Bana Di Jodi",
+  "year": 2008,
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/rab-ne-bana-di-jodi-2008/",
+  "poster": "assets/posters/rab-ne-bana-di-jodi-2008.jpg"
+ },
+ {
+  "title": "Rock On 2",
+  "year": 2016,
+  "genres": [
+   "Drama",
+   "Music"
+  ],
+  "url": "https://letterboxd.com/film/rock-on-2/",
+  "poster": "assets/posters/rock-on-2.jpg"
+ },
+ {
+  "title": "Rock On!!",
+  "year": 2008,
+  "genres": [
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/rock-on/",
+  "poster": "assets/posters/rock-on.jpg"
+ },
+ {
+  "title": "Rockstar",
+  "year": 2011,
+  "genres": [
+   "Romance",
+   "Drama",
+   "Music"
+  ],
+  "url": "https://letterboxd.com/film/rockstar/",
+  "poster": "assets/posters/rockstar.jpg"
+ },
+ {
+  "title": "RRR",
+  "year": 2022,
+  "genres": [
+   "History",
+   "Action",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/rrr/",
+  "poster": "assets/posters/rrr.jpg"
+ },
+ {
+  "title": "Salaam Namaste",
+  "year": 2005,
+  "genres": [
+   "Comedy",
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/salaam-namaste-2005/",
+  "poster": "assets/posters/salaam-namaste-2005.jpg"
+ },
+ {
+  "title": "Sanju",
+  "year": 2018,
+  "genres": [
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/sanju/",
+  "poster": "assets/posters/sanju.jpg"
+ },
+ {
+  "title": "Sector 36",
+  "year": 2024,
+  "genres": [
+   "Thriller",
+   "Crime",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/sector-36/",
+  "poster": "assets/posters/sector-36.jpg"
+ },
+ {
+  "title": "Senior Year",
+  "year": 2022,
+  "genres": [
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/senior-year-2022/",
+  "poster": "assets/posters/senior-year-2022.jpg"
+ },
+ {
+  "title": "Serious Men",
+  "year": 2020,
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/serious-men/",
+  "poster": "assets/posters/serious-men.jpg"
+ },
+ {
+  "title": "Shuddh Desi Romance",
+  "year": 2013,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/shuddh-desi-romance/",
+  "poster": "assets/posters/shuddh-desi-romance.jpg"
+ },
+ {
+  "title": "Shutter Island",
+  "year": 2010,
+  "genres": [
+   "Mystery",
+   "Drama",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/shutter-island/",
+  "poster": "assets/posters/shutter-island.jpg"
+ },
+ {
+  "title": "Slumdog Millionaire",
+  "year": 2008,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/slumdog-millionaire/",
+  "poster": "assets/posters/slumdog-millionaire.jpg"
+ },
+ {
+  "title": "Spider-Man",
+  "year": 2002,
+  "genres": [
+   "Action",
+   "Sci-fi"
+  ],
+  "url": "https://letterboxd.com/film/spider-man-2002/",
+  "poster": "assets/posters/spider-man-2002.jpg"
+ },
+ {
+  "title": "Spider-Man 2",
+  "year": 2004,
+  "genres": [
+   "Action",
+   "Sci-fi",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/spider-man-2/",
+  "poster": "assets/posters/spider-man-2.jpg"
+ },
+ {
+  "title": "Spider-Man 3",
+  "year": 2007,
+  "genres": [
+   "Sci-fi",
+   "Action",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/spider-man-3/",
+  "poster": "assets/posters/spider-man-3.jpg"
+ },
+ {
+  "title": "Spider-Man: Across the Spider-Verse",
+  "year": 2023,
+  "genres": [
+   "Animation",
+   "Sci-fi",
+   "Adventure",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/spider-man-across-the-spider-verse/",
+  "poster": "assets/posters/spider-man-across-the-spider-verse.jpg"
+ },
+ {
+  "title": "Spider-Man: Far From Home",
+  "year": 2019,
+  "genres": [
+   "Sci-fi",
+   "Adventure",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/spider-man-far-from-home/",
+  "poster": "assets/posters/spider-man-far-from-home.jpg"
+ },
+ {
+  "title": "Spider-Man: Homecoming",
+  "year": 2017,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-fi"
+  ],
+  "url": "https://letterboxd.com/film/spider-man-homecoming/",
+  "poster": "assets/posters/spider-man-homecoming.jpg"
+ },
+ {
+  "title": "Spider-Man: No Way Home",
+  "year": 2021,
+  "genres": [
+   "Adventure",
+   "Action",
+   "Sci-fi"
+  ],
+  "url": "https://letterboxd.com/film/spider-man-no-way-home-2021/",
+  "poster": "assets/posters/spider-man-no-way-home-2021.jpg"
+ },
+ {
   "title": "Stree",
   "year": 2018,
   "genres": [
@@ -459,46 +1834,79 @@ window.LOG = [
   "poster": "assets/posters/stree-2.jpg"
  },
  {
-  "title": "OMG: Oh My God!",
+  "title": "Student of the Year",
   "year": 2012,
   "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/student-of-the-year/",
+  "poster": "assets/posters/student-of-the-year.jpg"
+ },
+ {
+  "title": "Sui Dhaaga",
+  "year": 2018,
+  "genres": [
+   "Comedy",
+   "Family",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/sui-dhaaga/",
+  "poster": "assets/posters/sui-dhaaga.jpg"
+ },
+ {
+  "title": "Suicide Squad",
+  "year": 2016,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/suicide-squad-2016/",
+  "poster": "assets/posters/suicide-squad-2016.jpg"
+ },
+ {
+  "title": "Swades",
+  "year": 2004,
+  "genres": [
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/swades/",
+  "poster": "assets/posters/swades.jpg"
+ },
+ {
+  "title": "Talaash",
+  "year": 2012,
+  "genres": [
+   "Drama",
+   "Thriller",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/talaash/",
+  "poster": "assets/posters/talaash.jpg"
+ },
+ {
+  "title": "Talvar",
+  "year": 2015,
+  "genres": [
+   "Mystery",
+   "Thriller",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/talvar/",
+  "poster": "assets/posters/talvar.jpg"
+ },
+ {
+  "title": "Tamasha",
+  "year": 2015,
+  "genres": [
+   "Romance",
    "Comedy",
    "Drama"
   ],
-  "url": "https://letterboxd.com/film/omg-oh-my-god/",
-  "poster": "assets/posters/omg-oh-my-god.jpg"
- },
- {
-  "title": "OMG 2",
-  "year": 2023,
-  "genres": [
-   "Drama",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/omg-2/",
-  "poster": "assets/posters/omg-2.jpg"
- },
- {
-  "title": "Bunty Aur Babli",
-  "year": 2005,
-  "genres": [
-   "Crime",
-   "Romance",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/bunty-aur-babli/",
-  "poster": "assets/posters/bunty-aur-babli.jpg"
- },
- {
-  "title": "Bunty Aur Babli 2",
-  "year": 2021,
-  "genres": [
-   "Drama",
-   "Crime",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/bunty-aur-babli-2/",
-  "poster": "assets/posters/bunty-aur-babli-2.jpg"
+  "url": "https://letterboxd.com/film/tamasha-2015/",
+  "poster": "assets/posters/tamasha-2015.jpg"
  },
  {
   "title": "Tanu Weds Manu",
@@ -522,66 +1930,47 @@ window.LOG = [
   "poster": "assets/posters/tanu-weds-manu-returns.jpg"
  },
  {
-  "title": "To All the Boys I've Loved Before",
-  "year": 2018,
+  "title": "Tashan",
+  "year": 2008,
   "genres": [
-   "Comedy",
+   "Action",
    "Romance"
   ],
-  "url": "https://letterboxd.com/film/to-all-the-boys-ive-loved-before/",
-  "poster": "assets/posters/to-all-the-boys-ive-loved-before.jpg"
+  "url": "https://letterboxd.com/film/tashan/",
+  "poster": "assets/posters/tashan.jpg"
  },
  {
-  "title": "To All the Boys: P.S. I Still Love You",
-  "year": 2020,
+  "title": "The Adam Project",
+  "year": 2022,
   "genres": [
    "Comedy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/to-all-the-boys-ps-i-still-love-you/",
-  "poster": "assets/posters/to-all-the-boys-ps-i-still-love-you.jpg"
- },
- {
-  "title": "To All the Boys: Always and Forever",
-  "year": 2021,
-  "genres": [
-   "Comedy",
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/to-all-the-boys-always-and-forever/",
-  "poster": "assets/posters/to-all-the-boys-always-and-forever.jpg"
- },
- {
-  "title": "Dune",
-  "year": 2021,
-  "genres": [
-   "Sci-fi",
-   "Adventure"
-  ],
-  "url": "https://letterboxd.com/film/dune-2021/",
-  "poster": "assets/posters/dune-2021.jpg"
- },
- {
-  "title": "Dune: Part Two",
-  "year": 2024,
-  "genres": [
    "Adventure",
    "Sci-fi"
   ],
-  "url": "https://letterboxd.com/film/dune-part-two/",
-  "poster": "assets/posters/dune-part-two.jpg"
+  "url": "https://letterboxd.com/film/the-adam-project/",
+  "poster": "assets/posters/the-adam-project.jpg"
  },
  {
-  "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
-  "year": 2005,
+  "title": "The Amazing Spider-Man",
+  "year": 2012,
   "genres": [
-   "Fantasy",
-   "Family",
+   "Sci-fi",
+   "Adventure",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/the-amazing-spider-man-2012/",
+  "poster": "assets/posters/the-amazing-spider-man-2012.jpg"
+ },
+ {
+  "title": "The Amazing Spider-Man 2",
+  "year": 2014,
+  "genres": [
+   "Sci-fi",
+   "Action",
    "Adventure"
   ],
-  "url": "https://letterboxd.com/film/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe/",
-  "poster": "assets/posters/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe.jpg"
+  "url": "https://letterboxd.com/film/the-amazing-spider-man-2/",
+  "poster": "assets/posters/the-amazing-spider-man-2.jpg"
  },
  {
   "title": "The Chronicles of Narnia: Prince Caspian",
@@ -595,6 +1984,17 @@ window.LOG = [
   "poster": "assets/posters/the-chronicles-of-narnia-prince-caspian.jpg"
  },
  {
+  "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+  "year": 2005,
+  "genres": [
+   "Fantasy",
+   "Family",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe/",
+  "poster": "assets/posters/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe.jpg"
+ },
+ {
   "title": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
   "year": 2010,
   "genres": [
@@ -606,15 +2006,182 @@ window.LOG = [
   "poster": "assets/posters/the-chronicles-of-narnia-the-voyage-of-the-dawn-treader.jpg"
  },
  {
-  "title": "Suicide Squad",
-  "year": 2016,
+  "title": "The Dictator",
+  "year": 2012,
+  "genres": [
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/the-dictator-2012/",
+  "poster": "assets/posters/the-dictator-2012.jpg"
+ },
+ {
+  "title": "The Drama",
+  "year": 2026,
+  "genres": [
+   "Romance",
+   "Drama",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/the-drama/",
+  "poster": "assets/posters/the-drama.jpg"
+ },
+ {
+  "title": "The Girlfriend",
+  "year": 2025,
+  "genres": [
+   "Mystery",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/the-girlfriend-2025/",
+  "poster": "assets/posters/the-girlfriend-2025.jpg"
+ },
+ {
+  "title": "The Good Nurse",
+  "year": 2022,
+  "genres": [
+   "Mystery",
+   "Crime",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/the-good-nurse/",
+  "poster": "assets/posters/the-good-nurse.jpg"
+ },
+ {
+  "title": "The Hobbit: An Unexpected Journey",
+  "year": 2012,
+  "genres": [
+   "Fantasy",
+   "Action",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/the-hobbit-an-unexpected-journey/",
+  "poster": "assets/posters/the-hobbit-an-unexpected-journey.jpg"
+ },
+ {
+  "title": "The Hobbit: The Battle of the Five Armies",
+  "year": 2014,
+  "genres": [
+   "Fantasy",
+   "Action",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/the-hobbit-the-battle-of-the-five-armies-2014/",
+  "poster": "assets/posters/the-hobbit-the-battle-of-the-five-armies-2014.jpg"
+ },
+ {
+  "title": "The Hobbit: The Desolation of Smaug",
+  "year": 2013,
   "genres": [
    "Action",
+   "Fantasy",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/the-hobbit-the-desolation-of-smaug/",
+  "poster": "assets/posters/the-hobbit-the-desolation-of-smaug.jpg"
+ },
+ {
+  "title": "The Housemaid",
+  "year": 2025,
+  "genres": [
+   "Thriller",
+   "Mystery"
+  ],
+  "url": "https://letterboxd.com/film/the-housemaid-2025/",
+  "poster": "assets/posters/the-housemaid-2025.jpg"
+ },
+ {
+  "title": "The Indrani Mukerjea Story: Buried Truth",
+  "year": 2024,
+  "genres": [
+   "Documentary",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/the-indrani-mukerjea-story-buried-truth-2024/",
+  "poster": "assets/posters/the-indrani-mukerjea-story-buried-truth-2024.jpg"
+ },
+ {
+  "title": "The Last House",
+  "year": 2026,
+  "genres": [
+   "Sci-fi",
+   "Horror"
+  ],
+  "url": "https://letterboxd.com/film/the-last-house-2026/",
+  "poster": "assets/posters/the-last-house-2026.jpg"
+ },
+ {
+  "title": "The Lord of the Rings: The Fellowship of the Ring",
+  "year": 2001,
+  "genres": [
    "Adventure",
+   "Action",
    "Fantasy"
   ],
-  "url": "https://letterboxd.com/film/suicide-squad-2016/",
-  "poster": "assets/posters/suicide-squad-2016.jpg"
+  "url": "https://letterboxd.com/film/the-lord-of-the-rings-the-fellowship-of-the-ring/",
+  "poster": "assets/posters/the-lord-of-the-rings-the-fellowship-of-the-ring.jpg"
+ },
+ {
+  "title": "The Lord of the Rings: The Return of the King",
+  "year": 2003,
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/the-lord-of-the-rings-the-return-of-the-king/",
+  "poster": "assets/posters/the-lord-of-the-rings-the-return-of-the-king.jpg"
+ },
+ {
+  "title": "The Lord of the Rings: The Two Towers",
+  "year": 2002,
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/the-lord-of-the-rings-the-two-towers/",
+  "poster": "assets/posters/the-lord-of-the-rings-the-two-towers.jpg"
+ },
+ {
+  "title": "The Lunchbox",
+  "year": 2013,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/the-lunchbox/",
+  "poster": "assets/posters/the-lunchbox.jpg"
+ },
+ {
+  "title": "The Odyssey",
+  "year": 2026,
+  "genres": [
+   "Adventure",
+   "Action",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/the-odyssey-2026/",
+  "poster": "assets/posters/the-odyssey-2026.jpg"
+ },
+ {
+  "title": "The Package",
+  "year": 2018,
+  "genres": [
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/the-package-2018/",
+  "poster": "assets/posters/the-package-2018.jpg"
+ },
+ {
+  "title": "The Sky Is Pink",
+  "year": 2019,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/the-sky-is-pink/",
+  "poster": "assets/posters/the-sky-is-pink.jpg"
  },
  {
   "title": "The Suicide Squad",
@@ -626,6 +2193,171 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/the-suicide-squad/",
   "poster": "assets/posters/the-suicide-squad.jpg"
+ },
+ {
+  "title": "The Watchers",
+  "year": 2024,
+  "genres": [
+   "Mystery",
+   "Horror",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/the-watchers-2024/",
+  "poster": "assets/posters/the-watchers-2024.jpg"
+ },
+ {
+  "title": "They Call Him OG",
+  "year": 2025,
+  "genres": [
+   "Thriller",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/they-call-him-og/",
+  "poster": "assets/posters/they-call-him-og.jpg"
+ },
+ {
+  "title": "Thoda Pyaar Thoda Magic",
+  "year": 2008,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/thoda-pyaar-thoda-magic/",
+  "poster": "assets/posters/thoda-pyaar-thoda-magic.jpg"
+ },
+ {
+  "title": "Thrash",
+  "year": 2026,
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/thrash/",
+  "poster": "assets/posters/thrash.jpg"
+ },
+ {
+  "title": "To All the Boys I've Loved Before",
+  "year": 2018,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/to-all-the-boys-ive-loved-before/",
+  "poster": "assets/posters/to-all-the-boys-ive-loved-before.jpg"
+ },
+ {
+  "title": "To All the Boys: Always and Forever",
+  "year": 2021,
+  "genres": [
+   "Comedy",
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/to-all-the-boys-always-and-forever/",
+  "poster": "assets/posters/to-all-the-boys-always-and-forever.jpg"
+ },
+ {
+  "title": "To All the Boys: P.S. I Still Love You",
+  "year": 2020,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/to-all-the-boys-ps-i-still-love-you/",
+  "poster": "assets/posters/to-all-the-boys-ps-i-still-love-you.jpg"
+ },
+ {
+  "title": "To Kill a Tiger",
+  "year": 2022,
+  "genres": [
+   "Documentary"
+  ],
+  "url": "https://letterboxd.com/film/to-kill-a-tiger/",
+  "poster": "assets/posters/to-kill-a-tiger.jpg"
+ },
+ {
+  "title": "Trap",
+  "year": 2024,
+  "genres": [
+   "Crime",
+   "Horror",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/trap-2024/",
+  "poster": "assets/posters/trap-2024.jpg"
+ },
+ {
+  "title": "True Beauty",
+  "year": 2020,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/true-beauty/",
+  "poster": "assets/posters/true-beauty.jpg"
+ },
+ {
+  "title": "Undertone",
+  "year": 2025,
+  "genres": [
+   "Horror",
+   "Mystery"
+  ],
+  "url": "https://letterboxd.com/film/undertone-2025/",
+  "poster": "assets/posters/undertone-2025.jpg"
+ },
+ {
+  "title": "Veer-Zaara",
+  "year": 2004,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/veer-zaara/",
+  "poster": "assets/posters/veer-zaara.jpg"
+ },
+ {
+  "title": "What a Girl Wants",
+  "year": 2003,
+  "genres": [
+   "Romance",
+   "Drama",
+   "Comedy",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/what-a-girl-wants/",
+  "poster": "assets/posters/what-a-girl-wants.jpg"
+ },
+ {
+  "title": "Wild Wild Punjab",
+  "year": 2024,
+  "genres": [
+   "Comedy",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/wild-wild-punjab/",
+  "poster": "assets/posters/wild-wild-punjab.jpg"
+ },
+ {
+  "title": "Yeh Dillagi",
+  "year": 1994,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/yeh-dillagi/",
+  "poster": "assets/posters/yeh-dillagi.jpg"
+ },
+ {
+  "title": "Yeh Jawaani Hai Deewani",
+  "year": 2013,
+  "genres": [
+   "Romance",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/yeh-jawaani-hai-deewani-2013/",
+  "poster": "assets/posters/yeh-jawaani-hai-deewani-2013.jpg"
  },
  {
   "title": "Zathura: A Space Adventure",
@@ -648,1737 +2380,5 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/zindagi-na-milegi-dobara/",
   "poster": "assets/posters/zindagi-na-milegi-dobara.jpg"
- },
- {
-  "title": "Dhadak 2",
-  "year": 2025,
-  "genres": [
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/dhadak-2/",
-  "poster": "assets/posters/dhadak-2.jpg"
- },
- {
-  "title": "Yeh Jawaani Hai Deewani",
-  "year": 2013,
-  "genres": [
-   "Romance",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/yeh-jawaani-hai-deewani-2013/",
-  "poster": "assets/posters/yeh-jawaani-hai-deewani-2013.jpg"
- },
- {
-  "title": "Luck by Chance",
-  "year": 2009,
-  "genres": [
-   "Romance",
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/luck-by-chance/",
-  "poster": "assets/posters/luck-by-chance.jpg"
- },
- {
-  "title": "Main Hoon Na",
-  "year": 2004,
-  "genres": [
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/main-hoon-na/",
-  "poster": "assets/posters/main-hoon-na.jpg"
- },
- {
-  "title": "Dolly Kitty Aur Woh Chamakte Sitare",
-  "year": 2020,
-  "genres": [
-   "Drama",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/dolly-kitty-aur-woh-chamakte-sitare/",
-  "poster": "assets/posters/dolly-kitty-aur-woh-chamakte-sitare.jpg"
- },
- {
-  "title": "Ginny Weds Sunny",
-  "year": 2020,
-  "genres": [
-   "Family",
-   "Comedy",
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/ginny-weds-sunny/",
-  "poster": "assets/posters/ginny-weds-sunny.jpg"
- },
- {
-  "title": "Jab Tak Hai Jaan",
-  "year": 2012,
-  "genres": [
-   "Music",
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/jab-tak-hai-jaan/",
-  "poster": "assets/posters/jab-tak-hai-jaan.jpg"
- },
- {
-  "title": "Om Shanti Om",
-  "year": 2007,
-  "genres": [
-   "Comedy",
-   "Fantasy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/om-shanti-om/",
-  "poster": "assets/posters/om-shanti-om.jpg"
- },
- {
-  "title": "Haseen Dillruba",
-  "year": 2021,
-  "genres": [
-   "Thriller",
-   "Romance",
-   "Mystery"
-  ],
-  "url": "https://letterboxd.com/film/haseen-dillruba/",
-  "poster": "assets/posters/haseen-dillruba.jpg"
- },
- {
-  "title": "Phir Aayi Hasseen Dillruba",
-  "year": 2024,
-  "genres": [
-   "Mystery",
-   "Romance",
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/phir-aayi-hasseen-dillruba/",
-  "poster": "assets/posters/phir-aayi-hasseen-dillruba.jpg"
- },
- {
-  "title": "Mohabbatein",
-  "year": 2000,
-  "genres": [
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/mohabbatein/",
-  "poster": "assets/posters/mohabbatein.jpg"
- },
- {
-  "title": "Khel Khel Mein",
-  "year": 2024,
-  "genres": [
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/khel-khel-mein-2024/",
-  "poster": "assets/posters/khel-khel-mein-2024.jpg"
- },
- {
-  "title": "True Beauty",
-  "year": 2020,
-  "genres": [
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/true-beauty/",
-  "poster": "assets/posters/true-beauty.jpg"
- },
- {
-  "title": "Khufiya",
-  "year": 2023,
-  "genres": [
-   "Crime",
-   "Mystery",
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/khufiya/",
-  "poster": "assets/posters/khufiya.jpg"
- },
- {
-  "title": "Band Baaja Baaraat",
-  "year": 2010,
-  "genres": [
-   "Romance",
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/band-baaja-baaraat/",
-  "poster": "assets/posters/band-baaja-baaraat.jpg"
- },
- {
-  "title": "Kuch Kuch Hota Hai",
-  "year": 1998,
-  "genres": [
-   "Comedy",
-   "Drama",
-   "Romance",
-   "Music"
-  ],
-  "url": "https://letterboxd.com/film/kuch-kuch-hota-hai/",
-  "poster": "assets/posters/kuch-kuch-hota-hai.jpg"
- },
- {
-  "title": "How to Lose a Guy in 10 Days",
-  "year": 2003,
-  "genres": [
-   "Comedy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/how-to-lose-a-guy-in-10-days/",
-  "poster": "assets/posters/how-to-lose-a-guy-in-10-days.jpg"
- },
- {
-  "title": "Man of Steel",
-  "year": 2013,
-  "genres": [
-   "Action",
-   "Adventure",
-   "Sci-fi"
-  ],
-  "url": "https://letterboxd.com/film/man-of-steel/",
-  "poster": "assets/posters/man-of-steel.jpg"
- },
- {
-  "title": "Jaane Jaan",
-  "year": 2023,
-  "genres": [
-   "Drama",
-   "Thriller",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/jaane-jaan/",
-  "poster": "assets/posters/jaane-jaan.jpg"
- },
- {
-  "title": "Dhoom Dhaam",
-  "year": 2025,
-  "genres": [
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/dhoom-dhaam/",
-  "poster": "assets/posters/dhoom-dhaam.jpg"
- },
- {
-  "title": "Happy New Year",
-  "year": 2014,
-  "genres": [
-   "Crime",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/happy-new-year-2014/",
-  "poster": "assets/posters/happy-new-year-2014.jpg"
- },
- {
-  "title": "Metro... In Dino",
-  "year": 2025,
-  "genres": [
-   "Comedy",
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/metro-in-dino/",
-  "poster": "assets/posters/metro-in-dino.jpg"
- },
- {
-  "title": "Gangubai Kathiawadi",
-  "year": 2022,
-  "genres": [
-   "Drama",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/gangubai-kathiawadi/",
-  "poster": "assets/posters/gangubai-kathiawadi.jpg"
- },
- {
-  "title": "Dear Zindagi",
-  "year": 2016,
-  "genres": [
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/dear-zindagi/",
-  "poster": "assets/posters/dear-zindagi.jpg"
- },
- {
-  "title": "Kabhi Khushi Kabhie Gham",
-  "year": 2001,
-  "genres": [
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/kabhi-khushi-kabhie-gham/",
-  "poster": "assets/posters/kabhi-khushi-kabhie-gham.jpg"
- },
- {
-  "title": "Crew",
-  "year": 2024,
-  "genres": [
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/crew-2024/",
-  "poster": "assets/posters/crew-2024.jpg"
- },
- {
-  "title": "Mujhse Dosti Karoge",
-  "year": 2002,
-  "genres": [
-   "Comedy",
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/mujhse-dosti-karoge/",
-  "poster": "assets/posters/mujhse-dosti-karoge.jpg"
- },
- {
-  "title": "Laapataa Ladies",
-  "year": 2023,
-  "genres": [
-   "Drama",
-   "Comedy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/laapataa-ladies/",
-  "poster": "assets/posters/laapataa-ladies.jpg"
- },
- {
-  "title": "Dunki",
-  "year": 2023,
-  "genres": [
-   "Adventure",
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/dunki/",
-  "poster": "assets/posters/dunki.jpg"
- },
- {
-  "title": "Aaina",
-  "year": 1993,
-  "genres": [
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/aaina/",
-  "poster": "assets/posters/aaina.jpg"
- },
- {
-  "title": "Do Patti",
-  "year": 2024,
-  "genres": [
-   "Thriller",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/do-patti/",
-  "poster": "assets/posters/do-patti.jpg"
- },
- {
-  "title": "Badrinath Ki Dulhania",
-  "year": 2017,
-  "genres": [
-   "Drama",
-   "Comedy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/badrinath-ki-dulhania-2017/",
-  "poster": "assets/posters/badrinath-ki-dulhania-2017.jpg"
- },
- {
-  "title": "De De Pyaar De",
-  "year": 2019,
-  "genres": [
-   "Comedy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/de-de-pyaar-de/",
-  "poster": "assets/posters/de-de-pyaar-de.jpg"
- },
- {
-  "title": "De De Pyaar De 2",
-  "year": 2025,
-  "genres": [
-   "Comedy",
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/de-de-pyaar-de-2/",
-  "poster": "assets/posters/de-de-pyaar-de-2.jpg"
- },
- {
-  "title": "Swades",
-  "year": 2004,
-  "genres": [
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/swades/",
-  "poster": "assets/posters/swades.jpg"
- },
- {
-  "title": "Dangal",
-  "year": 2016,
-  "genres": [
-   "Comedy",
-   "Family",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/dangal/",
-  "poster": "assets/posters/dangal.jpg"
- },
- {
-  "title": "Main Vaapas Aaunga",
-  "year": 2026,
-  "genres": [
-   "Romance",
-   "Mystery",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/main-vaapas-aaunga/",
-  "poster": "assets/posters/main-vaapas-aaunga.jpg"
- },
- {
-  "title": "Talaash",
-  "year": 2012,
-  "genres": [
-   "Drama",
-   "Thriller",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/talaash/",
-  "poster": "assets/posters/talaash.jpg"
- },
- {
-  "title": "Awarapan",
-  "year": 2007,
-  "genres": [
-   "Drama",
-   "Action",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/awarapan/",
-  "poster": "assets/posters/awarapan.jpg"
- },
- {
-  "title": "Dhurandhar",
-  "year": 2025,
-  "genres": [
-   "Thriller",
-   "Crime",
-   "Action"
-  ],
-  "url": "https://letterboxd.com/film/dhurandhar/",
-  "poster": "assets/posters/dhurandhar.jpg"
- },
- {
-  "title": "Dhurandhar 2",
-  "year": 2026,
-  "genres": [
-   "Crime",
-   "Action",
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/dhurandhar-the-revenge/",
-  "poster": "assets/posters/dhurandhar-the-revenge.jpg"
- },
- {
-  "title": "Article 370",
-  "year": 2024,
-  "genres": [
-   "Action",
-   "Thriller",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/article-370/",
-  "poster": "assets/posters/article-370.jpg"
- },
- {
-  "title": "Dil Chahta Hai",
-  "year": 2001,
-  "genres": [
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/dil-chahta-hai/",
-  "poster": "assets/posters/dil-chahta-hai.jpg"
- },
- {
-  "title": "Cocktail",
-  "year": 2012,
-  "genres": [
-   "Comedy",
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/cocktail-2012/",
-  "poster": "assets/posters/cocktail-2012.jpg"
- },
- {
-  "title": "Dil To Pagal Hai",
-  "year": 1997,
-  "genres": [
-   "Comedy",
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/dil-to-pagal-hai/",
-  "poster": "assets/posters/dil-to-pagal-hai.jpg"
- },
- {
-  "title": "Maharaja",
-  "year": 2024,
-  "genres": [
-   "Mystery",
-   "Thriller",
-   "Action"
-  ],
-  "url": "https://letterboxd.com/film/maharaja-2024/",
-  "poster": "assets/posters/maharaja-2024.jpg"
- },
- {
-  "title": "Maharaj",
-  "year": 2024,
-  "genres": [
-   "History",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/maharaj/",
-  "poster": "assets/posters/maharaj.jpg"
- },
- {
-  "title": "Kalank",
-  "year": 2019,
-  "genres": [
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/kalank/",
-  "poster": "assets/posters/kalank.jpg"
- },
- {
-  "title": "Monica, O My Darling",
-  "year": 2022,
-  "genres": [
-   "Thriller",
-   "Drama",
-   "Mystery",
-   "Comedy",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/monica-o-my-darling/",
-  "poster": "assets/posters/monica-o-my-darling.jpg"
- },
- {
-  "title": "Sector 36",
-  "year": 2024,
-  "genres": [
-   "Thriller",
-   "Crime",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/sector-36/",
-  "poster": "assets/posters/sector-36.jpg"
- },
- {
-  "title": "The Girlfriend",
-  "year": 2025,
-  "genres": [
-   "Mystery",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/the-girlfriend-2025/",
-  "poster": "assets/posters/the-girlfriend-2025.jpg"
- },
- {
-  "title": "Fukrey",
-  "year": 2013,
-  "genres": [
-   "Drama",
-   "Comedy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/fukrey/",
-  "poster": "assets/posters/fukrey.jpg"
- },
- {
-  "title": "Kabhi Alvida Naa Kehna",
-  "year": 2006,
-  "genres": [
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/kabhi-alvida-naa-kehna/",
-  "poster": "assets/posters/kabhi-alvida-naa-kehna.jpg"
- },
- {
-  "title": "OK Jaanu",
-  "year": 2017,
-  "genres": [
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/ok-jaanu/",
-  "poster": "assets/posters/ok-jaanu.jpg"
- },
- {
-  "title": "Badla",
-  "year": 2019,
-  "genres": [
-   "Crime",
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/badla/",
-  "poster": "assets/posters/badla.jpg"
- },
- {
-  "title": "Mere Brother Ki Dulhan",
-  "year": 2011,
-  "genres": [
-   "Comedy",
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/mere-brother-ki-dulhan/",
-  "poster": "assets/posters/mere-brother-ki-dulhan.jpg"
- },
- {
-  "title": "Student of the Year",
-  "year": 2012,
-  "genres": [
-   "Drama",
-   "Comedy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/student-of-the-year/",
-  "poster": "assets/posters/student-of-the-year.jpg"
- },
- {
-  "title": "Raat Akeli Hai",
-  "year": 2020,
-  "genres": [
-   "Mystery",
-   "Thriller",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/raat-akeli-hai/",
-  "poster": "assets/posters/raat-akeli-hai.jpg"
- },
- {
-  "title": "Dilwale",
-  "year": 2015,
-  "genres": [
-   "Crime",
-   "Comedy",
-   "Action"
-  ],
-  "url": "https://letterboxd.com/film/dilwale-2015/",
-  "poster": "assets/posters/dilwale-2015.jpg"
- },
- {
-  "title": "Karthik Calling Karthik",
-  "year": 2010,
-  "genres": [
-   "Mystery",
-   "Romance",
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/karthik-calling-karthik/",
-  "poster": "assets/posters/karthik-calling-karthik.jpg"
- },
- {
-  "title": "Dream Girl",
-  "year": 2019,
-  "genres": [],
-  "url": "https://letterboxd.com/film/dream-girl-2019/",
-  "poster": "assets/posters/dream-girl-2019.jpg"
- },
- {
-  "title": "Haq",
-  "year": 2025,
-  "genres": [
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/haq-2025/",
-  "poster": "assets/posters/haq-2025.jpg"
- },
- {
-  "title": "Sui Dhaaga",
-  "year": 2018,
-  "genres": [
-   "Comedy",
-   "Family",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/sui-dhaaga/",
-  "poster": "assets/posters/sui-dhaaga.jpg"
- },
- {
-  "title": "Guru",
-  "year": 2007,
-  "genres": [
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/guru-2007/",
-  "poster": "assets/posters/guru-2007.jpg"
- },
- {
-  "title": "Doctor G",
-  "year": 2022,
-  "genres": [
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/doctor-g/",
-  "poster": "assets/posters/doctor-g.jpg"
- },
- {
-  "title": "Bachna Ae Haseeno",
-  "year": 2008,
-  "genres": [
-   "Comedy",
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/bachna-ae-haseeno-2008/",
-  "poster": "assets/posters/bachna-ae-haseeno-2008.jpg"
- },
- {
-  "title": "Fan",
-  "year": 2016,
-  "genres": [
-   "Thriller",
-   "Action",
-   "Adventure"
-  ],
-  "url": "https://letterboxd.com/film/fan-2016/",
-  "poster": "assets/posters/fan-2016.jpg"
- },
- {
-  "title": "Badhaai Do",
-  "year": 2022,
-  "genres": [
-   "Drama",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/badhaai-do/",
-  "poster": "assets/posters/badhaai-do.jpg"
- },
- {
-  "title": "Chalte Chalte",
-  "year": 2003,
-  "genres": [
-   "Comedy",
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/chalte-chalte/",
-  "poster": "assets/posters/chalte-chalte.jpg"
- },
- {
-  "title": "Hasee Toh Phasee",
-  "year": 2014,
-  "genres": [
-   "Comedy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/hasee-toh-phasee/",
-  "poster": "assets/posters/hasee-toh-phasee.jpg"
- },
- {
-  "title": "Ittefaq",
-  "year": 2017,
-  "genres": [
-   "Thriller",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/ittefaq/",
-  "poster": "assets/posters/ittefaq.jpg"
- },
- {
-  "title": "Darr",
-  "year": 1993,
-  "genres": [
-   "Romance",
-   "Action",
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/darr/",
-  "poster": "assets/posters/darr.jpg"
- },
- {
-  "title": "Daawat-e-Ishq",
-  "year": 2014,
-  "genres": [
-   "Comedy",
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/daawat-e-ishq/",
-  "poster": "assets/posters/daawat-e-ishq.jpg"
- },
- {
-  "title": "Salaam Namaste",
-  "year": 2005,
-  "genres": [
-   "Comedy",
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/salaam-namaste-2005/",
-  "poster": "assets/posters/salaam-namaste-2005.jpg"
- },
- {
-  "title": "The Dictator",
-  "year": 2012,
-  "genres": [
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/the-dictator-2012/",
-  "poster": "assets/posters/the-dictator-2012.jpg"
- },
- {
-  "title": "Ludo",
-  "year": 2020,
-  "genres": [
-   "Comedy",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/ludo-2020/",
-  "poster": "assets/posters/ludo-2020.jpg"
- },
- {
-  "title": "Bhool Bhulaiyaa",
-  "year": 2007,
-  "genres": [
-   "Thriller",
-   "Comedy",
-   "Horror"
-  ],
-  "url": "https://letterboxd.com/film/bhool-bhulaiyaa/",
-  "poster": "assets/posters/bhool-bhulaiyaa.jpg"
- },
- {
-  "title": "Bajrangi Bhaijaan",
-  "year": 2015,
-  "genres": [
-   "Drama",
-   "Music"
-  ],
-  "url": "https://letterboxd.com/film/bajrangi-bhaijaan/",
-  "poster": "assets/posters/bajrangi-bhaijaan.jpg"
- },
- {
-  "title": "RRR",
-  "year": 2022,
-  "genres": [
-   "History",
-   "Action",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/rrr/",
-  "poster": "assets/posters/rrr.jpg"
- },
- {
-  "title": "Pati Patni Aur Woh",
-  "year": 2019,
-  "genres": [
-   "Comedy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/pati-patni-aur-woh-2019/",
-  "poster": "assets/posters/pati-patni-aur-woh-2019.jpg"
- },
- {
-  "title": "Ikka",
-  "year": 2026,
-  "genres": [
-   "Thriller",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/ikka-2026/",
-  "poster": "assets/posters/ikka-2026.jpg"
- },
- {
-  "title": "Ek Chatur Naar",
-  "year": 2025,
-  "genres": [
-   "Crime",
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/ek-chatur-naar/",
-  "poster": "assets/posters/ek-chatur-naar.jpg"
- },
- {
-  "title": "HIT: The First Case",
-  "year": 2022,
-  "genres": [
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/hit-the-first-case-2022/",
-  "poster": "assets/posters/hit-the-first-case-2022.jpg"
- },
- {
-  "title": "Life in a... Metro",
-  "year": 2007,
-  "genres": [
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/life-in-a-metro/",
-  "poster": "assets/posters/life-in-a-metro.jpg"
- },
- {
-  "title": "Bulbbul",
-  "year": 2020,
-  "genres": [
-   "Thriller",
-   "Horror",
-   "Fantasy"
-  ],
-  "url": "https://letterboxd.com/film/bulbbul/",
-  "poster": "assets/posters/bulbbul.jpg"
- },
- {
-  "title": "Senior Year",
-  "year": 2022,
-  "genres": [
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/senior-year-2022/",
-  "poster": "assets/posters/senior-year-2022.jpg"
- },
- {
-  "title": "Wild Wild Punjab",
-  "year": 2024,
-  "genres": [
-   "Comedy",
-   "Adventure"
-  ],
-  "url": "https://letterboxd.com/film/wild-wild-punjab/",
-  "poster": "assets/posters/wild-wild-punjab.jpg"
- },
- {
-  "title": "Lamhe",
-  "year": 1991,
-  "genres": [
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/lamhe/",
-  "poster": "assets/posters/lamhe.jpg"
- },
- {
-  "title": "Gori Tere Pyaar Mein",
-  "year": 2013,
-  "genres": [
-   "Comedy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/gori-tere-pyaar-mein/",
-  "poster": "assets/posters/gori-tere-pyaar-mein.jpg"
- },
- {
-  "title": "Humpty Sharma Ki Dulhania",
-  "year": 2014,
-  "genres": [
-   "Romance",
-   "Drama",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/humpty-sharma-ki-dulhania/",
-  "poster": "assets/posters/humpty-sharma-ki-dulhania.jpg"
- },
- {
-  "title": "Yeh Dillagi",
-  "year": 1994,
-  "genres": [
-   "Comedy",
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/yeh-dillagi/",
-  "poster": "assets/posters/yeh-dillagi.jpg"
- },
- {
-  "title": "I Feel Pretty",
-  "year": 2018,
-  "genres": [
-   "Comedy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/i-feel-pretty/",
-  "poster": "assets/posters/i-feel-pretty.jpg"
- },
- {
-  "title": "The Adam Project",
-  "year": 2022,
-  "genres": [
-   "Comedy",
-   "Adventure",
-   "Sci-fi"
-  ],
-  "url": "https://letterboxd.com/film/the-adam-project/",
-  "poster": "assets/posters/the-adam-project.jpg"
- },
- {
-  "title": "Ladies vs Ricky Bahl",
-  "year": 2011,
-  "genres": [
-   "Comedy",
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/ladies-vs-ricky-bahl/",
-  "poster": "assets/posters/ladies-vs-ricky-bahl.jpg"
- },
- {
-  "title": "Ajeeb Daastaans",
-  "year": 2021,
-  "genres": [
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/ajeeb-daastaans/",
-  "poster": "assets/posters/ajeeb-daastaans.jpg"
- },
- {
-  "title": "Serious Men",
-  "year": 2020,
-  "genres": [
-   "Drama",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/serious-men/",
-  "poster": "assets/posters/serious-men.jpg"
- },
- {
-  "title": "Photograph",
-  "year": 2019,
-  "genres": [
-   "Thriller",
-   "Mystery"
-  ],
-  "url": "https://letterboxd.com/film/photograph-2019/",
-  "poster": "assets/posters/photograph-2019.jpg"
- },
- {
-  "title": "The Lunchbox",
-  "year": 2013,
-  "genres": [
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/the-lunchbox/",
-  "poster": "assets/posters/the-lunchbox.jpg"
- },
- {
-  "title": "Karwaan",
-  "year": 2018,
-  "genres": [
-   "Comedy",
-   "Adventure"
-  ],
-  "url": "https://letterboxd.com/film/karwaan/",
-  "poster": "assets/posters/karwaan.jpg"
- },
- {
-  "title": "Slumdog Millionaire",
-  "year": 2008,
-  "genres": [
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/slumdog-millionaire/",
-  "poster": "assets/posters/slumdog-millionaire.jpg"
- },
- {
-  "title": "A Death in the Gunj",
-  "year": 2016,
-  "genres": [
-   "Thriller",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/a-death-in-the-gunj/",
-  "poster": "assets/posters/a-death-in-the-gunj.jpg"
- },
- {
-  "title": "Margarita with a Straw",
-  "year": 2015,
-  "genres": [
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/margarita-with-a-straw/",
-  "poster": "assets/posters/margarita-with-a-straw.jpg"
- },
- {
-  "title": "Dev.D",
-  "year": 2009,
-  "genres": [
-   "Romance",
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/dev-d/",
-  "poster": "assets/posters/dev-d.jpg"
- },
- {
-  "title": "Manmarziyaan",
-  "year": 2018,
-  "genres": [
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/manmarziyaan/",
-  "poster": "assets/posters/manmarziyaan.jpg"
- },
- {
-  "title": "Rock On!!",
-  "year": 2008,
-  "genres": [
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/rock-on/",
-  "poster": "assets/posters/rock-on.jpg"
- },
- {
-  "title": "Rock On 2",
-  "year": 2016,
-  "genres": [
-   "Drama",
-   "Music"
-  ],
-  "url": "https://letterboxd.com/film/rock-on-2/",
-  "poster": "assets/posters/rock-on-2.jpg"
- },
- {
-  "title": "The Watchers",
-  "year": 2024,
-  "genres": [
-   "Mystery",
-   "Horror",
-   "Fantasy"
-  ],
-  "url": "https://letterboxd.com/film/the-watchers-2024/",
-  "poster": "assets/posters/the-watchers-2024.jpg"
- },
- {
-  "title": "What a Girl Wants",
-  "year": 2003,
-  "genres": [
-   "Romance",
-   "Drama",
-   "Comedy",
-   "Family"
-  ],
-  "url": "https://letterboxd.com/film/what-a-girl-wants/",
-  "poster": "assets/posters/what-a-girl-wants.jpg"
- },
- {
-  "title": "Trap",
-  "year": 2024,
-  "genres": [
-   "Crime",
-   "Horror",
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/trap-2024/",
-  "poster": "assets/posters/trap-2024.jpg"
- },
- {
-  "title": "The Last House",
-  "year": 2026,
-  "genres": [
-   "Sci-fi",
-   "Horror"
-  ],
-  "url": "https://letterboxd.com/film/the-last-house-2026/",
-  "poster": "assets/posters/the-last-house-2026.jpg"
- },
- {
-  "title": "Dum Laga Ke Haisha",
-  "year": 2015,
-  "genres": [
-   "Drama",
-   "Romance",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/dum-laga-ke-haisha/",
-  "poster": "assets/posters/dum-laga-ke-haisha.jpg"
- },
- {
-  "title": "Undertone",
-  "year": 2025,
-  "genres": [
-   "Horror",
-   "Mystery"
-  ],
-  "url": "https://letterboxd.com/film/undertone-2025/",
-  "poster": "assets/posters/undertone-2025.jpg"
- },
- {
-  "title": "Maa Behen",
-  "year": 2026,
-  "genres": [
-   "Comedy",
-   "Thriller",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/maa-behen/",
-  "poster": "assets/posters/maa-behen.jpg"
- },
- {
-  "title": "If Anything Happens I Love You",
-  "year": 2020,
-  "genres": [
-   "Drama",
-   "Animation"
-  ],
-  "url": "https://letterboxd.com/film/if-anything-happens-i-love-you/",
-  "poster": "assets/posters/if-anything-happens-i-love-you.jpg"
- },
- {
-  "title": "Thrash",
-  "year": 2026,
-  "genres": [
-   "Horror",
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/thrash/",
-  "poster": "assets/posters/thrash.jpg"
- },
- {
-  "title": "Blonde",
-  "year": 2022,
-  "genres": [
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/blonde-2022/",
-  "poster": "assets/posters/blonde-2022.jpg"
- },
- {
-  "title": "Qala",
-  "year": 2022,
-  "genres": [
-   "Drama",
-   "Music"
-  ],
-  "url": "https://letterboxd.com/film/qala/",
-  "poster": "assets/posters/qala.jpg"
- },
- {
-  "title": "Shuddh Desi Romance",
-  "year": 2013,
-  "genres": [
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/shuddh-desi-romance/",
-  "poster": "assets/posters/shuddh-desi-romance.jpg"
- },
- {
-  "title": "Curry & Cyanide: The Jolly Joseph Case",
-  "year": 2023,
-  "genres": [
-   "Documentary",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/curry-cyanide-the-jolly-joseph-case/",
-  "poster": "assets/posters/curry-cyanide-the-jolly-joseph-case.jpg"
- },
- {
-  "title": "To Kill a Tiger",
-  "year": 2022,
-  "genres": [
-   "Documentary"
-  ],
-  "url": "https://letterboxd.com/film/to-kill-a-tiger/",
-  "poster": "assets/posters/to-kill-a-tiger.jpg"
- },
- {
-  "title": "Talvar",
-  "year": 2015,
-  "genres": [
-   "Mystery",
-   "Thriller",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/talvar/",
-  "poster": "assets/posters/talvar.jpg"
- },
- {
-  "title": "Badmaash Company",
-  "year": 2010,
-  "genres": [
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/badmaash-company/",
-  "poster": "assets/posters/badmaash-company.jpg"
- },
- {
-  "title": "Paheli",
-  "year": 2005,
-  "genres": [
-   "Drama",
-   "Romance",
-   "Fantasy"
-  ],
-  "url": "https://letterboxd.com/film/paheli/",
-  "poster": "assets/posters/paheli.jpg"
- },
- {
-  "title": "Qarib Qarib Singlle",
-  "year": 2017,
-  "genres": [
-   "Drama",
-   "Romance",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/qarib-qarib-singlle/",
-  "poster": "assets/posters/qarib-qarib-singlle.jpg"
- },
- {
-  "title": "Thoda Pyaar Thoda Magic",
-  "year": 2008,
-  "genres": [
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/thoda-pyaar-thoda-magic/",
-  "poster": "assets/posters/thoda-pyaar-thoda-magic.jpg"
- },
- {
-  "title": "The Indrani Mukerjea Story: Buried Truth",
-  "year": 2024,
-  "genres": [
-   "Documentary",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/the-indrani-mukerjea-story-buried-truth-2024/",
-  "poster": "assets/posters/the-indrani-mukerjea-story-buried-truth-2024.jpg"
- },
- {
-  "title": "Daayra",
-  "year": 2026,
-  "genres": [
-   "Crime",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/daayra/",
-  "poster": "assets/posters/daayra.jpg"
- },
- {
-  "title": "Gajab Raat",
-  "year": 2026,
-  "genres": [
-   "Crime",
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/gajab-raat/",
-  "poster": "assets/posters/gajab-raat.jpg"
- },
- {
-  "title": "Luv Ka The End",
-  "year": 2011,
-  "genres": [
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/luv-ka-the-end/",
-  "poster": "assets/posters/luv-ka-the-end.jpg"
- },
- {
-  "title": "Murder Mubarak",
-  "year": 2024,
-  "genres": [
-   "Comedy",
-   "Thriller",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/murder-mubarak/",
-  "poster": "assets/posters/murder-mubarak.jpg"
- },
- {
-  "title": "The Package",
-  "year": 2018,
-  "genres": [
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/the-package-2018/",
-  "poster": "assets/posters/the-package-2018.jpg"
- },
- {
-  "title": "Tashan",
-  "year": 2008,
-  "genres": [
-   "Action",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/tashan/",
-  "poster": "assets/posters/tashan.jpg"
- },
- {
-  "title": "Mimi",
-  "year": 2021,
-  "genres": [
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/mimi-2021/",
-  "poster": "assets/posters/mimi-2021.jpg"
- },
- {
-  "title": "Honeymoon Travels Pvt. Ltd.",
-  "year": 2007,
-  "genres": [
-   "Comedy",
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/honeymoon-travels-pvt-ltd/",
-  "poster": "assets/posters/honeymoon-travels-pvt-ltd.jpg"
- },
- {
-  "title": "They Call Him OG",
-  "year": 2025,
-  "genres": [
-   "Thriller",
-   "Action"
-  ],
-  "url": "https://letterboxd.com/film/they-call-him-og/",
-  "poster": "assets/posters/they-call-him-og.jpg"
- },
- {
-  "title": "Agneepath",
-  "year": 2012,
-  "genres": [
-   "Drama",
-   "Action",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/agneepath-2012/",
-  "poster": "assets/posters/agneepath-2012.jpg"
- },
- {
-  "title": "Kho Gaye Hum Kahan",
-  "year": 2023,
-  "genres": [
-   "Drama",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/kho-gaye-hum-kahan/",
-  "poster": "assets/posters/kho-gaye-hum-kahan.jpg"
- },
- {
-  "title": "Ek Ladki Ko Dekha Toh Aisa Laga",
-  "year": 2019,
-  "genres": [
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/ek-ladki-ko-dekha-toh-aisa-laga/",
-  "poster": "assets/posters/ek-ladki-ko-dekha-toh-aisa-laga.jpg"
- },
- {
-  "title": "Mandala Murders",
-  "year": 2025,
-  "genres": [
-   "Mystery",
-   "Drama",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/mandala-murders/",
-  "poster": "assets/posters/mandala-murders.jpg"
- },
- {
-  "title": "Pagglait",
-  "year": 2021,
-  "genres": [
-   "Drama",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/pagglait-2021/",
-  "poster": "assets/posters/pagglait-2021.jpg"
- },
- {
-  "title": "Rockstar",
-  "year": 2011,
-  "genres": [
-   "Romance",
-   "Drama",
-   "Music"
-  ],
-  "url": "https://letterboxd.com/film/rockstar/",
-  "poster": "assets/posters/rockstar.jpg"
- },
- {
-  "title": "Laila Majnu",
-  "year": 2018,
-  "genres": [
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/laila-majnu-2018/",
-  "poster": "assets/posters/laila-majnu-2018.jpg"
- },
- {
-  "title": "Tamasha",
-  "year": 2015,
-  "genres": [
-   "Romance",
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/tamasha-2015/",
-  "poster": "assets/posters/tamasha-2015.jpg"
- },
- {
-  "title": "Veer-Zaara",
-  "year": 2004,
-  "genres": [
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/veer-zaara/",
-  "poster": "assets/posters/veer-zaara.jpg"
- },
- {
-  "title": "Chak De! India",
-  "year": 2007,
-  "genres": [
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/chak-de-india/",
-  "poster": "assets/posters/chak-de-india.jpg"
- },
- {
-  "title": "PK",
-  "year": 2014,
-  "genres": [
-   "Comedy",
-   "Sci-fi",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/pk/",
-  "poster": "assets/posters/pk.jpg"
- },
- {
-  "title": "Rab Ne Bana Di Jodi",
-  "year": 2008,
-  "genres": [
-   "Romance",
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/rab-ne-bana-di-jodi-2008/",
-  "poster": "assets/posters/rab-ne-bana-di-jodi-2008.jpg"
- },
- {
-  "title": "The Housemaid",
-  "year": 2025,
-  "genres": [
-   "Thriller",
-   "Mystery"
-  ],
-  "url": "https://letterboxd.com/film/the-housemaid-2025/",
-  "poster": "assets/posters/the-housemaid-2025.jpg"
- },
- {
-  "title": "The Drama",
-  "year": 2026,
-  "genres": [
-   "Romance",
-   "Drama",
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/the-drama/",
-  "poster": "assets/posters/the-drama.jpg"
- },
- {
-  "title": "Housefull",
-  "year": 2010,
-  "genres": [
-   "Comedy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/housefull-2010/",
-  "poster": "assets/posters/housefull-2010.jpg"
- },
- {
-  "title": "Chor Nikal Ke Bhaga",
-  "year": 2023,
-  "genres": [
-   "Crime",
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/chor-nikal-ke-bhaga/",
-  "poster": "assets/posters/chor-nikal-ke-bhaga.jpg"
- },
- {
-  "title": "Chennai Express",
-  "year": 2013,
-  "genres": [
-   "Comedy",
-   "Action",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/chennai-express-2013/",
-  "poster": "assets/posters/chennai-express-2013.jpg"
- },
- {
-  "title": "Omkara",
-  "year": 2006,
-  "genres": [
-   "Drama",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/omkara/",
-  "poster": "assets/posters/omkara.jpg"
- },
- {
-  "title": "English Vinglish",
-  "year": 2012,
-  "genres": [
-   "Family",
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/english-vinglish/",
-  "poster": "assets/posters/english-vinglish.jpg"
- },
- {
-  "title": "Sanju",
-  "year": 2018,
-  "genres": [
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/sanju/",
-  "poster": "assets/posters/sanju.jpg"
- },
- {
-  "title": "Padmaavat",
-  "year": 2018,
-  "genres": [
-   "History",
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/padmaavat/",
-  "poster": "assets/posters/padmaavat.jpg"
- },
- {
-  "title": "Interstellar",
-  "year": 2014,
-  "genres": [
-   "Sci-fi",
-   "Drama",
-   "Adventure"
-  ],
-  "url": "https://letterboxd.com/film/interstellar-2014/",
-  "poster": "assets/posters/interstellar-2014.jpg"
- },
- {
-  "title": "Shutter Island",
-  "year": 2010,
-  "genres": [
-   "Mystery",
-   "Drama",
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/shutter-island/",
-  "poster": "assets/posters/shutter-island.jpg"
- },
- {
-  "title": "The Odyssey",
-  "year": 2026,
-  "genres": [
-   "Adventure",
-   "Action",
-   "Fantasy"
-  ],
-  "url": "https://letterboxd.com/film/the-odyssey-2026/",
-  "poster": "assets/posters/the-odyssey-2026.jpg"
- },
- {
-  "title": "Raazi",
-  "year": 2018,
-  "genres": [
-   "History",
-   "Drama",
-   "Thriller"
-  ],
-  "url": "https://letterboxd.com/film/raazi/",
-  "poster": "assets/posters/raazi.jpg"
- },
- {
-  "title": "The Sky Is Pink",
-  "year": 2019,
-  "genres": [
-   "Drama",
-   "Comedy",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/the-sky-is-pink/",
-  "poster": "assets/posters/the-sky-is-pink.jpg"
- },
- {
-  "title": "Raanjhanaa",
-  "year": 2013,
-  "genres": [
-   "Romance",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/raanjhanaa/",
-  "poster": "assets/posters/raanjhanaa.jpg"
- },
- {
-  "title": "Aaja Nachle",
-  "year": 2007,
-  "genres": [
-   "Drama",
-   "Romance"
-  ],
-  "url": "https://letterboxd.com/film/aaja-nachle/",
-  "poster": "assets/posters/aaja-nachle.jpg"
- },
- {
-  "title": "Billu",
-  "year": 2009,
-  "genres": [
-   "Comedy",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/billu/",
-  "poster": "assets/posters/billu.jpg"
- },
- {
-  "title": "New York",
-  "year": 2009,
-  "genres": [
-   "Drama",
-   "Crime"
-  ],
-  "url": "https://letterboxd.com/film/new-york/",
-  "poster": "assets/posters/new-york.jpg"
- },
- {
-  "title": "The Good Nurse",
-  "year": 2022,
-  "genres": [
-   "Mystery",
-   "Crime",
-   "Drama"
-  ],
-  "url": "https://letterboxd.com/film/the-good-nurse/",
-  "poster": "assets/posters/the-good-nurse.jpg"
- },
- {
-  "title": "Darlings",
-  "year": 2022,
-  "genres": [
-   "Comedy"
-  ],
-  "url": "https://letterboxd.com/film/darlings-2022/",
-  "poster": "assets/posters/darlings-2022.jpg"
  }
 ];
