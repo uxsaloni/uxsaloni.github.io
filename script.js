@@ -660,3 +660,102 @@ const setPan = () => $$('.wk-img img.pan').forEach((img) => {
 if ('ResizeObserver' in window) { const ro = new ResizeObserver(setPan); $$('.wk-img img.pan').forEach((img) => { ro.observe(img); ro.observe(img.parentElement); }); }
 $$('.wk-img img.pan').forEach((img) => img.addEventListener('load', setPan));
 setPan();
+
+/* ---------- Carvaan-style radio: plays "Banda Kaam Ka" across the site ---------- */
+(() => {
+  const SONG = { id: 'l_r5AeJawmE', title: 'Banda Kaam Ka', artist: 'Chaar Diwaari x Sanjith Hegde' };
+  const KEY = 'saloni-radio';
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
+  const save = (o) => { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} };
+
+  const wrap = document.createElement('div');
+  wrap.className = 'radio-wrap';
+  wrap.innerHTML = `
+    <div class="radio-player" aria-hidden="true"><div id="radio-yt"></div></div>
+    <span class="radio-tip" aria-hidden="true">play me ♪</span>
+    <button class="radio" type="button" aria-pressed="false" aria-label="Play ${SONG.title} by ${SONG.artist}">
+      <span class="radio-notes" aria-hidden="true"><i>♪</i><i>♫</i><i>♪</i></span>
+      <svg viewBox="0 0 168 128" aria-hidden="true">
+        <defs>
+          <pattern id="rg" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.6" fill="#282724"/></pattern>
+          <clipPath id="rdial"><rect x="88" y="42" width="58" height="20" rx="4"/></clipPath>
+        </defs>
+        <path d="M40 34 V18 Q40 8 52 8 H116 Q128 8 128 18 V34" fill="none" stroke="#282724" stroke-width="6" stroke-linecap="round"/>
+        <rect x="14" y="32" width="148" height="90" rx="16" fill="#282724"/>
+        <rect x="8" y="26" width="148" height="90" rx="16" fill="#FBE48C" stroke="#282724" stroke-width="3"/>
+        <g class="r-speaker">
+          <rect x="18" y="38" width="62" height="66" rx="12" fill="#FDFCFA" stroke="#282724" stroke-width="2.5"/>
+          <rect x="24" y="44" width="50" height="54" rx="8" fill="url(#rg)"/>
+        </g>
+        <rect x="86" y="40" width="62" height="24" rx="6" fill="#FDFCFA" stroke="#282724" stroke-width="2.5"/>
+        <g clip-path="url(#rdial)"><text class="r-text" x="90" y="56" font-size="10" font-weight="700" fill="#282724" font-family="Inter, sans-serif">${SONG.title} · ${SONG.artist} ·</text></g>
+        <line class="r-needle" x1="100" y1="41" x2="100" y2="63" stroke="#4A3A6E" stroke-width="2"/>
+        <g class="r-knob" style="transform-origin:102px 88px"><circle cx="102" cy="88" r="11" fill="#C9B4EE" stroke="#282724" stroke-width="2.5"/><line x1="102" y1="88" x2="102" y2="79" stroke="#282724" stroke-width="2.5" stroke-linecap="round"/></g>
+        <g class="r-knob r-knob2" style="transform-origin:132px 88px"><circle cx="132" cy="88" r="11" fill="#D8F6E2" stroke="#282724" stroke-width="2.5"/><line x1="132" y1="88" x2="132" y2="79" stroke="#282724" stroke-width="2.5" stroke-linecap="round"/></g>
+        <circle class="r-led" cx="146" cy="108" r="3" fill="#282724" opacity=".25"/>
+      </svg>
+    </button>`;
+  document.body.appendChild(wrap);
+  const btn = wrap.querySelector('.radio');
+
+  let player = null, ready = false, wantOn = false, saver = null;
+  const setUI = (on) => {
+    wrap.classList.toggle('on', on);
+    btn.setAttribute('aria-pressed', on);
+    btn.setAttribute('aria-label', (on ? 'Pause ' : 'Play ') + `${SONG.title} by ${SONG.artist}`);
+  };
+  const persist = () => {
+    const st = load();
+    if (player && ready && player.getCurrentTime) st.t = player.getCurrentTime();
+    st.on = wantOn; save(st);
+  };
+
+  const makePlayer = (start) => new Promise((res) => {
+    const go = () => {
+      player = new YT.Player('radio-yt', {
+        host: 'https://www.youtube-nocookie.com',
+        videoId: SONG.id, width: 168, height: 95,
+        playerVars: { autoplay: 1, start: Math.floor(start || 0), loop: 1, playlist: SONG.id, controls: 0, playsinline: 1, rel: 0, modestbranding: 1 },
+        events: {
+          onReady: () => { ready = true; res(); },
+          onStateChange: (e) => {
+            if (e.data === YT.PlayerState.PLAYING) { setUI(true); wrap.classList.remove('blocked'); }
+            else if (e.data === YT.PlayerState.PAUSED && wantOn) wrap.classList.add('blocked');
+          },
+        },
+      });
+    };
+    if (window.YT && YT.Player) return go();
+    const prev = window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady = () => { prev && prev(); go(); };
+    const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.head.appendChild(s);
+  });
+
+  const play = async () => {
+    wantOn = true; setUI(true);
+    if (!player) await makePlayer(load().t);
+    player.playVideo();
+    clearInterval(saver); saver = setInterval(persist, 1000);
+    persist();
+  };
+  const pause = () => {
+    wantOn = false; setUI(false); wrap.classList.remove('blocked');
+    if (player && ready) player.pauseVideo();
+    clearInterval(saver); persist();
+  };
+  btn.addEventListener('click', () => (wantOn ? pause() : play()));
+  window.addEventListener('pagehide', persist);
+
+  // Was it playing on the previous page? Pick up where it left off.
+  if (load().on) {
+    play().then(() => setTimeout(() => {
+      if (wantOn && player.getPlayerState() !== YT.PlayerState.PLAYING) {
+        wrap.classList.add('blocked');
+        // browsers need one tap/click before sound can start on a new page
+        const resume = (e) => { if (wrap.contains(e.target)) return; if (wantOn) player.playVideo(); };
+        document.addEventListener('pointerdown', resume, { once: true });
+        document.addEventListener('keydown', resume, { once: true });
+      }
+    }, 1500));
+  }
+})();
