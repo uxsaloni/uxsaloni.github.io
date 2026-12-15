@@ -1090,3 +1090,4 @@ body.slides .hi-foot { padding-right: 150px; }
 .ab-hello h1 { font-size: clamp(36px, 3.5vw, 52px); }
 .ab-hello .btn { margin-top: 14px; }
 img.jx-logo { object-fit: cover; background: var(--paper); }
+.fl-card { padding-bottom: 12px; }
