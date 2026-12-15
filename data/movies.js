@@ -182,6 +182,17 @@ window.LOG = [
   "poster": "assets/posters/blonde-2022.jpg"
  },
  {
+  "title": "Blurr",
+  "year": 2022,
+  "genres": [
+   "Mystery",
+   "Horror",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/blurr/",
+  "poster": "assets/posters/blurr.jpg"
+ },
+ {
   "title": "Bulbbul",
   "year": 2020,
   "genres": [
