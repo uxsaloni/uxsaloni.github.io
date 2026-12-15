@@ -861,7 +861,7 @@ body.slides .hi-art { max-width: min(420px, calc((100svh - 230px) * .86)); }
 .radio-tip { position: absolute; right: 6px; bottom: 100%; margin-bottom: 4px; font-size: 13px; font-weight: 600; background: var(--paper); padding: 4px 10px; border-radius: 999px; box-shadow: 0 6px 16px -8px rgba(60,40,20,.4); white-space: nowrap; transition: opacity .3s, translate .4s var(--spring); }
 .radio-wrap.on .radio-tip { opacity: 0; translate: 0 6px; pointer-events: none; }
 .radio-wrap.blocked .radio-tip { opacity: 1; translate: 0 0; }
-.radio-wrap.blocked .radio-tip::before { content: "tap anywhere to resume · "; }
+.radio-wrap.blocked .radio-tip::before { content: "tap to resume · "; }
 .radio .r-text { transform: translateX(0); }
 .radio-wrap.on .r-text { animation: r-marquee 9s linear infinite; }
 @keyframes r-marquee { from { transform: translateX(0); } to { transform: translateX(-190px); } }
@@ -1006,4 +1006,4 @@ body.slides .hi-foot { padding-right: 150px; }
 .ab-journey { grid-column: 1; grid-row: 2; }
 .sp { grid-column: 2; grid-row: 2; }
 @media (max-width: 960px) { .ab-journey, .sp { grid-column: auto; grid-row: auto; } }
-.radio-wrap.no-tip:not(.blocked) .radio-tip { opacity: 0; translate: 0 6px; pointer-events: none; }
+.radio-wrap.no-tip .radio-tip, .radio-wrap.no-tip.blocked .radio-tip { opacity: 0; translate: 0 6px; pointer-events: none; }

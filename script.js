@@ -768,7 +768,17 @@ setPan();
   // the "play me" hint only shows on the home page's first screen
   const hello = document.getElementById('hi') && document.getElementById('top');
   wrap.classList.add('no-tip');
-  if (hello) new IntersectionObserver(([e]) => wrap.classList.toggle('no-tip', !(e.isIntersecting && e.intersectionRatio > .5)), { threshold: [0, .5, 1] }).observe(hello);
+  if (hello) {
+    const check = () => {
+      const r = hello.getBoundingClientRect();
+      const onTop = r.top > -innerHeight * 0.4 && r.top < innerHeight * 0.25 && r.bottom > innerHeight * 0.5;
+      wrap.classList.toggle('no-tip', !onTop);
+    };
+    new IntersectionObserver(check, { threshold: [0, .25, .5, .75, 1] }).observe(hello);
+    addEventListener('scroll', check, { passive: true });
+    addEventListener('resize', check);
+    check();
+  }
 
   window.saloniRadio = { play: start, pause, resume: play, toggle: () => (wantOn ? pause() : play()), state: () => ({ song, playing: wantOn }) };
   btn.addEventListener('click', () => (wantOn ? pause() : play()));
