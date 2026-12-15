@@ -661,19 +661,20 @@ if ('ResizeObserver' in window) { const ro = new ResizeObserver(setPan); $$('.wk
 $$('.wk-img img.pan').forEach((img) => img.addEventListener('load', setPan));
 setPan();
 
-/* ---------- Carvaan-style radio: plays "Banda Kaam Ka" across the site ---------- */
+/* ---------- Carvaan-style radio: plays music across the site ----------
+   window.saloniRadio.play(song, queue) is used by the playlist on About. */
 (() => {
-  const SONG = { id: 'l_r5AeJawmE', title: 'Banda Kaam Ka', artist: 'Chaar Diwaari x Sanjith Hegde' };
-  const KEY = 'saloni-radio';
+  const DEFAULT = { id: '6W4MOy1bqS6hm0a9ViBdon', title: 'Banda Kaam Ka', artist: 'Chaar Diwaari, Sanjith Hegde' };
+  const KEY = 'saloni-radio-sp';
   const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
   const save = (o) => { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} };
 
   const wrap = document.createElement('div');
   wrap.className = 'radio-wrap';
   wrap.innerHTML = `
-    <div class="radio-player" aria-hidden="true"><div id="radio-yt"></div></div>
+    <div class="radio-player" aria-hidden="true"><div id="radio-sp"></div></div>
     <span class="radio-tip" aria-hidden="true">play me ♪</span>
-    <button class="radio" type="button" aria-pressed="false" aria-label="Play ${SONG.title} by ${SONG.artist}">
+    <button class="radio" type="button" aria-pressed="false">
       <span class="radio-notes" aria-hidden="true"><i>♪</i><i>♫</i><i>♪</i></span>
       <svg viewBox="0 0 168 128" aria-hidden="true">
         <defs>
@@ -688,7 +689,7 @@ setPan();
           <rect x="24" y="44" width="50" height="54" rx="8" fill="url(#rg)"/>
         </g>
         <rect x="86" y="40" width="62" height="24" rx="6" fill="#FDFCFA" stroke="#282724" stroke-width="2.5"/>
-        <g clip-path="url(#rdial)"><text class="r-text" x="90" y="56" font-size="10" font-weight="700" fill="#282724" font-family="Inter, sans-serif">${SONG.title} · ${SONG.artist} ·</text></g>
+        <g clip-path="url(#rdial)"><text class="r-text" x="90" y="56" font-size="10" font-weight="700" fill="#282724" font-family="Inter, sans-serif"></text></g>
         <line class="r-needle" x1="100" y1="41" x2="100" y2="63" stroke="#4A3A6E" stroke-width="2"/>
         <g class="r-knob" style="transform-origin:102px 88px"><circle cx="102" cy="88" r="11" fill="#C9B4EE" stroke="#282724" stroke-width="2.5"/><line x1="102" y1="88" x2="102" y2="79" stroke="#282724" stroke-width="2.5" stroke-linecap="round"/></g>
         <g class="r-knob r-knob2" style="transform-origin:132px 88px"><circle cx="132" cy="88" r="11" fill="#D8F6E2" stroke="#282724" stroke-width="2.5"/><line x1="132" y1="88" x2="132" y2="79" stroke="#282724" stroke-width="2.5" stroke-linecap="round"/></g>
@@ -697,65 +698,154 @@ setPan();
     </button>`;
   document.body.appendChild(wrap);
   const btn = wrap.querySelector('.radio');
+  const dial = wrap.querySelector('.r-text');
 
+  const st0 = load();
+  let song = st0.song || DEFAULT, queue = st0.queue || null;
   let player = null, ready = false, wantOn = false, saver = null;
+
+  const label = () => {
+    dial.textContent = `${song.title} · ${song.artist} · `;
+    btn.setAttribute('aria-label', (wantOn ? 'Pause ' : 'Play ') + `${song.title} by ${song.artist}`);
+  };
+  const emit = () => document.dispatchEvent(new CustomEvent('radio:change', { detail: { song, playing: wantOn } }));
   const setUI = (on) => {
     wrap.classList.toggle('on', on);
     btn.setAttribute('aria-pressed', on);
-    btn.setAttribute('aria-label', (on ? 'Pause ' : 'Play ') + `${SONG.title} by ${SONG.artist}`);
+    label(); emit();
   };
-  const persist = () => {
-    const st = load();
-    if (player && ready && player.getCurrentTime) st.t = player.getCurrentTime();
-    st.on = wantOn; save(st);
+  let pos = 0, dur = 0, paused = true;
+  const persist = () => save({ on: wantOn, song, queue, t: pos });
+  const next = () => {
+    if (!queue || queue.length < 2) { player.seek(0); player.resume(); return; }
+    const i = queue.findIndex((q) => q.id === song.id);
+    start(queue[(i + 1) % queue.length], queue);
   };
 
-  const makePlayer = (start) => new Promise((res) => {
-    const go = () => {
-      player = new YT.Player('radio-yt', {
-        host: 'https://www.youtube-nocookie.com',
-        videoId: SONG.id, width: 168, height: 95,
-        playerVars: { autoplay: 1, start: Math.floor(start || 0), loop: 1, playlist: SONG.id, controls: 0, playsinline: 1, rel: 0, modestbranding: 1 },
-        events: {
-          onReady: () => { ready = true; res(); },
-          onStateChange: (e) => {
-            if (e.data === YT.PlayerState.PLAYING) { setUI(true); wrap.classList.remove('blocked'); }
-            else if (e.data === YT.PlayerState.PAUSED && wantOn) wrap.classList.add('blocked');
-          },
-        },
+  // Spotify's own embed player, kept out of sight; the radio is its remote control
+  const makePlayer = () => new Promise((res) => {
+    const go = (API) => {
+      API.createController(document.getElementById('radio-sp'), { uri: `spotify:track:${song.id}`, width: 300, height: 80 }, (c) => {
+        player = c;
+        c.addListener('ready', () => { ready = true; res(); });
+        c.addListener('playback_update', (e) => {
+          const d = e.data; paused = d.isPaused; pos = d.position / 1000; dur = d.duration / 1000;
+          if (!d.isPaused && !d.isBuffering) { wrap.classList.remove('blocked'); if (!wantOn) { wantOn = true; setUI(true); } }
+          if (d.isPaused && wantOn && dur && d.position > 0 && d.position >= d.duration - 600) next();
+        });
       });
     };
-    if (window.YT && YT.Player) return go();
-    const prev = window.onYouTubeIframeAPIReady;
-    window.onYouTubeIframeAPIReady = () => { prev && prev(); go(); };
-    const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.head.appendChild(s);
+    if (window.SpotifyIframeApi) return go(window.SpotifyIframeApi);
+    window.onSpotifyIframeApiReady = (API) => { window.SpotifyIframeApi = API; go(API); };
+    const sc = document.createElement('script'); sc.src = 'https://open.spotify.com/embed/iframe-api/v1'; sc.async = true; document.head.appendChild(sc);
   });
 
   const play = async () => {
     wantOn = true; setUI(true);
-    if (!player) await makePlayer(load().t);
-    player.playVideo();
+    if (!player) { await makePlayer(); player.play(); const t = load().t; if (t > 2) setTimeout(() => player.seek(t), 700); }
+    else player.resume();
     clearInterval(saver); saver = setInterval(persist, 1000);
     persist();
   };
   const pause = () => {
     wantOn = false; setUI(false); wrap.classList.remove('blocked');
-    if (player && ready) player.pauseVideo();
+    if (player && ready) player.pause();
     clearInterval(saver); persist();
   };
+  // switch to another song (from the playlist)
+  const start = async (s, q) => {
+    if (q) queue = q;
+    if (song.id === s.id && player) { if (!wantOn) play(); return; }
+    song = s; pos = 0; save({ ...load(), song, queue, t: 0 });
+    wantOn = true; setUI(true);
+    if (!player) await makePlayer();
+    player.loadUri(`spotify:track:${s.id}`);
+    setTimeout(() => player.play(), 400);
+    clearInterval(saver); saver = setInterval(persist, 1000);
+    persist();
+  };
+
+  window.saloniRadio = { play: start, pause, resume: play, toggle: () => (wantOn ? pause() : play()), state: () => ({ song, playing: wantOn }) };
   btn.addEventListener('click', () => (wantOn ? pause() : play()));
   window.addEventListener('pagehide', persist);
+  label();
 
   // Was it playing on the previous page? Pick up where it left off.
-  if (load().on) {
+  if (st0.on) {
     play().then(() => setTimeout(() => {
-      if (wantOn && player.getPlayerState() !== YT.PlayerState.PLAYING) {
+      if (wantOn && paused) {
         wrap.classList.add('blocked');
         // browsers need one tap/click before sound can start on a new page
-        const resume = (e) => { if (wrap.contains(e.target)) return; if (wantOn) player.playVideo(); };
+        const resume = (e) => { if (wrap.contains(e.target)) return; if (wantOn) player.resume(); };
         document.addEventListener('pointerdown', resume, { once: true });
         document.addEventListener('keydown', resume, { once: true });
       }
-    }, 1500));
+    }, 2500));
   }
+})();
+
+/* ---------- About: Spotify-style playlist (plays on the radio) ---------- */
+(() => {
+  const box = document.getElementById('playlist');
+  if (!box || !window.PLAYLIST || !window.saloniRadio) return;
+  const { name, songs } = window.PLAYLIST;
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const byId = Object.fromEntries(songs.map((s) => [s.id, s.cover]));
+  const thumb = (id) => byId[id] || '';
+  const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+  const total = songs.reduce((t, s) => t + (s.secs || 0), 0);
+  const covers = [0, 1, 2, 3].map((i) => songs[i % songs.length]);
+  const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>';
+  const PAUSE = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>';
+
+  box.innerHTML = `
+    <div class="sp-hero">
+      <div class="sp-cover ${songs.length < 4 ? 'one' : ''}">${(songs.length < 4 ? covers.slice(0, 1) : covers).map((s) => `<img src="${thumb(s.id)}" alt="" loading="lazy">`).join('')}</div>
+      <div class="sp-meta">
+        <small>Public playlist</small>
+        <h2>${esc(name)}</h2>
+        <p><b>Saloni</b> · ${songs.length} song${songs.length > 1 ? 's' : ''}${total ? `, ${Math.round(total / 60)} min` : ''}</p>
+      </div>
+    </div>
+    <div class="sp-bar">
+      <button class="sp-big" type="button" aria-label="Play playlist">${PLAY}</button>
+      <span class="sp-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="sp-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+      <span class="sp-ic" aria-hidden="true">•••</span>
+    </div>
+    <div class="sp-table" role="list">
+      <div class="sp-th" aria-hidden="true"><span>#</span><span>Title</span><span class="sp-alb">Album</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></div>
+      ${songs.map((s, i) => `
+      <button class="sp-row" type="button" role="listitem" data-i="${i}" aria-label="Play ${esc(s.title)} by ${esc(s.artist)}">
+        <span class="sp-n"><i class="num">${i + 1}</i><i class="pl">${PLAY}</i><i class="eq" aria-hidden="true"><b></b><b></b><b></b><b></b></i></span>
+        <span class="sp-t"><img src="${thumb(s.id)}" alt="" loading="lazy"><span><b>${esc(s.title)}</b><small>${esc(s.artist)}</small></span></span>
+        <span class="sp-alb">${esc(s.album || '')}</span>
+        <span class="sp-d">${s.secs ? mmss(s.secs) : ''}</span>
+      </button>`).join('')}
+    </div>`;
+
+  const big = box.querySelector('.sp-big');
+  const rows = [...box.querySelectorAll('.sp-row')];
+  const sync = () => {
+    const { song, playing } = window.saloniRadio.state();
+    const ix = songs.findIndex((s) => s.id === song.id);
+    rows.forEach((r, i) => { r.classList.toggle('cur', i === ix); r.classList.toggle('playing', i === ix && playing); });
+    const on = playing && ix > -1;
+    big.innerHTML = on ? PAUSE : PLAY;
+    big.setAttribute('aria-label', on ? 'Pause playlist' : 'Play playlist');
+  };
+  rows.forEach((r) => r.addEventListener('click', () => {
+    const s = songs[+r.dataset.i];
+    const { song, playing } = window.saloniRadio.state();
+    if (song.id === s.id && playing) window.saloniRadio.pause();
+    else window.saloniRadio.play(s, songs);
+  }));
+  big.addEventListener('click', () => {
+    const { song, playing } = window.saloniRadio.state();
+    const inList = songs.some((s) => s.id === song.id);
+    if (playing && inList) window.saloniRadio.pause();
+    else window.saloniRadio.play(inList ? song : songs[0], songs);
+  });
+  document.addEventListener('radio:change', sync);
+  sync();
 })();
