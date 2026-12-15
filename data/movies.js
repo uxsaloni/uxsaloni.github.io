@@ -704,6 +704,24 @@ window.LOG = [
   "poster": "assets/posters/gori-tere-pyaar-mein.jpg"
  },
  {
+  "title": "Grown Ups",
+  "year": 2010,
+  "genres": [
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/grown-ups/",
+  "poster": "assets/posters/grown-ups.jpg"
+ },
+ {
+  "title": "Grown Ups 2",
+  "year": 2013,
+  "genres": [
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/grown-ups-2/",
+  "poster": "assets/posters/grown-ups-2.jpg"
+ },
+ {
   "title": "Guru",
   "year": 2007,
   "genres": [
@@ -1477,6 +1495,17 @@ window.LOG = [
   "poster": "assets/posters/omkara.jpg"
  },
  {
+  "title": "Oxygen",
+  "year": 2021,
+  "genres": [
+   "Horror",
+   "Thriller",
+   "Sci-fi"
+  ],
+  "url": "https://letterboxd.com/film/oxygen-2021/",
+  "poster": "assets/posters/oxygen-2021.jpg"
+ },
+ {
   "title": "Padmaavat",
   "year": 2018,
   "genres": [
@@ -2171,6 +2200,18 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/the-package-2018/",
   "poster": "assets/posters/the-package-2018.jpg"
+ },
+ {
+  "title": "The Silence",
+  "year": 2019,
+  "genres": [
+   "Horror",
+   "Thriller",
+   "Drama",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/the-silence-2019/",
+  "poster": "assets/posters/the-silence-2019.jpg"
  },
  {
   "title": "The Sky Is Pink",
