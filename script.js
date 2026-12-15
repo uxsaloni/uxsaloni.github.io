@@ -940,3 +940,42 @@ setPan();
   });
   stack.addEventListener('click', (e) => e.preventDefault());
 })();
+
+/* ---------- About: journey dropdowns open and close smoothly ---------- */
+(() => {
+  const items = [...document.querySelectorAll('details.jx')];
+  if (!items.length) return;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const EASE = 'cubic-bezier(.2,.8,.2,1)';
+  items.forEach((d) => {
+    d.removeAttribute('name');               // we handle "one open at a time" ourselves
+    const body = d.querySelector('.jx-body');
+    const wrap = document.createElement('div');
+    wrap.className = 'jx-wrapin';
+    body.before(wrap); wrap.appendChild(body);
+    d._wrap = wrap;
+    d.classList.toggle('is-open', d.open);
+  });
+  const run = (d, opening) => {
+    const w = d._wrap;
+    if (d._anim) d._anim.cancel();
+    d.classList.toggle('is-open', opening);
+    if (calm) { d.open = opening; return; }
+    if (opening) d.open = true;
+    const h = w.scrollHeight;
+    const a = w.animate(
+      opening ? [{ height: '0px', opacity: 0 }, { height: h + 'px', opacity: 1 }]
+              : [{ height: h + 'px', opacity: 1 }, { height: '0px', opacity: 0 }],
+      { duration: opening ? 420 : 320, easing: EASE });
+    d._anim = a;
+    a.onfinish = () => { d._anim = null; if (!opening) d.open = false; };
+  };
+  items.forEach((d) => {
+    d.querySelector('summary').addEventListener('click', (e) => {
+      e.preventDefault();
+      if (d.classList.contains('is-open')) { run(d, false); return; }
+      items.forEach((o) => { if (o !== d && o.open) run(o, false); });
+      run(d, true);
+    });
+  });
+})();

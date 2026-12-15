@@ -907,7 +907,7 @@ body.slides .hi-foot { padding-right: 150px; }
 .ab-card { background: var(--paper); border: 2.5px solid var(--ink); border-radius: 22px; box-shadow: 6px 6px 0 var(--ink); overflow: hidden; }
 .ab-head { display: flex; justify-content: space-between; gap: 12px; padding: 16px 22px; background: var(--lilac); color: #2A1B4A; border-bottom: 2.5px solid var(--ink); font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .ab-head span + span { opacity: .7; }
-.tool-grid { list-style: none; margin: 0; padding: 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.tool-grid { list-style: none; margin: 0; padding: 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .tool-grid li { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; aspect-ratio: 1.15; border: 2px solid var(--ink); border-radius: 14px; box-shadow: 3px 3px 0 var(--ink); background: var(--paper); text-align: center; padding: 8px; transition: translate .35s var(--spring), box-shadow .35s var(--spring), background .3s; }
 .tool-grid li:hover { translate: -2px -2px; box-shadow: 5px 5px 0 var(--ink); background: var(--yellow); }
 .tool-grid img { width: 34px; height: 34px; }
@@ -986,8 +986,10 @@ body.slides .hi-foot { padding-right: 150px; }
   .ab-intro { padding-right: 0; }
 }
 @media (max-width: 560px) {
-  .tool-grid { grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 14px; }
-  .tool-grid b { font-size: 12px; }
+  .tool-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding: 14px 16px 16px 14px; }
+  .tool-grid li { aspect-ratio: auto; min-height: 92px; padding: 10px 4px; gap: 8px; min-width: 0; }
+  .tool-grid img, .tool-grid .mono { width: 28px; height: 28px; }
+  .tool-grid b { font-size: 12px; line-height: 1.25; overflow-wrap: anywhere; }
   .ab-id-body { grid-template-columns: 1fr; }
   .ab-id-body img { max-width: 240px; }
   .sp-th, .sp-row { grid-template-columns: 24px minmax(0, 1fr) 42px; gap: 10px; }
@@ -1025,9 +1027,10 @@ body.slides .hi-foot { padding-right: 150px; }
 .jx-now { font-style: normal; display: inline-block; vertical-align: 1px; margin-left: 6px; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--accent); color: var(--paper); padding: 2px 8px; border-radius: 999px; }
 .jx-date { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); white-space: nowrap; }
 .jx-chev { width: 18px; height: 18px; color: var(--ink-soft); transition: rotate .35s var(--spring); }
-.jx[open] .jx-chev { rotate: 180deg; }
+.jx.is-open .jx-chev { rotate: 180deg; }
 .jx[open] summary { border-bottom: 1px solid var(--line); border-radius: 12px 12px 0 0; }
-.jx-body { padding: 14px 18px 16px 58px; animation: jx-in .35s ease-out; }
+.jx-body { padding: 14px 18px 16px 18px; }
+.jx-wrapin { overflow: hidden; }
 .jx-body ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; }
 .jx-body li { font-size: 14px; line-height: 1.55; color: #3E3B36; }
 .jx-body li::marker { color: var(--accent); }
@@ -1040,7 +1043,7 @@ body.slides .hi-foot { padding-right: 150px; }
   .jx-logo { width: 28px; height: 28px; grid-row: span 2; }
   .jx-date { grid-column: 1; grid-row: 2; }
   .jx-chev { grid-column: 2; grid-row: 1 / span 2; }
-  .jx-body { padding: 12px 14px 14px 28px; }
+  .jx-body { padding: 12px 14px 14px 14px; }
 }
 @media (prefers-reduced-motion: reduce) { .jx-body { animation: none; } }
 
