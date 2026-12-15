@@ -742,7 +742,7 @@ body { letter-spacing: -.014em; }
 .friends-note { font-size: var(--fs-xs); color: var(--ink-soft); margin: 10px 0 0; }
 
 /* FigJam page: preview cards (same card style as the work cards) */
-.fj-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 32px); margin-bottom: 100px; }
+.fj-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 32px); margin-bottom: 100px; }
 .fj-card .fj-prev { aspect-ratio: 1.6 / 1; background: #F6F4EF; }
 .fj-card .fj-prev img { object-fit: cover; object-position: 50% 0; transition: transform .8s var(--spring); }
 .fj-card:hover .fj-prev img { transform: scale(1.05); }
