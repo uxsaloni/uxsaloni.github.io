@@ -1091,3 +1091,14 @@ body.slides .hi-foot { padding-right: 150px; }
 .ab-hello .btn { margin-top: 14px; }
 img.jx-logo { object-fit: cover; background: var(--paper); }
 .fl-card { padding-bottom: 12px; }
+
+/* play / pause button beside the radio */
+.radio-ctl { pointer-events: auto; position: absolute; right: calc(100% + 10px); bottom: 10px; width: 44px; height: 44px; border-radius: 50%; border: 2.5px solid var(--ink); background: var(--yellow); color: var(--ink); display: grid; place-items: center; cursor: pointer; box-shadow: 3px 3px 0 var(--ink); transition: transform .25s var(--spring), box-shadow .25s, opacity .3s, visibility 0s; }
+.radio-ctl svg { width: 18px; height: 18px; fill: currentColor; grid-area: 1 / 1; }
+.radio-ctl .i-pause, .radio-wrap.on .radio-ctl .i-play { display: none; }
+.radio-wrap.on .radio-ctl .i-pause { display: block; }
+.radio-ctl:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--ink); }
+.radio-ctl:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.radio-ctl:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.radio-wrap.no-tip .radio-ctl { opacity: 0; pointer-events: none; visibility: hidden; transition: opacity .3s, visibility 0s .3s; }
+@media (max-width: 640px) { .radio-ctl { width: 38px; height: 38px; bottom: 4px; } .radio-ctl svg { width: 15px; height: 15px; } }

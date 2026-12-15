@@ -674,6 +674,10 @@ setPan();
   wrap.innerHTML = `
     <div class="radio-player" aria-hidden="true"><div id="radio-sp"></div></div>
     <span class="radio-tip" aria-hidden="true">play me ♪</span>
+    <button class="radio-ctl" type="button" aria-label="Play Banda Kaam Ka">
+      <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+      <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+    </button>
     <button class="radio" type="button" aria-pressed="false">
       <span class="radio-notes" aria-hidden="true"><i>♪</i><i>♫</i><i>♪</i></span>
       <svg viewBox="0 0 168 128" aria-hidden="true">
@@ -699,10 +703,14 @@ setPan();
   document.body.appendChild(wrap);
   const btn = wrap.querySelector('.radio');
   const dial = wrap.querySelector('.r-text');
+  const ctl = wrap.querySelector('.radio-ctl');
 
   const st0 = load();
-  let song = st0.song || DEFAULT, queue = st0.queue || null;
-  let player = null, ready = false, wantOn = false, saver = null;
+  // only Banda Kaam Ka plays; an old saved song from the playlist is ignored
+  const same = st0.song && st0.song.id === DEFAULT.id;
+  let song = DEFAULT, queue = null;
+  if (!same) { st0.t = 0; save({ ...st0, song: DEFAULT, queue: null, t: 0 }); }
+  let player = null, ready = false, wantOn = false, saver = null, userPaused = false;
 
   const label = () => {
     dial.textContent = `${song.title} · ${song.artist} · `;
@@ -712,6 +720,7 @@ setPan();
   const setUI = (on) => {
     wrap.classList.toggle('on', on);
     btn.setAttribute('aria-pressed', on);
+    ctl.setAttribute('aria-label', (on ? 'Pause' : 'Play') + ' Banda Kaam Ka');
     label(); emit();
   };
   let pos = 0, dur = 0, paused = true;
@@ -730,7 +739,7 @@ setPan();
         c.addListener('ready', () => { ready = true; res(); });
         c.addListener('playback_update', (e) => {
           const d = e.data; paused = d.isPaused; pos = d.position / 1000; dur = d.duration / 1000;
-          if (!d.isPaused && !d.isBuffering) { wrap.classList.remove('blocked'); if (!wantOn) { wantOn = true; setUI(true); } }
+          if (!d.isPaused && !d.isBuffering) { wrap.classList.remove('blocked'); if (userPaused) { player.pause(); return; } if (!wantOn) { wantOn = true; setUI(true); } }
           if (d.isPaused && wantOn && dur && d.position > 0 && d.position >= d.duration - 600) next();
         });
       });
@@ -741,14 +750,14 @@ setPan();
   });
 
   const play = async () => {
-    wantOn = true; setUI(true);
+    userPaused = false; wantOn = true; setUI(true);
     if (!player) { await makePlayer(); player.play(); const t = load().t; if (t > 2) setTimeout(() => player.seek(t), 700); }
     else player.resume();
     clearInterval(saver); saver = setInterval(persist, 1000);
     persist();
   };
   const pause = () => {
-    wantOn = false; setUI(false); wrap.classList.remove('blocked');
+    userPaused = true; wantOn = false; setUI(false); wrap.classList.remove('blocked');
     if (player && ready) player.pause();
     clearInterval(saver); persist();
   };
@@ -782,6 +791,7 @@ setPan();
 
   window.saloniRadio = { play: start, pause, resume: play, toggle: () => (wantOn ? pause() : play()), state: () => ({ song, playing: wantOn }) };
   btn.addEventListener('click', () => (wantOn ? pause() : play()));
+  ctl.addEventListener('click', () => (wantOn ? pause() : play()));
   window.addEventListener('pagehide', persist);
   label();
 
