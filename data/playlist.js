@@ -12,5 +12,6 @@ window.PLAYLIST = {
     {"id": "4uAQEXmgvtEDKQgeyYrlUd", "title": "Tum Se Tum Tak", "artist": "Niyam", "album": "Tum Se Tum Tak", "secs": 157, "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d9ec72f6881955432b329f32"},
     {"id": "7ne4VBA60CxGM75vw0EYad", "title": "That's So True", "artist": "Gracie Abrams", "album": "The Secret of Us (Deluxe)", "secs": 166, "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021dac3694b3289cd903cb3acf"},
     {"id": "20I6sIOMTCkB6w7ryavxtO", "title": "Call Me Maybe", "artist": "Carly Rae Jepsen", "album": "Kiss", "secs": 193, "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d3ee4bf67c2ac2154006ad72"},
+    {"id": "0tW2gwaRzFQQrgr2UCO56G", "title": "Alfaaz", "artist": "Hamza Malik, Zain Zohaib", "album": "Alfaaz", "secs": 184, "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026e9e64025043feb3999aa13b"},
   ],
 };
