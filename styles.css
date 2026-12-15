@@ -1006,3 +1006,4 @@ body.slides .hi-foot { padding-right: 150px; }
 .ab-journey { grid-column: 1; grid-row: 2; }
 .sp { grid-column: 2; grid-row: 2; }
 @media (max-width: 960px) { .ab-journey, .sp { grid-column: auto; grid-row: auto; } }
+.radio-wrap.no-tip:not(.blocked) .radio-tip { opacity: 0; translate: 0 6px; pointer-events: none; }

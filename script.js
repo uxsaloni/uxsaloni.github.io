@@ -765,6 +765,11 @@ setPan();
     persist();
   };
 
+  // the "play me" hint only shows on the home page's first screen
+  const hello = document.getElementById('hi') && document.getElementById('top');
+  wrap.classList.add('no-tip');
+  if (hello) new IntersectionObserver(([e]) => wrap.classList.toggle('no-tip', !(e.isIntersecting && e.intersectionRatio > .5)), { threshold: [0, .5, 1] }).observe(hello);
+
   window.saloniRadio = { play: start, pause, resume: play, toggle: () => (wantOn ? pause() : play()), state: () => ({ song, playing: wantOn }) };
   btn.addEventListener('click', () => (wantOn ? pause() : play()));
   window.addEventListener('pagehide', persist);
