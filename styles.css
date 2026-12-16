@@ -310,8 +310,11 @@ section { scroll-margin-top: 0; }
    2. WORK — taped cards that fly in
    ========================================================= */
 .work { min-height: 100vh; min-height: 100svh; padding: 100px var(--pad) 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(30px, 5vh, 54px); overflow: hidden; }
+.wk-ctas { display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; }
 .wk-more { rotate: 1.5deg; }
+.wk-more:first-child { rotate: -1.5deg; }
 .wk-more:hover .arrow { transform: translate(3px, -3px); }
+.wk-more[href="figjam.html"]:hover .arrow { transform: translateX(4px); }
 .wk-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(22px, 3vw, 40px); width: min(1040px, 100%, calc((100svh - 270px) * 2.05)); align-items: stretch; }
 .wk {
   position: relative; display: flex; flex-direction: column;
