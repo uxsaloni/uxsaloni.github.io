@@ -215,7 +215,7 @@ if (stage) {
     el.addEventListener('pointerdown', (e) => {
       if (e.button !== 0 || !wide.matches) return;
       if (e.target.closest('.nc a, textarea, button')) return; // let links, typing and buttons work normally
-      start = { x: e.clientX, y: e.clientY, left: el.offsetLeft, top: el.offsetTop, tw: stage.clientWidth, th: stage.clientHeight, moved: false };
+      start = { x: e.clientX, y: e.clientY, left: el.offsetLeft, top: el.offsetTop, tw: stage.clientWidth, th: stage.clientHeight, moved: false, px: Math.max(0, (el.getBoundingClientRect().width - el.offsetWidth) / 2), py: Math.max(0, (el.getBoundingClientRect().height - el.offsetHeight) / 2) };
       el.style.zIndex = ++z;
       el.setPointerCapture(e.pointerId);
     });
@@ -231,8 +231,20 @@ if (stage) {
       start.moved = true;
       el.classList.add('dragging');
       tip.classList.remove('show');
-      el.style.left = `${((start.left + dx) / start.tw) * 100}%`;
-      el.style.top = `${((start.top + dy) / start.th) * 100}%`;
+      // invisible guard rail: keep the whole sticker inside the visible hello area (below the nav)
+      const sec = stage.closest('section') || document.body;
+      const sr = sec.getBoundingClientRect();
+      const nav = document.querySelector('.nav');
+      const navB = nav ? nav.getBoundingClientRect().bottom : 0;
+      const MX = 16 + start.px, MY = 16 + start.py; // extra room for the sticker's tilt
+      const minX = Math.max(sr.left, 0) + MX - r.left;
+      const maxX = Math.min(sr.right, innerWidth) - MX - r.left - el.offsetWidth;
+      const minY = Math.max(sr.top, navB, 0) + MY - r.top;
+      const maxY = Math.min(sr.bottom, innerHeight) - MY - r.top - el.offsetHeight;
+      const nx = Math.min(Math.max(start.left + dx, minX), Math.max(minX, maxX));
+      const ny = Math.min(Math.max(start.top + dy, minY), Math.max(minY, maxY));
+      el.style.left = `${(nx / start.tw) * 100}%`;
+      el.style.top = `${(ny / start.th) * 100}%`;
     });
     const end = () => {
       if (!start) return;
@@ -939,6 +951,21 @@ setPan();
     if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowRight') { e.preventDefault(); flip(1); requestAnimationFrame(() => cards[order[0]].focus()); }
   });
   stack.addEventListener('click', (e) => e.preventDefault());
+
+  // flips on its own every few seconds; pauses while hovered, dragged, off screen or in a hidden tab
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const EVERY = 3500;
+    let hover = false, seen = true, last = Date.now();
+    stack.addEventListener('pointerenter', () => { hover = true; });
+    stack.addEventListener('pointerleave', () => { hover = false; last = Date.now(); });
+    stack.addEventListener('pointerdown', () => { last = Date.now(); });
+    stack.addEventListener('keydown', () => { last = Date.now(); });
+    new IntersectionObserver(([e]) => { seen = e.isIntersecting; }).observe(stack);
+    setInterval(() => {
+      if (hover || drag || !seen || document.hidden) { if (hover || drag) last = Date.now(); return; }
+      if (Date.now() - last >= EVERY) { last = Date.now(); flip(1); }
+    }, 250);
+  }
 })();
 
 /* ---------- About: journey dropdowns open and close smoothly ---------- */
