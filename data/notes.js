@@ -54,6 +54,7 @@ window.NOTES = [
     "title": "Daayra",
     "tag": "Philosophy",
     "created": "2026-12-11",
+    "image": "assets/notes/daayra-note.jpg",
     "excerpt": "if a belief cannot survive a question, perhaps it was never faith.",
     "body": [
       "We have made a habit of worshipping the story and abandoning its meaning.",
