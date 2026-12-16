@@ -15,6 +15,7 @@ window.NOTES = [
     "title": "Bisaat",
     "tag": "Philosophy",
     "created": "2026-12-16",
+    "image": "assets/notes/bisaat.jpg",
     "excerpt": "the country was never supposed to be the board.",
     "body": [
       "Somewhere, the country became a chessboard.",
