@@ -1316,3 +1316,21 @@ img.jx-logo { object-fit: cover; background: var(--paper); border-width: 1px; bo
 .cs-hero-art img { top: 22%; left: 4.6%; right: auto; width: 90.8%; height: 100%; object-fit: cover; object-position: left top; border-radius: 16px 16px 0 0; }
 .cs-hero-art { aspect-ratio: 4 / 3; min-height: 0; align-self: center; }
 .cs-hero-art img { height: auto; object-fit: fill; }
+
+/* ---------- Ryvo case study ---------- */
+.cs-ryvo { --hl: #0B57A4; }
+.cs-ryvo .cs-hero-art { background: #FFCC1A; }
+.cs-ryvo .cs-hero-art img { left: 50%; width: 46%; translate: -50% 0; top: 12%; border-radius: 26px 26px 0 0; box-shadow: 0 -6px 30px rgba(120, 80, 0, .22); }
+.cs-wide-4 figcaption { grid-template-columns: repeat(4, 1fr); }
+.cs-shot-phone, .cs-shot-plain { border: 0; border-radius: var(--radius); background: #fff; padding: clamp(14px, 2.4vw, 28px); }
+.cs-shot-phone img { width: auto; max-height: 560px; margin: 0 auto; border-radius: 22px; }
+.cs-learn-static { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.cs-learn-static .cs-card { min-height: 0; }
+@media (max-width: 760px) { .cs-learn-static { grid-template-columns: 1fr; } .cs-wide-4 figcaption { grid-template-columns: repeat(2, 1fr); gap: 4px; } .cs-ryvo .cs-hero-art img { width: 52%; } }
+/* phones & small tablets: header stacks into one column (must stay last) */
+@media (max-width: 860px) {
+  .cs-hero { grid-template-columns: 1fr; gap: 28px; }
+  .cs-hero-text, .cs-hero-art, .cs-meta { grid-column: 1; grid-row: auto; }
+  .cs-hero-art { aspect-ratio: 4 / 3; }
+  .cs-meta { gap: 22px 24px; }
+}
