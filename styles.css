@@ -1371,3 +1371,5 @@ img.jx-logo { object-fit: cover; background: var(--paper); border-width: 1px; bo
 .cs-hero-art { --in-r: 16px; --gap: 24px; border-radius: calc(var(--in-r) + var(--gap)); }
 .cs-hero-art img { left: var(--gap); width: calc(100% - 2 * var(--gap)); border-radius: var(--in-r) var(--in-r) 0 0; }
 @media (max-width: 760px) { .cs-hero-art { --in-r: 12px; --gap: 16px; } }
+/* smaller email under "Write to me." */
+.hi-mail { font-size: var(--fs-md); gap: 8px; padding-bottom: 6px; }
