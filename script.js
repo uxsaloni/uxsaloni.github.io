@@ -676,6 +676,9 @@ setPan();
 /* ---------- Carvaan-style radio: plays music across the site ----------
    window.saloniRadio.play(song, queue) is used by the playlist on About. */
 (() => {
+  // the radio lives only on the home page; leaving the home page stops the song
+  try { localStorage.removeItem('saloni-radio-sp'); } catch (e) {}
+  if (!document.getElementById('hi')) return;
   const DEFAULT = { id: '6W4MOy1bqS6hm0a9ViBdon', title: 'Banda Kaam Ka', artist: 'Chaar Diwaari, Sanjith Hegde' };
   const KEY = 'saloni-radio-sp';
   const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
@@ -763,7 +766,7 @@ setPan();
 
   const play = async () => {
     userPaused = false; wantOn = true; setUI(true);
-    if (!player) { await makePlayer(); player.play(); const t = load().t; if (t > 2) setTimeout(() => player.seek(t), 700); }
+    if (!player) { await makePlayer(); player.play(); }
     else player.resume();
     clearInterval(saver); saver = setInterval(persist, 1000);
     persist();
@@ -807,18 +810,6 @@ setPan();
   window.addEventListener('pagehide', persist);
   label();
 
-  // Was it playing on the previous page? Pick up where it left off.
-  if (st0.on) {
-    play().then(() => setTimeout(() => {
-      if (wantOn && paused) {
-        wrap.classList.add('blocked');
-        // browsers need one tap/click before sound can start on a new page
-        const resume = (e) => { if (wrap.contains(e.target)) return; if (wantOn) player.resume(); };
-        document.addEventListener('pointerdown', resume, { once: true });
-        document.addEventListener('keydown', resume, { once: true });
-      }
-    }, 2500));
-  }
 })();
 
 /* ---------- About: Spotify-style playlist (plays on the radio) ---------- */

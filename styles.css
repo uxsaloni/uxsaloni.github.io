@@ -1363,3 +1363,5 @@ img.jx-logo { object-fit: cover; background: var(--paper); border-width: 1px; bo
   .cs-learn-track { grid-auto-columns: 86%; }
   .cs-sec { padding-bottom: 56px; }
 }
+/* once someone presses play, the pause button stays reachable anywhere on the home page */
+.radio-wrap.on.no-tip .radio-ctl { opacity: 1; visibility: visible; pointer-events: auto; transition: opacity .3s; }
