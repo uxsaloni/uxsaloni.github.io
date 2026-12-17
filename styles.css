@@ -1367,3 +1367,7 @@ img.jx-logo { object-fit: cover; background: var(--paper); border-width: 1px; bo
 .radio-wrap.on.no-tip .radio-ctl { opacity: 1; visibility: visible; pointer-events: auto; transition: opacity .3s; }
 /* screen corners: round enough to hide the screenshot's own white corners */
 .cs-hero-art img { border-radius: 24px 24px 0 0; }
+/* concentric corners: panel radius = screen radius + side padding */
+.cs-hero-art { --in-r: 16px; --gap: 24px; border-radius: calc(var(--in-r) + var(--gap)); }
+.cs-hero-art img { left: var(--gap); width: calc(100% - 2 * var(--gap)); border-radius: var(--in-r) var(--in-r) 0 0; }
+@media (max-width: 760px) { .cs-hero-art { --in-r: 12px; --gap: 16px; } }
