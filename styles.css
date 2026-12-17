@@ -1278,3 +1278,18 @@ img.jx-logo { object-fit: cover; background: var(--paper); border-width: 1px; bo
   .cs-card { min-height: 240px; }
   .cs-sec { padding-bottom: 80px; }
 }
+
+/* case study hero: Jhanvi-style panel, screen bleeds off the right & bottom, no tilt */
+.cs-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto; align-items: stretch; gap: 40px clamp(32px, 4vw, 64px); }
+.cs-hero-text { grid-column: 1; grid-row: 1; }
+.cs-hero-art { grid-column: 2; grid-row: 1 / span 2; position: relative; display: block; padding: 0; aspect-ratio: auto; min-height: 520px; border-radius: 28px; box-shadow: none; }
+.cs-hero-art img { position: absolute; left: 7%; top: 18%; width: 118%; max-width: none; height: auto; border-radius: 14px 0 0 0; transform: none; box-shadow: 0 -6px 30px rgba(6, 26, 64, .25); transition: transform .8s var(--ease); }
+.cs-hero-art:hover img { transform: translateY(-6px); }
+.cs-meta { grid-column: 1; grid-row: 2; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 32px; margin: 0; padding: 0; border: 0; align-self: end; }
+@media (max-width: 760px) {
+  .cs-hero-text, .cs-hero-art, .cs-meta { grid-column: 1; grid-row: auto; }
+  .cs-hero-art { min-height: 0; aspect-ratio: 4 / 3; }
+}
+.cs-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); }
+.cs-hero-art img { top: 20%; left: 7%; width: auto; height: 86%; }
+.cs-hero-art img { top: auto; bottom: -5%; left: 7%; width: 112%; height: auto; }
