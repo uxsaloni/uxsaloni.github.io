@@ -1293,3 +1293,7 @@ img.jx-logo { object-fit: cover; background: var(--paper); border-width: 1px; bo
 .cs-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); }
 .cs-hero-art img { top: 20%; left: 7%; width: auto; height: 86%; }
 .cs-hero-art img { top: auto; bottom: -5%; left: 7%; width: 112%; height: auto; }
+/* hero screen: always fills the panel from near the top, cropped at right & bottom */
+.cs-hero-art { overflow: hidden; min-height: 460px; }
+.cs-hero-art img { top: clamp(40px, 9%, 80px); bottom: auto; left: 7%; width: 112%; height: 100%; object-fit: cover; object-position: left top; }
+@media (max-width: 760px) { .cs-hero-art img { top: 28px; } }
