@@ -10,6 +10,36 @@
 window.NOTES_SAMPLE = false;
 
 window.NOTES = [
+  {
+    "title": "A Death in the Gunj (2016)",
+    "image": "assets/notes/a-death-in-the-gunj.jpg",
+    "poster": true,
+    "tag": "Films",
+    "created": "2026-12-17",
+    "rating": 4.5,
+    "excerpt": "I still don't know if I regret watching it or if I'm glad I did.",
+    "body": [
+      "Watching this movie was probably one of my biggest regrets. Not because it was bad, but because I wasn't prepared for how much it would fuck me up.",
+      "I don't even know where to begin. I think I got too attached to Shutu (Vikrant Massey). I saw so much of myself in him that somewhere along the way, everyone around him started looking like the villain of the story.",
+      "All he wanted was to fit in. To be included, to be understood, to feel like he belonged somewhere. And watching everyone around him being so casually ignorant, dismissive, avoidant and sometimes even cruel made me so uncomfortable. I kept feeling bad for him. I kept thinking, why can't these people just be a little kinder to him? Why is it so difficult to make someone feel included?",
+      "And then the movie started making me question my own perspective.",
+      "Because what if the people around him weren't always deliberately trying to hurt him? What if they were just living their lives, being their usual selves, completely unaware of what was happening inside his head? What if they weren't thinking about him nearly as much as he thought they were?",
+      "And that's where things got really uncomfortable.",
+      "For the longest time, I've blamed people who reminded me of the characters around Shutu. I've held on to the feeling of being misunderstood, excluded, not considered, not noticed. I've always looked at it from the perspective of how people made me feel.",
+      "But this movie made me look at the other side. At how much of our own world we sometimes build inside our heads, how deeply we internalise things, how we start expecting people to understand feelings we haven't even been able to communicate ourselves.",
+      "And maybe that's what broke me the most. Shutu wasn't just struggling with the people around him. He was struggling with himself, with his insecurities, his need to belong, and everything he couldn't bring himself to say.",
+      "I kept waiting for someone to notice him. Someone to understand him. Someone to just sit with him and make him feel like he mattered.",
+      "And then came the ending.",
+      "I remember literally trembling and crying. I was so upset that I started accusing the person who recommended this movie to me. I was already carrying so much from my own experiences with people, and this movie just brought everything back in a way I wasn't ready for.",
+      "The director really knew what he was doing. The slow build-up, the silences, the little interactions that seem so ordinary but leave you with so much to think about. Nothing feels unnecessarily dramatic, and that's what makes it worse. Because sometimes the most hurtful things happen in the most ordinary moments, when nobody even realises how much damage they're causing.",
+      "And I think that's what I appreciate about this movie now. It doesn't give you an easy person to blame. It makes you sit with your own interpretation of things. It makes you question whether people were actually being cruel, whether they were simply indifferent, and whether the person suffering was also fighting a battle within themselves that nobody could see.",
+      "I don't think Shutu deserved what happened to him. And I don't think his struggles were simply his own fault either. But I do think this movie made me realise that sometimes we become so busy blaming everyone around us that we never stop to understand ourselves.",
+      "Maybe that's the hardest reality to accept.",
+      "4.4/5. Taking away those 0.6 stars because I genuinely don't think I was emotionally prepared for what this movie was going to do to me. But what a film. What an uncomfortable, heartbreaking, beautifully told film.",
+      "And I still don't know if I regret watching it or if I'm glad I did."
+    ],
+    "url": "https://letterboxd.com/saloniwatch24x7/film/a-death-in-the-gunj/"
+  },
   // ---- my writing (Substack) ----
   {
     "title": "Bisaat",
