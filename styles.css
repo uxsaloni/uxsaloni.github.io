@@ -1312,3 +1312,7 @@ img.jx-logo { object-fit: cover; background: var(--paper); border-width: 1px; bo
 .cs-note-title { font-size: clamp(20px, 1.8vw, 28px) !important; }
 .cs-note p, .cs-note-link { font-size: clamp(18px, 1.5vw, 24px); line-height: 1.5; }
 @media (max-width: 760px) { .cs-hero-art { aspect-ratio: 4 / 3; } .cs-hero-art img { top: 16%; } }
+/* hero screen exactly like Jhanvi's: inset on both sides, starts ~22% down, only the bottom runs off */
+.cs-hero-art img { top: 22%; left: 4.6%; right: auto; width: 90.8%; height: 100%; object-fit: cover; object-position: left top; border-radius: 16px 16px 0 0; }
+.cs-hero-art { aspect-ratio: 4 / 3; min-height: 0; align-self: center; }
+.cs-hero-art img { height: auto; object-fit: fill; }
