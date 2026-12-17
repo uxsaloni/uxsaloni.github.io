@@ -2223,6 +2223,17 @@ window.LOG = [
   "poster": "assets/posters/the-package-2018.jpg"
  },
  {
+  "title": "The Sabarmati Report",
+  "year": 2024,
+  "genres": [
+   "Drama",
+   "Thriller",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/the-sabarmati-report/",
+  "poster": "assets/posters/the-sabarmati-report.jpg"
+ },
+ {
   "title": "The Silence",
   "year": 2019,
   "genres": [
