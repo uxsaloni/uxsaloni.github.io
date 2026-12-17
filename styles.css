@@ -1227,3 +1227,54 @@ img.jx-logo { object-fit: cover; background: var(--paper); border-width: 1px; bo
   .cs-wide figcaption { display: none; }
   .cs-sec { padding-bottom: 64px; }
 }
+
+/* case study: bigger, roomier, closer to Jhanvi's proportions */
+
+.cs-body { grid-template-columns: minmax(0, 1fr) 176px; gap: clamp(32px, 3.4vw, 52px); margin-top: 88px; }
+.cs-hero h1 { font-size: clamp(38px, 3.7vw, 54px); }
+.cs-lede { font-size: clamp(19px, 1.5vw, 22px); }
+.cs-meta dt { font-size: var(--fs-sm); }
+.cs-meta dd { font-size: var(--fs-md); }
+.cs-note p, .cs-note-link { font-size: var(--fs-md); }
+.cs-sec { padding-bottom: 120px; }
+.cs-sec > p, .cs-ccs p { font-size: clamp(19px, 1.5vw, 22px); line-height: 1.6; }
+.cs-ccs h2 { font-size: clamp(28px, 2.4vw, 36px); margin-bottom: 14px; }
+.cs-ccs { margin-bottom: 48px; }
+.cs-h { padding-top: 30px; margin-bottom: 36px; }
+.cs-h span { font-size: clamp(30px, 2.6vw, 40px); }
+.cs-h h2 { font-size: clamp(34px, 3.2vw, 48px); }
+.cs-stats { gap: 18px; }
+.cs-stats div { padding: 28px 24px; }
+.cs-stats b { font-size: clamp(44px, 4.4vw, 64px); }
+.cs-stats span { font-size: var(--fs-sm); }
+.cs-rows > div { padding: 26px 0; }
+.cs-rows h3 { font-size: var(--fs-md); }
+.cs-rows p { font-size: var(--fs-md); }
+.cs-quote { padding: 30px 34px; }
+.cs-quote p { font-size: clamp(24px, 2.1vw, 32px); }
+.cs-pull { font-size: clamp(26px, 2.3vw, 34px) !important; }
+.cs-users { gap: 20px; }
+.cs-user { padding: 26px; }
+.cs-ask { font-size: var(--fs-sm) !important; }
+.cs-user h3 { font-size: var(--fs-md); }
+.cs-role, .cs-user p:not(.cs-ask):not(.cs-role) { font-size: var(--fs-sm) !important; }
+.cs-mod { padding: clamp(24px, 3.4vw, 48px); margin-top: 28px; }
+.cs-mod-label { font-size: var(--fs-sm); }
+.cs-mod h3 { font-size: clamp(28px, 2.5vw, 38px); margin-bottom: 28px; }
+.cs-points { gap: 28px; margin-top: 30px; }
+.cs-points li, .cs-points li::before { font-size: var(--fs-sm); }
+.cs-points b { font-size: var(--fs-md); }
+.cs-learn-track { grid-auto-columns: calc(50% - 12px); gap: 24px; }
+.cs-card { min-height: 320px; padding: clamp(32px, 3.4vw, 52px) clamp(28px, 3vw, 44px); border-radius: 28px; }
+.cs-card h3 { font-size: clamp(28px, 2.6vw, 40px); margin-bottom: 18px; }
+.cs-card p { font-size: clamp(19px, 1.5vw, 22px); line-height: 1.6; }
+.cs-learn-nav button { width: 52px; height: 52px; font-size: 28px; border-radius: 14px; }
+.cs-next p { font-size: clamp(26px, 2.3vw, 34px); }
+.cs-toc { gap: 20px; top: 140px; }
+.cs-toc a { font-size: var(--fs-md); }
+.cs-toc-top { font-size: var(--fs-sm) !important; }
+@media (max-width: 760px) {
+  .cs-learn-track { grid-auto-columns: 86%; }
+  .cs-card { min-height: 240px; }
+  .cs-sec { padding-bottom: 80px; }
+}
