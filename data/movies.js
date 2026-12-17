@@ -1559,6 +1559,16 @@ window.LOG = [
   "poster": "assets/posters/pati-patni-aur-woh-2019.jpg"
  },
  {
+  "title": "Peepli Live",
+  "year": 2010,
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/peepli-live/",
+  "poster": "assets/posters/peepli-live.jpg"
+ },
+ {
   "title": "Phir Aayi Hasseen Dillruba",
   "year": 2024,
   "genres": [
