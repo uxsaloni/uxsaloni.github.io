@@ -1334,3 +1334,32 @@ img.jx-logo { object-fit: cover; background: var(--paper); border-width: 1px; bo
   .cs-hero-art { aspect-ratio: 4 / 3; }
   .cs-meta { gap: 22px 24px; }
 }
+/* case study on tablets & phones (must stay last): one full-width column, phone-sized text like Jhanvi's */
+@media (max-width: 960px) {
+  .cs-body { grid-template-columns: 1fr; }
+  .cs-toc { display: none; }
+}
+@media (max-width: 760px) {
+  .cs > .wrap, main.cs .wrap { padding: 0 20px; }
+  .cs-hero h1 { font-size: 32px; }
+  .cs-hero .cs-lede, .cs-lede { font-size: 17px; }
+  .cs-meta dt { font-size: 14px; }
+  .cs-meta dd { font-size: 16px; }
+  .cs-note { margin-top: 32px; padding: 18px 20px; }
+  .cs-note-title { font-size: 18px !important; }
+  .cs-note p, .cs-note-link { font-size: 16px; }
+  .cs-sec > p, .cs-ccs p, .cs-card p, .cs-rows p { font-size: 16px; line-height: 1.6; }
+  .cs-ccs h2 { font-size: 26px; }
+  .cs-h span { font-size: 26px; }
+  .cs-h h2 { font-size: 28px; }
+  .cs-quote p { font-size: 20px; }
+  .cs-mod h3 { font-size: 24px; margin-bottom: 18px; }
+  .cs-card { min-height: 0; padding: 24px 22px 26px; border-radius: 22px; }
+  .cs-card h3 { font-size: 24px; margin-bottom: 10px; }
+  .cs-rows h3, .cs-points b { font-size: 16px; }
+  .cs-points li { font-size: 15px; }
+  .cs-stats b { font-size: 40px; }
+  .cs-pull { font-size: 22px !important; }
+  .cs-learn-track { grid-auto-columns: 86%; }
+  .cs-sec { padding-bottom: 56px; }
+}
