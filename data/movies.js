@@ -2036,6 +2036,18 @@ window.LOG = [
   "poster": "assets/posters/spider-man-no-way-home-2021.jpg"
  },
  {
+  "title": "Spirited Away",
+  "year": 2001,
+  "genres": [
+   "Animation",
+   "Fantasy",
+   "Adventure",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/spirited-away/",
+  "poster": "assets/posters/spirited-away.jpg"
+ },
+ {
   "title": "Stree",
   "year": 2018,
   "genres": [
