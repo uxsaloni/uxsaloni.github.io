@@ -2363,6 +2363,17 @@ window.LOG = [
   "poster": "assets/posters/the-sabarmati-report.jpg"
  },
  {
+  "title": "The School for Good and Evil",
+  "year": 2022,
+  "genres": [
+   "Fantasy",
+   "Adventure",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/the-school-for-good-and-evil/",
+  "poster": "assets/posters/the-school-for-good-and-evil.jpg"
+ },
+ {
   "title": "The Silence",
   "year": 2019,
   "genres": [
