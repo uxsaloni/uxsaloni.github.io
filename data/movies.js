@@ -758,6 +758,16 @@ window.LOG = [
   "poster": "assets/posters/ginny-weds-sunny.jpg"
  },
  {
+  "title": "Gold",
+  "year": 2018,
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "url": "https://letterboxd.com/film/gold-2018/",
+  "poster": "assets/posters/gold-2018.jpg"
+ },
+ {
   "title": "Gori Tere Pyaar Mein",
   "year": 2013,
   "genres": [
@@ -1048,6 +1058,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/jab-tak-hai-jaan/",
   "poster": "assets/posters/jab-tak-hai-jaan.jpg"
+ },
+ {
+  "title": "Jigra",
+  "year": 2024,
+  "genres": [
+   "Thriller",
+   "Drama",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/jigra/",
+  "poster": "assets/posters/jigra.jpg"
  },
  {
   "title": "John Wick",
