@@ -162,6 +162,17 @@ window.LOG = [
   "poster": "assets/posters/tv-jujutsu-kaisen.jpg"
  },
  {
+  "title": "Khauf",
+  "year": 2025,
+  "genres": [
+   "Horror",
+   "Thriller",
+   "Supernatural"
+  ],
+  "url": "https://letterboxd.com/search/Khauf/",
+  "poster": "assets/posters/tv-khauf.jpg"
+ },
+ {
   "title": "Masaba Masaba",
   "year": 2020,
   "genres": [
