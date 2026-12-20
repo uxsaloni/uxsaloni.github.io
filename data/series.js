@@ -228,6 +228,18 @@ window.LOG = [
   "poster": "assets/posters/tv-naruto.jpg"
  },
  {
+  "title": "Naruto: Shippuden",
+  "year": 2007,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Anime",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/search/Naruto%20Shippuden/",
+  "poster": "assets/posters/tv-naruto-shippuden.jpg"
+ },
+ {
   "title": "Never Have I Ever",
   "year": 2020,
   "genres": [
