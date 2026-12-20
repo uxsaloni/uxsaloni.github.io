@@ -2565,6 +2565,16 @@ window.LOG = [
   "poster": "assets/posters/true-beauty.jpg"
  },
  {
+  "title": "Tubelight",
+  "year": 2017,
+  "genres": [
+   "War",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/tubelight/",
+  "poster": "assets/posters/tubelight.jpg"
+ },
+ {
   "title": "Undertone",
   "year": 2025,
   "genres": [
