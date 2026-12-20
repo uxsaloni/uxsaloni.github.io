@@ -476,6 +476,16 @@ window.LOG = [
   "poster": "assets/posters/dil-chahta-hai.jpg"
  },
  {
+  "title": "Dil Se..",
+  "year": 1998,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/dil-se/",
+  "poster": "assets/posters/dil-se.jpg"
+ },
+ {
   "title": "Dil To Pagal Hai",
   "year": 1997,
   "genres": [
@@ -870,6 +880,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/hit-the-first-case-2022/",
   "poster": "assets/posters/hit-the-first-case-2022.jpg"
+ },
+ {
+  "title": "#Home",
+  "year": 2021,
+  "genres": [
+   "Family",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/home-2021-3/",
+  "poster": "assets/posters/home-2021.jpg"
  },
  {
   "title": "Honeymoon Travels Pvt. Ltd.",
@@ -1466,6 +1486,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/monica-o-my-darling/",
   "poster": "assets/posters/monica-o-my-darling.jpg"
+ },
+ {
+  "title": "Mrs. Chatterjee Vs Norway",
+  "year": 2023,
+  "genres": [
+   "Thriller",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/mrs-chatterjee-vs-norway/",
+  "poster": "assets/posters/mrs-chatterjee-vs-norway.jpg"
  },
  {
   "title": "Mujhse Dosti Karoge",
