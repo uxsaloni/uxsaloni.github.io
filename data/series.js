@@ -63,6 +63,17 @@ window.LOG = [
   "poster": "assets/posters/tv-breaking-bad.jpg"
  },
  {
+  "title": "Chainsaw Man",
+  "year": 2022,
+  "genres": [
+   "Anime",
+   "Horror",
+   "Supernatural"
+  ],
+  "url": "https://letterboxd.com/search/Chainsaw%20Man/",
+  "poster": "assets/posters/tv-chainsaw-man.jpg"
+ },
+ {
   "title": "Dark",
   "year": 2017,
   "genres": [
