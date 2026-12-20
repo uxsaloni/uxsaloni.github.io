@@ -1123,6 +1123,16 @@ window.LOG = [
   "poster": "assets/posters/karwaan.jpg"
  },
  {
+  "title": "Kathal",
+  "year": 2023,
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/kathal/",
+  "poster": "assets/posters/kathal.jpg"
+ },
+ {
   "title": "Khel Khel Mein",
   "year": 2024,
   "genres": [
