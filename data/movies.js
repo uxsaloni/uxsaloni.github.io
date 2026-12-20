@@ -2308,6 +2308,16 @@ window.LOG = [
   "poster": "assets/posters/the-package-2018.jpg"
  },
  {
+  "title": "The Perfect Date",
+  "year": 2019,
+  "genres": [
+   "Romance",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/the-perfect-date-2019/",
+  "poster": "assets/posters/the-perfect-date-2019.jpg"
+ },
+ {
   "title": "The Sabarmati Report",
   "year": 2024,
   "genres": [
