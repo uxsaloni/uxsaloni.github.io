@@ -1313,6 +1313,40 @@ window.LOG = [
   "poster": "assets/posters/manmarziyaan.jpg"
  },
  {
+  "title": "Mardaani",
+  "year": 2014,
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/mardaani/",
+  "poster": "assets/posters/mardaani.jpg"
+ },
+ {
+  "title": "Mardaani 2",
+  "year": 2019,
+  "genres": [
+   "Crime",
+   "Thriller",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/mardaani-2/",
+  "poster": "assets/posters/mardaani-2.jpg"
+ },
+ {
+  "title": "Mardaani 3",
+  "year": 2026,
+  "genres": [
+   "Crime",
+   "Thriller",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/mardaani-3/",
+  "poster": "assets/posters/mardaani-3.jpg"
+ },
+ {
   "title": "Margarita with a Straw",
   "year": 2015,
   "genres": [
@@ -2347,6 +2381,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/to-kill-a-tiger/",
   "poster": "assets/posters/to-kill-a-tiger.jpg"
+ },
+ {
+  "title": "Toaster",
+  "year": 2026,
+  "genres": [
+   "Crime",
+   "Action",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/toaster-2026/",
+  "poster": "assets/posters/toaster.jpg"
  },
  {
   "title": "Trap",
