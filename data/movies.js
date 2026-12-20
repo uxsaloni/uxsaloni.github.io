@@ -58,6 +58,16 @@ window.LOG = [
   "poster": "assets/posters/ajeeb-daastaans.jpg"
  },
  {
+  "title": "Amar Singh Chamkila",
+  "year": 2024,
+  "genres": [
+   "Music",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/amar-singh-chamkila/",
+  "poster": "assets/posters/amar-singh-chamkila.jpg"
+ },
+ {
   "title": "Article 370",
   "year": 2024,
   "genres": [
@@ -1497,6 +1507,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/mere-brother-ki-dulhan/",
   "poster": "assets/posters/mere-brother-ki-dulhan.jpg"
+ },
+ {
+  "title": "Merry Christmas",
+  "year": 2024,
+  "genres": [
+   "Thriller",
+   "Mystery",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/merry-christmas-2024/",
+  "poster": "assets/posters/merry-christmas-2024.jpg"
  },
  {
   "title": "Metro... In Dino",
