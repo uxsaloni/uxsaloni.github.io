@@ -1209,6 +1209,17 @@ window.LOG = [
   "poster": "assets/posters/luck-by-chance.jpg"
  },
  {
+  "title": "Lucky Baskhar",
+  "year": 2024,
+  "genres": [
+   "Thriller",
+   "Drama",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/lucky-baskhar/",
+  "poster": "assets/posters/lucky-baskhar.jpg"
+ },
+ {
   "title": "Ludo",
   "year": 2020,
   "genres": [
