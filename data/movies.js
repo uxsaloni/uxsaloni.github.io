@@ -69,6 +69,28 @@ window.LOG = [
   "poster": "assets/posters/article-370.jpg"
  },
  {
+  "title": "Avengers: Endgame",
+  "year": 2019,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/avengers-endgame/",
+  "poster": "assets/posters/avengers-endgame.jpg"
+ },
+ {
+  "title": "Avengers: Infinity War",
+  "year": 2018,
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/avengers-infinity-war/",
+  "poster": "assets/posters/avengers-infinity-war.jpg"
+ },
+ {
   "title": "Awarapan",
   "year": 2007,
   "genres": [
@@ -1078,6 +1100,18 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/kalank/",
   "poster": "assets/posters/kalank.jpg"
+ },
+ {
+  "title": "Kalki 2898 AD",
+  "year": 2024,
+  "genres": [
+   "Drama",
+   "Fantasy",
+   "Action",
+   "Science Fiction"
+  ],
+  "url": "https://letterboxd.com/film/kalki-2898-ad/",
+  "poster": "assets/posters/kalki-2898-ad.jpg"
  },
  {
   "title": "Kantara",
@@ -2392,6 +2426,18 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/thoda-pyaar-thoda-magic/",
   "poster": "assets/posters/thoda-pyaar-thoda-magic.jpg"
+ },
+ {
+  "title": "Thor: Ragnarok",
+  "year": 2017,
+  "genres": [
+   "Comedy",
+   "Adventure",
+   "Science Fiction",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/thor-ragnarok/",
+  "poster": "assets/posters/thor-ragnarok.jpg"
  },
  {
   "title": "Thrash",
