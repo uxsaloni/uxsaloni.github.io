@@ -340,6 +340,17 @@ window.LOG = [
   "poster": "assets/posters/daayra.jpg"
  },
  {
+  "title": "Damsel",
+  "year": 2024,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/damsel-2024/",
+  "poster": "assets/posters/damsel-2024.jpg"
+ },
+ {
   "title": "Dangal",
   "year": 2016,
   "genres": [
