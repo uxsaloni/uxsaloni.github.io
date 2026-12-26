@@ -11,6 +11,17 @@ window.NOTES_SAMPLE = false;
 
 window.NOTES = [
   {
+    "title": "Things are fine now, but festivals still feel…",
+    "tag": "Philosophy",
+    "created": "2026-12-25",
+    "excerpt": "Things are fine now, but festivals still feel like just another day.",
+    "body": [
+      "Things are fine now, but festivals still feel like just another day.",
+      "Maybe I never really grew up looking forward to them, and my body hasn't quite caught up with the fact that things have changed."
+    ],
+    "url": "https://substack.com/@saloniagrawal966704/note/c-421749738"
+  },
+  {
     "title": "A Death in the Gunj (2016)",
     "image": "assets/notes/a-death-in-the-gunj.jpg",
     "poster": true,
