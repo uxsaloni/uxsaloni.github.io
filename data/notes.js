@@ -11,6 +11,20 @@ window.NOTES_SAMPLE = false;
 
 window.NOTES = [
   {
+    "title": "You blocked me so you wouldn't have to see,",
+    "tag": "Philosophy",
+    "created": "2026-12-26",
+    "excerpt": "While I became a name you won't address.",
+    "body": [
+      "A little piece of what we used to be.",
+      "Now I'm a stranger behind a screen,",
+      "Someone you loved, but can't let be seen.",
+      "You turned away to make it hurt less,",
+      "While I became a name you won't address."
+    ],
+    "url": "https://substack.com/@saloniagrawal966704/note/c-422937203"
+  },
+  {
     "title": "Things are fine now, but festivals still feel…",
     "tag": "Philosophy",
     "created": "2026-12-25",
