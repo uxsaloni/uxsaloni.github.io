@@ -37,6 +37,17 @@ window.LOG = [
   "poster": "assets/posters/aaja-nachle.jpg"
  },
  {
+  "title": "Action Replayy",
+  "year": 2010,
+  "genres": [
+   "Science Fiction",
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/action-replayy/",
+  "poster": "assets/posters/action-replayy.jpg"
+ },
+ {
   "title": "Agneepath",
   "year": 2012,
   "genres": [
@@ -66,6 +77,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/amar-singh-chamkila/",
   "poster": "assets/posters/amar-singh-chamkila.jpg"
+ },
+ {
+  "title": "Ankur Arora Murder Case",
+  "year": 2013,
+  "genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/ankur-arora-murder-case/",
+  "poster": "assets/posters/ankur-arora-murder-case.jpg"
  },
  {
   "title": "Article 370",
@@ -225,6 +246,28 @@ window.LOG = [
   "poster": "assets/posters/blurr.jpg"
  },
  {
+  "title": "Brahmastra Part One: Shiva",
+  "year": 2022,
+  "genres": [
+   "Fantasy",
+   "Action",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/brahmastra-part-one-shiva/",
+  "poster": "assets/posters/brahmastra-part-one-shiva.jpg"
+ },
+ {
+  "title": "Bride & Prejudice",
+  "year": 2004,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/bride-prejudice/",
+  "poster": "assets/posters/bride-prejudice.jpg"
+ },
+ {
   "title": "Bulbbul",
   "year": 2020,
   "genres": [
@@ -289,6 +332,16 @@ window.LOG = [
   "poster": "assets/posters/chennai-express-2013.jpg"
  },
  {
+  "title": "Chokher Bali",
+  "year": 2003,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/chokher-bali/",
+  "poster": "assets/posters/chokher-bali.jpg"
+ },
+ {
   "title": "Chor Nikal Ke Bhaga",
   "year": 2023,
   "genres": [
@@ -297,6 +350,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/chor-nikal-ke-bhaga/",
   "poster": "assets/posters/chor-nikal-ke-bhaga.jpg"
+ },
+ {
+  "title": "Clueless",
+  "year": 1995,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/clueless/",
+  "poster": "assets/posters/clueless.jpg"
  },
  {
   "title": "Cocktail",
@@ -432,6 +495,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/dev-d/",
   "poster": "assets/posters/dev-d.jpg"
+ },
+ {
+  "title": "Devdas",
+  "year": 2002,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/devdas-2002/",
+  "poster": "assets/posters/devdas-2002.jpg"
  },
  {
   "title": "Dhadak 2",
@@ -806,6 +879,16 @@ window.LOG = [
   "poster": "assets/posters/guru-2007.jpg"
  },
  {
+  "title": "Guzaarish",
+  "year": 2010,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/guzaarish/",
+  "poster": "assets/posters/guzaarish.jpg"
+ },
+ {
   "title": "Happy New Year",
   "year": 2014,
   "genres": [
@@ -1071,6 +1154,17 @@ window.LOG = [
   "poster": "assets/posters/jigra.jpg"
  },
  {
+  "title": "Jodhaa Akbar",
+  "year": 2008,
+  "genres": [
+   "Drama",
+   "Romance",
+   "History"
+  ],
+  "url": "https://letterboxd.com/film/jodhaa-akbar/",
+  "poster": "assets/posters/jodhaa-akbar.jpg"
+ },
+ {
   "title": "John Wick",
   "year": 2014,
   "genres": [
@@ -1250,6 +1344,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/kuch-kuch-hota-hai/",
   "poster": "assets/posters/kuch-kuch-hota-hai.jpg"
+ },
+ {
+  "title": "Kuch Naa Kaho",
+  "year": 2003,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/kuch-naa-kaho/",
+  "poster": "assets/posters/kuch-naa-kaho.jpg"
  },
  {
   "title": "Laapataa Ladies",
@@ -1627,6 +1732,16 @@ window.LOG = [
   "poster": "assets/posters/new-york.jpg"
  },
  {
+  "title": "No One Killed Jessica",
+  "year": 2011,
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/no-one-killed-jessica/",
+  "poster": "assets/posters/no-one-killed-jessica.jpg"
+ },
+ {
   "title": "OK Jaanu",
   "year": 2017,
   "genres": [
@@ -1721,6 +1836,16 @@ window.LOG = [
   "poster": "assets/posters/paheli.jpg"
  },
  {
+  "title": "Pardes",
+  "year": 1997,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/pardes/",
+  "poster": "assets/posters/pardes.jpg"
+ },
+ {
   "title": "Pati Patni Aur Woh",
   "year": 2019,
   "genres": [
@@ -1771,6 +1896,15 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/pk/",
   "poster": "assets/posters/pk.jpg"
+ },
+ {
+  "title": "Provoked",
+  "year": 2006,
+  "genres": [
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/provoked-2006/",
+  "poster": "assets/posters/provoked-2006.jpg"
  },
  {
   "title": "Qala",
@@ -1837,6 +1971,16 @@ window.LOG = [
   "poster": "assets/posters/rab-ne-bana-di-jodi-2008.jpg"
  },
  {
+  "title": "Raincoat",
+  "year": 2004,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/raincoat/",
+  "poster": "assets/posters/raincoat.jpg"
+ },
+ {
   "title": "Rock On 2",
   "year": 2016,
   "genres": [
@@ -1896,6 +2040,15 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/sanju/",
   "poster": "assets/posters/sanju.jpg"
+ },
+ {
+  "title": "Sarbjit",
+  "year": 2016,
+  "genres": [
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/sarbjit/",
+  "poster": "assets/posters/sarbjit.jpg"
  },
  {
   "title": "Sector 36",
