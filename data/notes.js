@@ -7,34 +7,10 @@
    url: link to the full piece on Substack or Letterboxd (optional)
    rating: stars out of 5, for film reviews (optional)
    ========================================================= */
+/* Removed on purpose; the auto-sync skips these Substack notes: c-422937203 c-421749738 */
 window.NOTES_SAMPLE = false;
 
 window.NOTES = [
-  {
-    "title": "You blocked me so you wouldn't have to see,",
-    "tag": "Philosophy",
-    "created": "2026-12-26",
-    "excerpt": "While I became a name you won't address.",
-    "body": [
-      "A little piece of what we used to be.",
-      "Now I'm a stranger behind a screen,",
-      "Someone you loved, but can't let be seen.",
-      "You turned away to make it hurt less,",
-      "While I became a name you won't address."
-    ],
-    "url": "https://substack.com/@saloniagrawal966704/note/c-422937203"
-  },
-  {
-    "title": "Things are fine now, but festivals still feel…",
-    "tag": "Philosophy",
-    "created": "2026-12-25",
-    "excerpt": "Things are fine now, but festivals still feel like just another day.",
-    "body": [
-      "Things are fine now, but festivals still feel like just another day.",
-      "Maybe I never really grew up looking forward to them, and my body hasn't quite caught up with the fact that things have changed."
-    ],
-    "url": "https://substack.com/@saloniagrawal966704/note/c-421749738"
-  },
   {
     "title": "A Death in the Gunj (2016)",
     "image": "assets/notes/a-death-in-the-gunj.jpg",
