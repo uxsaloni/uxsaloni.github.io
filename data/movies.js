@@ -17,6 +17,28 @@ window.LOG = [
   "poster": "assets/posters/a-death-in-the-gunj.jpg"
  },
  {
+  "title": "A Silent Voice",
+  "year": 2016,
+  "genres": [
+   "Romance",
+   "Animation",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/a-silent-voice-the-movie/",
+  "poster": "assets/posters/a-silent-voice-2016.jpg"
+ },
+ {
+  "title": "A Whisker Away",
+  "year": 2020,
+  "genres": [
+   "Animation",
+   "Romance",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/a-whisker-away/",
+  "poster": "assets/posters/a-whisker-away-2020.jpg"
+ },
+ {
   "title": "Aaina",
   "year": 1993,
   "genres": [
@@ -205,6 +227,58 @@ window.LOG = [
   "poster": "assets/posters/band-baaja-baaraat.jpg"
  },
  {
+  "title": "Bao",
+  "year": 2018,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/bao-2018/",
+  "poster": "assets/posters/bao-2018.jpg"
+ },
+ {
+  "title": "Barbie in the Pink Shoes",
+  "year": 2013,
+  "genres": [
+   "Family",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/barbie-in-the-pink-shoes/",
+  "poster": "assets/posters/barbie-in-the-pink-shoes-2013.jpg"
+ },
+ {
+  "title": "Barbie of Swan Lake",
+  "year": 2003,
+  "genres": [
+   "Family",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/barbie-of-swan-lake/",
+  "poster": "assets/posters/barbie-of-swan-lake-2003.jpg"
+ },
+ {
+  "title": "Barbie: Princess Charm School",
+  "year": 2011,
+  "genres": [
+   "Fantasy",
+   "Family",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/barbie-princess-charm-school/",
+  "poster": "assets/posters/barbie-princess-charm-school-2011.jpg"
+ },
+ {
+  "title": "Barbie: The Princess & the Popstar",
+  "year": 2012,
+  "genres": [
+   "Animation",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/barbie-the-princess-the-popstar/",
+  "poster": "assets/posters/barbie-the-princess-the-popstar-2012.jpg"
+ },
+ {
   "title": "Bhool Bhulaiyaa",
   "year": 2007,
   "genres": [
@@ -244,6 +318,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/blurr/",
   "poster": "assets/posters/blurr.jpg"
+ },
+ {
+  "title": "Boruto: Naruto the Movie",
+  "year": 2015,
+  "genres": [
+   "Adventure",
+   "Fantasy",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/boruto-naruto-the-movie/",
+  "poster": "assets/posters/boruto-naruto-the-movie-2015.jpg"
  },
  {
   "title": "Brahmastra Part One: Shiva",
@@ -484,6 +569,83 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/dear-zindagi/",
   "poster": "assets/posters/dear-zindagi.jpg"
+ },
+ {
+  "title": "Delhi Safari",
+  "year": 2012,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/delhi-safari/",
+  "poster": "assets/posters/delhi-safari-2012.jpg"
+ },
+ {
+  "title": "Demon Slayer: Kimetsu no Yaiba – Infinity Castle",
+  "year": 2025,
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/demon-slayer-kimetsu-no-yaiba-infinity-castle/",
+  "poster": "assets/posters/demon-slayer-kimetsu-no-yaiba-infinity-castle-2025.jpg"
+ },
+ {
+  "title": "Demon Slayer: Kimetsu no Yaiba – Mugen Train",
+  "year": 2020,
+  "genres": [
+   "Action",
+   "Animation",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/demon-slayer-kimetsu-no-yaiba-the-movie-mugen/",
+  "poster": "assets/posters/demon-slayer-kimetsu-no-yaiba-mugen-train-2020.jpg"
+ },
+ {
+  "title": "Demon Slayer: Kimetsu no Yaiba – Sibling's Bond",
+  "year": 2019,
+  "genres": [
+   "Action",
+   "Animation",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/demon-slayer-kimetsu-no-yaiba-siblings-bond/",
+  "poster": "assets/posters/demon-slayer-kimetsu-no-yaiba-sibling-s-bond-2019.jpg"
+ },
+ {
+  "title": "Demon Slayer: Kimetsu no Yaiba – To the Hashira Training",
+  "year": 2024,
+  "genres": [
+   "Action",
+   "Animation",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/demon-slayer-kimetsu-no-yaiba-to-the-hashira-training/",
+  "poster": "assets/posters/demon-slayer-kimetsu-no-yaiba-to-the-hashira-training-2024.jpg"
+ },
+ {
+  "title": "Demon Slayer: Kimetsu no Yaiba – To the Swordsmith Village",
+  "year": 2023,
+  "genres": [
+   "Animation",
+   "Fantasy",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/demon-slayer-kimetsu-no-yaiba-to-the-swordsmith-village/",
+  "poster": "assets/posters/demon-slayer-kimetsu-no-yaiba-to-the-swordsmith-village-2023.jpg"
+ },
+ {
+  "title": "Despicable Me",
+  "year": 2010,
+  "genres": [
+   "Animation",
+   "Science Fiction",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/despicable-me/",
+  "poster": "assets/posters/despicable-me-2010.jpg"
  },
  {
   "title": "Dev.D",
@@ -788,6 +950,39 @@ window.LOG = [
   "poster": "assets/posters/fan-2016.jpg"
  },
  {
+  "title": "Finding Dory",
+  "year": 2016,
+  "genres": [
+   "Adventure",
+   "Animation",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/finding-dory/",
+  "poster": "assets/posters/finding-dory-2016.jpg"
+ },
+ {
+  "title": "Finding Nemo",
+  "year": 2003,
+  "genres": [
+   "Adventure",
+   "Family",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/finding-nemo/",
+  "poster": "assets/posters/finding-nemo-2003.jpg"
+ },
+ {
+  "title": "Frozen",
+  "year": 2013,
+  "genres": [
+   "Fantasy",
+   "Animation",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/frozen-2013/",
+  "poster": "assets/posters/frozen-2013.jpg"
+ },
+ {
   "title": "Fukrey",
   "year": 2013,
   "genres": [
@@ -1039,6 +1234,17 @@ window.LOG = [
   "poster": "assets/posters/honeymoon-travels-pvt-ltd.jpg"
  },
  {
+  "title": "Hotarubi no Mori e",
+  "year": 2011,
+  "genres": [
+   "Animation",
+   "Romance",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/hotarubi-no-mori-e/",
+  "poster": "assets/posters/hotarubi-no-mori-e-2011.jpg"
+ },
+ {
   "title": "Housefull",
   "year": 2010,
   "genres": [
@@ -1057,6 +1263,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/how-to-lose-a-guy-in-10-days/",
   "poster": "assets/posters/how-to-lose-a-guy-in-10-days.jpg"
+ },
+ {
+  "title": "Howl's Moving Castle",
+  "year": 2004,
+  "genres": [
+   "Animation",
+   "Fantasy",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/howls-moving-castle/",
+  "poster": "assets/posters/howl-s-moving-castle-2004.jpg"
  },
  {
   "title": "Humpty Sharma Ki Dulhania",
@@ -1080,6 +1297,61 @@ window.LOG = [
   "poster": "assets/posters/i-feel-pretty.jpg"
  },
  {
+  "title": "Ice Age",
+  "year": 2002,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/ice-age/",
+  "poster": "assets/posters/ice-age-2002.jpg"
+ },
+ {
+  "title": "Ice Age: Collision Course",
+  "year": 2016,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/ice-age-collision-course/",
+  "poster": "assets/posters/ice-age-collision-course-2016.jpg"
+ },
+ {
+  "title": "Ice Age: Continental Drift",
+  "year": 2012,
+  "genres": [
+   "Animation",
+   "Family",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/ice-age-continental-drift/",
+  "poster": "assets/posters/ice-age-continental-drift-2012.jpg"
+ },
+ {
+  "title": "Ice Age: Dawn of the Dinosaurs",
+  "year": 2009,
+  "genres": [
+   "Comedy",
+   "Adventure",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/ice-age-dawn-of-the-dinosaurs/",
+  "poster": "assets/posters/ice-age-dawn-of-the-dinosaurs-2009.jpg"
+ },
+ {
+  "title": "Ice Age: The Meltdown",
+  "year": 2006,
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/ice-age-the-meltdown/",
+  "poster": "assets/posters/ice-age-the-meltdown-2006.jpg"
+ },
+ {
   "title": "If Anything Happens I Love You",
   "year": 2020,
   "genres": [
@@ -1098,6 +1370,39 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/ikka-2026/",
   "poster": "assets/posters/ikka-2026.jpg"
+ },
+ {
+  "title": "Incredibles 2",
+  "year": 2018,
+  "genres": [
+   "Family",
+   "Action",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/incredibles-2/",
+  "poster": "assets/posters/incredibles-2-2018.jpg"
+ },
+ {
+  "title": "Inside Out",
+  "year": 2015,
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/inside-out-2015/",
+  "poster": "assets/posters/inside-out-2015.jpg"
+ },
+ {
+  "title": "Inside Out 2",
+  "year": 2024,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/inside-out-2-2024/",
+  "poster": "assets/posters/inside-out-2-2024.jpg"
  },
  {
   "title": "Interstellar",
@@ -1217,6 +1522,25 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/john-wick-chapter-4/",
   "poster": "assets/posters/john-wick-chapter-4.jpg"
+ },
+ {
+  "title": "Jumbo",
+  "year": 2008,
+  "genres": [
+   "Animation",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/jumbo/",
+  "poster": "assets/posters/jumbo-2008.jpg"
+ },
+ {
+  "title": "Jumbo 2: The Return of the Big Elephant",
+  "year": 2011,
+  "genres": [
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/jumbo-2/",
+  "poster": "assets/posters/jumbo-2-the-return-of-the-big-elephant-2011.jpg"
  },
  {
   "title": "Kabhi Alvida Naa Kehna",
@@ -1678,6 +2002,39 @@ window.LOG = [
   "poster": "assets/posters/mimi-2021.jpg"
  },
  {
+  "title": "Minions",
+  "year": 2015,
+  "genres": [
+   "Comedy",
+   "Family",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/minions/",
+  "poster": "assets/posters/minions-2015.jpg"
+ },
+ {
+  "title": "Minions: The Rise of Gru",
+  "year": 2022,
+  "genres": [
+   "Animation",
+   "Science Fiction",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/minions-the-rise-of-gru/",
+  "poster": "assets/posters/minions-the-rise-of-gru-2022.jpg"
+ },
+ {
+  "title": "Moana",
+  "year": 2016,
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/moana-2016/",
+  "poster": "assets/posters/moana-2016.jpg"
+ },
+ {
   "title": "Mohabbatein",
   "year": 2000,
   "genres": [
@@ -1731,6 +2088,94 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/murder-mubarak/",
   "poster": "assets/posters/murder-mubarak.jpg"
+ },
+ {
+  "title": "Naruto Shippuden the Movie",
+  "year": 2007,
+  "genres": [
+   "Fantasy",
+   "Action",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/naruto-shippuden-the-movie/",
+  "poster": "assets/posters/naruto-shippuden-the-movie-2007.jpg"
+ },
+ {
+  "title": "Naruto Shippuden the Movie: Blood Prison",
+  "year": 2011,
+  "genres": [
+   "Animation",
+   "Mystery",
+   "Horror"
+  ],
+  "url": "https://letterboxd.com/film/naruto-shippuden-the-movie-blood-prison/",
+  "poster": "assets/posters/naruto-shippuden-the-movie-blood-prison-2011.jpg"
+ },
+ {
+  "title": "Naruto Shippuden the Movie: Bonds",
+  "year": 2008,
+  "genres": [
+   "Animation",
+   "Action",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/naruto-shippuden-the-movie-bonds/",
+  "poster": "assets/posters/naruto-shippuden-the-movie-bonds-2008.jpg"
+ },
+ {
+  "title": "Naruto Shippuden the Movie: The Lost Tower",
+  "year": 2010,
+  "genres": [
+   "Adventure",
+   "Animation",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/naruto-shippuden-the-movie-the-lost-tower/",
+  "poster": "assets/posters/naruto-shippuden-the-movie-the-lost-tower-2010.jpg"
+ },
+ {
+  "title": "Naruto Shippuden the Movie: The Will of Fire",
+  "year": 2009,
+  "genres": [
+   "Animation",
+   "Drama",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/naruto-shippuden-the-movie-the-will-of-fire/",
+  "poster": "assets/posters/naruto-shippuden-the-movie-the-will-of-fire-2009.jpg"
+ },
+ {
+  "title": "Naruto the Movie: Guardians of the Crescent Moon Kingdom",
+  "year": 2006,
+  "genres": [
+   "Adventure",
+   "Action",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/naruto-the-movie-guardians-of-the-crescent-moon-kingdom/",
+  "poster": "assets/posters/naruto-the-movie-guardians-of-the-crescent-moon-kingdom-2006.jpg"
+ },
+ {
+  "title": "Naruto the Movie: Legend of the Stone of Gelel",
+  "year": 2005,
+  "genres": [
+   "Fantasy",
+   "Animation",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/naruto-the-movie-legend-of-the-stone-of-gelel/",
+  "poster": "assets/posters/naruto-the-movie-legend-of-the-stone-of-gelel-2005.jpg"
+ },
+ {
+  "title": "Naruto the Movie: Ninja Clash in the Land of Snow",
+  "year": 2004,
+  "genres": [
+   "Animation",
+   "Action",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/naruto-the-movie-ninja-clash-in-the-land-of-snow/",
+  "poster": "assets/posters/naruto-the-movie-ninja-clash-in-the-land-of-snow-2004.jpg"
  },
  {
   "title": "New York",
@@ -1992,6 +2437,17 @@ window.LOG = [
   "poster": "assets/posters/raincoat.jpg"
  },
  {
+  "title": "Road to Ninja: Naruto the Movie",
+  "year": 2012,
+  "genres": [
+   "Fantasy",
+   "Animation",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/road-to-ninja-naruto-the-movie/",
+  "poster": "assets/posters/road-to-ninja-naruto-the-movie-2012.jpg"
+ },
+ {
   "title": "Rock On 2",
   "year": 2016,
   "genres": [
@@ -2090,6 +2546,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/serious-men/",
   "poster": "assets/posters/serious-men.jpg"
+ },
+ {
+  "title": "Shrek",
+  "year": 2001,
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/shrek/",
+  "poster": "assets/posters/shrek-2001.jpg"
  },
  {
   "title": "Shuddh Desi Romance",
@@ -2265,6 +2732,17 @@ window.LOG = [
   "poster": "assets/posters/suicide-squad-2016.jpg"
  },
  {
+  "title": "Suzume",
+  "year": 2022,
+  "genres": [
+   "Fantasy",
+   "Animation",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/suzume/",
+  "poster": "assets/posters/suzume-2022.jpg"
+ },
+ {
   "title": "Swades",
   "year": 2004,
   "genres": [
@@ -2390,6 +2868,28 @@ window.LOG = [
   "poster": "assets/posters/the-amazing-spider-man-2.jpg"
  },
  {
+  "title": "The Angry Birds Movie",
+  "year": 2016,
+  "genres": [
+   "Adventure",
+   "Animation",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/the-angry-birds-movie/",
+  "poster": "assets/posters/the-angry-birds-movie-2016.jpg"
+ },
+ {
+  "title": "The Angry Birds Movie 2",
+  "year": 2019,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/the-angry-birds-movie-2/",
+  "poster": "assets/posters/the-angry-birds-movie-2-2019.jpg"
+ },
+ {
   "title": "The Chronicles of Narnia: Prince Caspian",
   "year": 2008,
   "genres": [
@@ -2507,6 +3007,17 @@ window.LOG = [
   "poster": "assets/posters/the-housemaid-2025.jpg"
  },
  {
+  "title": "The Incredibles",
+  "year": 2004,
+  "genres": [
+   "Animation",
+   "Family",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/the-incredibles/",
+  "poster": "assets/posters/the-incredibles-2004.jpg"
+ },
+ {
   "title": "The Indrani Mukerjea Story: Buried Truth",
   "year": 2024,
   "genres": [
@@ -2517,6 +3028,17 @@ window.LOG = [
   "poster": "assets/posters/the-indrani-mukerjea-story-buried-truth-2024.jpg"
  },
  {
+  "title": "The Jungle Book",
+  "year": 1967,
+  "genres": [
+   "Family",
+   "Animation",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/the-jungle-book/",
+  "poster": "assets/posters/the-jungle-book-1967.jpg"
+ },
+ {
   "title": "The Last House",
   "year": 2026,
   "genres": [
@@ -2525,6 +3047,28 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/the-last-house-2026/",
   "poster": "assets/posters/the-last-house-2026.jpg"
+ },
+ {
+  "title": "The Last: Naruto the Movie",
+  "year": 2014,
+  "genres": [
+   "Action",
+   "Animation",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/the-last-naruto-the-movie/",
+  "poster": "assets/posters/the-last-naruto-the-movie-2014.jpg"
+ },
+ {
+  "title": "The Lion King",
+  "year": 1994,
+  "genres": [
+   "Animation",
+   "Drama",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/the-lion-king/",
+  "poster": "assets/posters/the-lion-king-1994.jpg"
  },
  {
   "title": "The Lord of the Rings: The Fellowship of the Ring",
@@ -2622,6 +3166,28 @@ window.LOG = [
   "poster": "assets/posters/the-school-for-good-and-evil.jpg"
  },
  {
+  "title": "The Secret Life of Pets",
+  "year": 2016,
+  "genres": [
+   "Animation",
+   "Family",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/the-secret-life-of-pets/",
+  "poster": "assets/posters/the-secret-life-of-pets-2016.jpg"
+ },
+ {
+  "title": "The Secret Life of Pets 2",
+  "year": 2019,
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/the-secret-life-of-pets-2/",
+  "poster": "assets/posters/the-secret-life-of-pets-2-2019.jpg"
+ },
+ {
   "title": "The Silence",
   "year": 2019,
   "genres": [
@@ -2665,6 +3231,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/the-watchers-2024/",
   "poster": "assets/posters/the-watchers-2024.jpg"
+ },
+ {
+  "title": "The Wild Robot",
+  "year": 2024,
+  "genres": [
+   "Adventure",
+   "Animation",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/the-wild-robot/",
+  "poster": "assets/posters/the-wild-robot-2024.jpg"
  },
  {
   "title": "They Call Him OG",
@@ -2760,6 +3337,61 @@ window.LOG = [
   "poster": "assets/posters/toaster.jpg"
  },
  {
+  "title": "Toy Story",
+  "year": 1995,
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/toy-story/",
+  "poster": "assets/posters/toy-story-1995.jpg"
+ },
+ {
+  "title": "Toy Story 2",
+  "year": 1999,
+  "genres": [
+   "Comedy",
+   "Family",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/toy-story-2/",
+  "poster": "assets/posters/toy-story-2-1999.jpg"
+ },
+ {
+  "title": "Toy Story 3",
+  "year": 2010,
+  "genres": [
+   "Comedy",
+   "Family",
+   "Animation"
+  ],
+  "url": "https://letterboxd.com/film/toy-story-3/",
+  "poster": "assets/posters/toy-story-3-2010.jpg"
+ },
+ {
+  "title": "Toy Story 4",
+  "year": 2019,
+  "genres": [
+   "Adventure",
+   "Animation",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/toy-story-4/",
+  "poster": "assets/posters/toy-story-4-2019.jpg"
+ },
+ {
+  "title": "Toy Story 5",
+  "year": 2026,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/toy-story-5/",
+  "poster": "assets/posters/toy-story-5-2026.jpg"
+ },
+ {
   "title": "Trap",
   "year": 2024,
   "genres": [
@@ -2819,6 +3451,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/veer-zaara/",
   "poster": "assets/posters/veer-zaara.jpg"
+ },
+ {
+  "title": "Weathering with You",
+  "year": 2019,
+  "genres": [
+   "Fantasy",
+   "Animation",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/weathering-with-you/",
+  "poster": "assets/posters/weathering-with-you-2019.jpg"
  },
  {
   "title": "Welcome Home",
@@ -2885,6 +3528,17 @@ window.LOG = [
   "poster": "assets/posters/yeh-jawaani-hai-deewani-2013.jpg"
  },
  {
+  "title": "Your Name.",
+  "year": 2016,
+  "genres": [
+   "Romance",
+   "Animation",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/your-name/",
+  "poster": "assets/posters/your-name-2016.jpg"
+ },
+ {
   "title": "Zathura: A Space Adventure",
   "year": 2005,
   "genres": [
@@ -2905,5 +3559,27 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/zindagi-na-milegi-dobara/",
   "poster": "assets/posters/zindagi-na-milegi-dobara.jpg"
+ },
+ {
+  "title": "Zootopia",
+  "year": 2016,
+  "genres": [
+   "Animation",
+   "Family",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/zootopia/",
+  "poster": "assets/posters/zootopia-2016.jpg"
+ },
+ {
+  "title": "Zootopia 2",
+  "year": 2025,
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/zootopia-2/",
+  "poster": "assets/posters/zootopia-2-2025.jpg"
  }
 ];

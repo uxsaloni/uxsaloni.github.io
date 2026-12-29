@@ -160,6 +160,17 @@ window.LOG = [
   "poster": "assets/posters/tv-heeramandi.jpg"
  },
  {
+  "title": "House of Secrets: The Burari Deaths",
+  "year": 2021,
+  "genres": [
+   "Documentary",
+   "Crime",
+   "Mystery"
+  ],
+  "url": "https://letterboxd.com/film/house-of-secrets-the-burari-deaths/",
+  "poster": "assets/posters/tv-house-of-secrets-the-burari-deaths.jpg"
+ },
+ {
   "title": "House of the Dragon",
   "year": 2022,
   "genres": [
