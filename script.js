@@ -87,12 +87,19 @@ $$('.reveal').forEach((el) => io.observe(el));
 // Footer year
 $$('.year').forEach((el) => { el.textContent = new Date().getFullYear(); });
 
+/* ---------- Top nav pill follows the section you're on (Home / Work) ---------- */
+const navSecLinks = $$('.nav ul a[href="#top"], .nav ul a[href="#work"]');
+const markNav = (id) => navSecLinks.forEach((a) => {
+  if (a.getAttribute('href') === '#' + id) a.setAttribute('aria-current', 'page');
+  else a.removeAttribute('aria-current');
+});
+
 /* ---------- Side dots ---------- */
 const dotLinks = $$('.dots a');
 if (dotLinks.length && !SLIDES) {
   const spy = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
-      if (e.isIntersecting) dotLinks.forEach((a) => a.classList.toggle('active', a.dataset.for === e.target.id));
+      if (e.isIntersecting) { dotLinks.forEach((a) => a.classList.toggle('active', a.dataset.for === e.target.id)); markNav(e.target.id); }
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   dotLinks.forEach((a) => { const s = document.getElementById(a.dataset.for); if (s) spy.observe(s); });
@@ -566,6 +573,7 @@ if (SLIDES) {
 
   const setDots = () => {
     dots.forEach((a) => a.classList.toggle('active', a.dataset.for === order[cur]));
+    markNav(order[cur]);
     /* address bar stays clean so a copied link always opens on hello */
   };
 
