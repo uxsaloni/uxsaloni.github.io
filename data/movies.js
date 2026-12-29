@@ -122,6 +122,16 @@ window.LOG = [
   "poster": "assets/posters/article-370.jpg"
  },
  {
+  "title": "Atonement",
+  "year": 2007,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/atonement/",
+  "poster": "assets/posters/atonement-2007.jpg"
+ },
+ {
   "title": "Avengers: Endgame",
   "year": 2019,
   "genres": [
@@ -2088,6 +2098,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/murder-mubarak/",
   "poster": "assets/posters/murder-mubarak.jpg"
+ },
+ {
+  "title": "My Best Friend Anne Frank",
+  "year": 2021,
+  "genres": [
+   "War",
+   "Drama",
+   "History"
+  ],
+  "url": "https://letterboxd.com/film/my-best-friend-anne-frank/",
+  "poster": "assets/posters/my-best-friend-anne-frank-2021.jpg"
  },
  {
   "title": "Naruto Shippuden the Movie",
