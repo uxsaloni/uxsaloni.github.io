@@ -6,9 +6,9 @@
    preview = picture in assets/figjam/
    color   = the little dot's colour  */
 window.FIGJAM = [
-  { id: 'mgrm', name: 'MGRM', brief: 'Hitachi · Design system research', color: '#FBE48C',
-    board: 'https://www.figma.com/board/aXWWQ1G1wYByT27Fs40FEU/MGRM?node-id=0-1',
-    preview: 'assets/figjam/mgrm.jpg' },
+  { id: 'hmis', name: 'Healthcare HMIS', brief: 'Confidential client · Design system research', color: '#FBE48C',
+    board: 'https://www.figma.com/board/aXWWQ1G1wYByT27Fs40FEU/HMIS?node-id=0-1',
+    preview: 'assets/figjam/hmis.jpg' },
   { id: 'story-tv', name: 'Story TV', brief: 'Eloelo · Brief 2 · Design assignment', color: '#FBE48C',
     board: 'https://www.figma.com/board/b7Ecg4NKgVOBa6nXhfTZR4/Eloelo?node-id=12-423',
     preview: 'assets/figjam/story-tv.jpg' },

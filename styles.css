@@ -1112,7 +1112,7 @@ img.jx-logo { object-fit: cover; background: var(--paper); border-width: 1px; bo
 .tool-grid img { object-fit: contain; }
 
 /* =========================================================
-   CASE STUDY OVERVIEW PAGE (hitachi-mgrm.html)
+   CASE STUDY OVERVIEW PAGE (healthcare-hmis.html)
    ========================================================= */
 .cs { --hl: #0F52BA; padding-top: 120px; }
 .cs b { font-weight: 600; color: var(--ink); }
