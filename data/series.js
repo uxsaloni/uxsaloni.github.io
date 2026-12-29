@@ -18,6 +18,16 @@ window.LOG = [
   "poster": "assets/posters/tv-13-reasons-why.jpg"
  },
  {
+  "title": "A Good Girl's Guide to Murder",
+  "year": 2024,
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/search/A%20Good%20Girl%27s%20Guide%20to%20Murder/",
+  "poster": "assets/posters/tv-a-good-girls-guide-to-murder.jpg"
+ },
+ {
   "title": "A Knight of the Seven Kingdoms",
   "year": 2026,
   "genres": [
