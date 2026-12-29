@@ -49,7 +49,7 @@ window.NOTES = [
       "Or will you have found something else",
       "to call imperfect?"
     ],
-    "url": "https://substack.com/@saloniagrawal966704/note/c-423359923"
+    "url": "https://substack.com/@dearsaloni/note/c-423359923"
   },
   {
     "title": "I was listening to this song “About You” and came…",
@@ -76,7 +76,7 @@ window.NOTES = [
       "There was something about you.",
       "There always will be."
     ],
-    "url": "https://substack.com/@saloniagrawal966704/note/c-422962503"
+    "url": "https://substack.com/@dearsaloni/note/c-422962503"
   },
   {
     "title": "A Death in the Gunj (2016)",
@@ -146,7 +146,7 @@ window.NOTES = [
       "Because the country was never supposed to be the board.",
       "It was supposed to be the reason the game existed."
     ],
-    "url": "https://substack.com/@saloniagrawal966704/note/c-413536657"
+    "url": "https://substack.com/@dearsaloni/note/c-413536657"
   },
   {
     "title": "Daayra",
@@ -192,7 +192,7 @@ window.NOTES = [
       "And if a belief cannot survive a question, perhaps it was never faith.",
       "Perhaps it was just a wall we learned to call sacred."
     ],
-    "url": "https://substack.com/@saloniagrawal966704/note/c-409927799"
+    "url": "https://substack.com/@dearsaloni/note/c-409927799"
   },
   // ---- my kitchen ----
   {

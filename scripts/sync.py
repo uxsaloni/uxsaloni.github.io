@@ -22,7 +22,7 @@ from datetime import datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LETTERBOXD_USER = "saloniwatch24x7"
 SUBSTACK_USER_ID = 336400881
-SUBSTACK_HANDLE = "saloniagrawal966704"
+SUBSTACK_HANDLE = "dearsaloni"
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                     "(KHTML, like Gecko) Chrome/124 Safari/537.36"}
 NS = {"letterboxd": "https://letterboxd.com", "content": "http://purl.org/rss/1.0/modules/content/"}
@@ -257,6 +257,28 @@ def sync_substack_notes():
         notes_text = read_notes_text()
 
 
+_NOTE_LINES = None
+def is_copy_of_note(body):
+    """True when a post repeats a Substack note (she turns notes into posts too)."""
+    global _NOTE_LINES
+    if _NOTE_LINES is None:
+        _NOTE_LINES = set()
+        try:
+            feed = json.loads(get(f"https://substack.com/api/v1/reader/feed/profile/{SUBSTACK_USER_ID}"))
+            for it in feed.get("items", []):
+                c = it.get("comment") or {}
+                if c.get("user_id") == SUBSTACK_USER_ID:
+                    _NOTE_LINES.update(norm(l) for l in (c.get("body") or "").split("\n") if len(l.strip()) > 15)
+        except Exception as e:
+            print("  (could not read notes to compare", e, ")")
+    hits = [l for l in body[:4] if norm(l) in _NOTE_LINES]
+    return len(hits) >= 1 and len(hits) >= min(2, len(body))
+
+
+def norm(text):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html.unescape(text))).strip().lower()
+
+
 def sync_substack_posts():
     print("Substack articles…")
     root = ET.fromstring(get(f"https://{SUBSTACK_HANDLE}.substack.com/feed"))
@@ -269,6 +291,8 @@ def sync_substack_posts():
         body = paragraphs(item.findtext("content:encoded", namespaces=NS) or item.findtext("description") or "")
         if not body:
             continue
+        if is_copy_of_note(body):
+            continue  # this post is a copy of one of her notes; the note is already handled
         created = datetime.strptime(item.findtext("pubDate")[:16], "%a, %d %b %Y").strftime("%Y-%m-%d")
         entry = {"title": title, "tag": "Philosophy", "created": created}
         enc = item.find("enclosure")
