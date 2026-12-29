@@ -2761,6 +2761,16 @@ window.LOG = [
   "poster": "assets/posters/tubelight.jpg"
  },
  {
+  "title": "Udta Teer",
+  "year": 2026,
+  "genres": [
+   "Comedy",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/udta-teer/",
+  "poster": "assets/posters/udta-teer.jpg"
+ },
+ {
   "title": "Undertone",
   "year": 2025,
   "genres": [
@@ -2779,6 +2789,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/veer-zaara/",
   "poster": "assets/posters/veer-zaara.jpg"
+ },
+ {
+  "title": "Welcome Home",
+  "year": 2020,
+  "genres": [
+   "Thriller",
+   "Drama",
+   "Horror"
+  ],
+  "url": "https://letterboxd.com/film/welcome-home-2020/",
+  "poster": "assets/posters/welcome-home-2020.jpg"
  },
  {
   "title": "What a Girl Wants",
