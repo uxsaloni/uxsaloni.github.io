@@ -1111,6 +1111,17 @@ window.LOG = [
   "poster": "assets/posters/interstellar-2014.jpg"
  },
  {
+  "title": "Ishaqzaade",
+  "year": 2012,
+  "genres": [
+   "Action",
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/ishaqzaade/",
+  "poster": "assets/posters/ishaqzaade-2012.jpg"
+ },
+ {
   "title": "Ittefaq",
   "year": 2017,
   "genres": [
@@ -2263,6 +2274,15 @@ window.LOG = [
   "poster": "assets/posters/swades.jpg"
  },
  {
+  "title": "Taare Zameen Par",
+  "year": 2007,
+  "genres": [
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/like-stars-on-earth/",
+  "poster": "assets/posters/taare-zameen-par-2007.jpg"
+ },
+ {
   "title": "Talaash",
   "year": 2012,
   "genres": [
@@ -2325,6 +2345,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/tashan/",
   "poster": "assets/posters/tashan.jpg"
+ },
+ {
+  "title": "Tees Maar Khan",
+  "year": 2010,
+  "genres": [
+   "Comedy",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/tees-maar-khan/",
+  "poster": "assets/posters/tees-maar-khan-2010.jpg"
  },
  {
   "title": "The Adam Project",
@@ -2822,6 +2852,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/wild-wild-punjab/",
   "poster": "assets/posters/wild-wild-punjab.jpg"
+ },
+ {
+  "title": "Work It",
+  "year": 2020,
+  "genres": [
+   "Music",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/work-it/",
+  "poster": "assets/posters/work-it-2020.jpg"
  },
  {
   "title": "Yeh Dillagi",
