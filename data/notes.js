@@ -55,6 +55,8 @@ window.NOTES = [
     "title": "I was listening to this song “About You” and came…",
     "tag": "Philosophy",
     "created": "2026-12-26",
+    "image": "assets/notes/about-you.jpg",
+    "poster": true,
     "excerpt": "There always will be.",
     "body": [
       "I was listening to this song “About You” and came across these lines. I just wrote them down because they sounded so beautiful. And then I thought, what if I made them my own? What if I could bend them a little, make them fit my words, my story, my situation?",
