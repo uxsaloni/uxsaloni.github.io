@@ -658,6 +658,39 @@ window.LOG = [
   "poster": "assets/posters/despicable-me-2010.jpg"
  },
  {
+  "title": "Despicable Me 2",
+  "year": 2013,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/despicable-me-2/",
+  "poster": "assets/posters/despicable-me-2-2013.jpg"
+ },
+ {
+  "title": "Despicable Me 3",
+  "year": 2017,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/despicable-me-3/",
+  "poster": "assets/posters/despicable-me-3-2017.jpg"
+ },
+ {
+  "title": "Despicable Me 4",
+  "year": 2024,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/despicable-me-4/",
+  "poster": "assets/posters/despicable-me-4-2024.jpg"
+ },
+ {
   "title": "Dev.D",
   "year": 2009,
   "genres": [
@@ -2467,6 +2500,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/road-to-ninja-naruto-the-movie/",
   "poster": "assets/posters/road-to-ninja-naruto-the-movie-2012.jpg"
+ },
+ {
+  "title": "Roadside Romeo",
+  "year": 2008,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/roadside-romeo/",
+  "poster": "assets/posters/roadside-romeo-2008.jpg"
  },
  {
   "title": "Rock On 2",
