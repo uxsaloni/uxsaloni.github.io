@@ -111,6 +111,66 @@ window.LOG = [
   "poster": "assets/posters/ankur-arora-murder-case.jpg"
  },
  {
+  "title": "Ant-Man",
+  "year": 2015,
+  "genres": [
+   "Adventure",
+   "Science Fiction",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/ant-man/",
+  "poster": "assets/posters/ant-man-2015.jpg"
+ },
+ {
+  "title": "Ant-Man and the Wasp",
+  "year": 2018,
+  "genres": [
+   "Adventure",
+   "Action",
+   "Science Fiction",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/ant-man-and-the-wasp/",
+  "poster": "assets/posters/ant-man-and-the-wasp-2018.jpg"
+ },
+ {
+  "title": "Ant-Man and the Wasp: Quantumania",
+  "year": 2023,
+  "genres": [
+   "Adventure",
+   "Science Fiction",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/ant-man-and-the-wasp-quantumania/",
+  "poster": "assets/posters/ant-man-and-the-wasp-quantumania-2023.jpg"
+ },
+ {
+  "title": "Aquaman",
+  "year": 2018,
+  "genres": [
+   "Fantasy",
+   "Action",
+   "Adventure",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/aquaman-2018/",
+  "poster": "assets/posters/aquaman-2018.jpg"
+ },
+ {
+  "title": "Aquaman and the Lost Kingdom",
+  "year": 2023,
+  "genres": [
+   "Fantasy",
+   "Action",
+   "Adventure",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/aquaman-and-the-lost-kingdom/",
+  "poster": "assets/posters/aquaman-and-the-lost-kingdom-2023.jpg"
+ },
+ {
   "title": "Article 370",
   "year": 2024,
   "genres": [
@@ -132,12 +192,37 @@ window.LOG = [
   "poster": "assets/posters/atonement-2007.jpg"
  },
  {
+  "title": "Avengers: Age of Ultron",
+  "year": 2015,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/avengers-age-of-ultron/",
+  "poster": "assets/posters/avengers-age-of-ultron-2015.jpg"
+ },
+ {
+  "title": "Avengers: Doomsday",
+  "year": 2026,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science Fiction",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/avengers-doomsday/",
+  "poster": "assets/posters/avengers-doomsday-2026.jpg"
+ },
+ {
   "title": "Avengers: Endgame",
   "year": 2019,
   "genres": [
    "Science Fiction",
    "Action",
-   "Adventure"
+   "Adventure",
+   "Marvel"
   ],
   "url": "https://letterboxd.com/film/avengers-endgame/",
   "poster": "assets/posters/avengers-endgame.jpg"
@@ -148,7 +233,8 @@ window.LOG = [
   "genres": [
    "Action",
    "Science Fiction",
-   "Adventure"
+   "Adventure",
+   "Marvel"
   ],
   "url": "https://letterboxd.com/film/avengers-infinity-war/",
   "poster": "assets/posters/avengers-infinity-war.jpg"
@@ -289,6 +375,89 @@ window.LOG = [
   "poster": "assets/posters/barbie-the-princess-the-popstar-2012.jpg"
  },
  {
+  "title": "Batman",
+  "year": 1966,
+  "genres": [
+   "Comedy",
+   "Action",
+   "Crime",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/batman-1966/",
+  "poster": "assets/posters/batman-1966.jpg"
+ },
+ {
+  "title": "Batman",
+  "year": 1989,
+  "genres": [
+   "Fantasy",
+   "Action",
+   "Crime",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/batman-1989/",
+  "poster": "assets/posters/batman-1989.jpg"
+ },
+ {
+  "title": "Batman & Robin",
+  "year": 1997,
+  "genres": [
+   "Adventure",
+   "Science Fiction",
+   "Action",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/batman-robin/",
+  "poster": "assets/posters/batman-robin-1997.jpg"
+ },
+ {
+  "title": "Batman Begins",
+  "year": 2005,
+  "genres": [
+   "Crime",
+   "Action",
+   "Drama",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/batman-begins/",
+  "poster": "assets/posters/batman-begins-2005.jpg"
+ },
+ {
+  "title": "Batman Forever",
+  "year": 1995,
+  "genres": [
+   "Fantasy",
+   "Action",
+   "Crime",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/batman-forever/",
+  "poster": "assets/posters/batman-forever-1995.jpg"
+ },
+ {
+  "title": "Batman Returns",
+  "year": 1992,
+  "genres": [
+   "Fantasy",
+   "Action",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/batman-returns/",
+  "poster": "assets/posters/batman-returns-1992.jpg"
+ },
+ {
+  "title": "Batman v Superman: Dawn of Justice",
+  "year": 2016,
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Adventure",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/batman-v-superman-dawn-of-justice/",
+  "poster": "assets/posters/batman-v-superman-dawn-of-justice-2016.jpg"
+ },
+ {
   "title": "Bhool Bhulaiyaa",
   "year": 2007,
   "genres": [
@@ -310,6 +479,98 @@ window.LOG = [
   "poster": "assets/posters/billu.jpg"
  },
  {
+  "title": "Birds of Prey",
+  "year": 2020,
+  "genres": [
+   "Action",
+   "Crime",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn/",
+  "poster": "assets/posters/birds-of-prey-2020.jpg"
+ },
+ {
+  "title": "Black Adam",
+  "year": 2022,
+  "genres": [
+   "Science Fiction",
+   "Adventure",
+   "Action",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/black-adam/",
+  "poster": "assets/posters/black-adam-2022.jpg"
+ },
+ {
+  "title": "Black Panther",
+  "year": 2018,
+  "genres": [
+   "Adventure",
+   "Science Fiction",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/black-panther/",
+  "poster": "assets/posters/black-panther-2018.jpg"
+ },
+ {
+  "title": "Black Panther: Wakanda Forever",
+  "year": 2022,
+  "genres": [
+   "Science Fiction",
+   "Adventure",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/black-panther-wakanda-forever/",
+  "poster": "assets/posters/black-panther-wakanda-forever-2022.jpg"
+ },
+ {
+  "title": "Black Widow",
+  "year": 2021,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science Fiction",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/black-widow-2021/",
+  "poster": "assets/posters/black-widow-2021.jpg"
+ },
+ {
+  "title": "Blade",
+  "year": 1998,
+  "genres": [
+   "Action",
+   "Horror",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/blade/",
+  "poster": "assets/posters/blade-1998.jpg"
+ },
+ {
+  "title": "Blade II",
+  "year": 2002,
+  "genres": [
+   "Horror",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/blade-ii/",
+  "poster": "assets/posters/blade-ii-2002.jpg"
+ },
+ {
+  "title": "Blade: Trinity",
+  "year": 2004,
+  "genres": [
+   "Horror",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/blade-trinity/",
+  "poster": "assets/posters/blade-trinity-2004.jpg"
+ },
+ {
   "title": "Blonde",
   "year": 2022,
   "genres": [
@@ -317,6 +578,18 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/blonde-2022/",
   "poster": "assets/posters/blonde-2022.jpg"
+ },
+ {
+  "title": "Blue Beetle",
+  "year": 2023,
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Adventure",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/blue-beetle/",
+  "poster": "assets/posters/blue-beetle-2023.jpg"
  },
  {
   "title": "Blurr",
@@ -396,6 +669,78 @@ window.LOG = [
   "poster": "assets/posters/bunty-aur-babli-2.jpg"
  },
  {
+  "title": "Captain America: Brave New World",
+  "year": 2025,
+  "genres": [
+   "Science Fiction",
+   "Thriller",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/captain-america-brave-new-world/",
+  "poster": "assets/posters/captain-america-brave-new-world-2025.jpg"
+ },
+ {
+  "title": "Captain America: Civil War",
+  "year": 2016,
+  "genres": [
+   "Adventure",
+   "Action",
+   "Science Fiction",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/captain-america-civil-war/",
+  "poster": "assets/posters/captain-america-civil-war-2016.jpg"
+ },
+ {
+  "title": "Captain America: The First Avenger",
+  "year": 2011,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science Fiction",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/captain-america-the-first-avenger/",
+  "poster": "assets/posters/captain-america-the-first-avenger-2011.jpg"
+ },
+ {
+  "title": "Captain America: The Winter Soldier",
+  "year": 2014,
+  "genres": [
+   "Adventure",
+   "Science Fiction",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/captain-america-the-winter-soldier/",
+  "poster": "assets/posters/captain-america-the-winter-soldier-2014.jpg"
+ },
+ {
+  "title": "Captain Marvel",
+  "year": 2019,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/captain-marvel/",
+  "poster": "assets/posters/captain-marvel-2019.jpg"
+ },
+ {
+  "title": "Catwoman",
+  "year": 2004,
+  "genres": [
+   "Fantasy",
+   "Crime",
+   "Action",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/catwoman/",
+  "poster": "assets/posters/catwoman-2004.jpg"
+ },
+ {
   "title": "Chak De! India",
   "year": 2007,
   "genres": [
@@ -447,6 +792,18 @@ window.LOG = [
   "poster": "assets/posters/chor-nikal-ke-bhaga.jpg"
  },
  {
+  "title": "Clayface",
+  "year": 2026,
+  "genres": [
+   "Thriller",
+   "Horror",
+   "Science Fiction",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/clayface/",
+  "poster": "assets/posters/clayface-2026.jpg"
+ },
+ {
   "title": "Clueless",
   "year": 1995,
   "genres": [
@@ -466,6 +823,18 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/cocktail-2012/",
   "poster": "assets/posters/cocktail-2012.jpg"
+ },
+ {
+  "title": "Constantine",
+  "year": 2005,
+  "genres": [
+   "Action",
+   "Horror",
+   "Fantasy",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/constantine/",
+  "poster": "assets/posters/constantine-2005.jpg"
  },
  {
   "title": "Crew",
@@ -530,6 +899,29 @@ window.LOG = [
   "poster": "assets/posters/dangal.jpg"
  },
  {
+  "title": "Daredevil",
+  "year": 2003,
+  "genres": [
+   "Fantasy",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/daredevil/",
+  "poster": "assets/posters/daredevil-2003.jpg"
+ },
+ {
+  "title": "Dark Phoenix",
+  "year": 2019,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/dark-phoenix/",
+  "poster": "assets/posters/dark-phoenix-2019.jpg"
+ },
+ {
   "title": "Darlings",
   "year": 2022,
   "genres": [
@@ -569,6 +961,42 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/de-de-pyaar-de-2/",
   "poster": "assets/posters/de-de-pyaar-de-2.jpg"
+ },
+ {
+  "title": "Deadpool",
+  "year": 2016,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Comedy",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/deadpool/",
+  "poster": "assets/posters/deadpool-2016.jpg"
+ },
+ {
+  "title": "Deadpool & Wolverine",
+  "year": 2024,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Comedy",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/deadpool-wolverine/",
+  "poster": "assets/posters/deadpool-wolverine-2024.jpg"
+ },
+ {
+  "title": "Deadpool 2",
+  "year": 2018,
+  "genres": [
+   "Action",
+   "Comedy",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/deadpool-2/",
+  "poster": "assets/posters/deadpool-2-2018.jpg"
  },
  {
   "title": "Dear Zindagi",
@@ -849,6 +1277,30 @@ window.LOG = [
   "poster": "assets/posters/doctor-g.jpg"
  },
  {
+  "title": "Doctor Strange",
+  "year": 2016,
+  "genres": [
+   "Fantasy",
+   "Action",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/doctor-strange-2016/",
+  "poster": "assets/posters/doctor-strange-2016.jpg"
+ },
+ {
+  "title": "Doctor Strange in the Multiverse of Madness",
+  "year": 2022,
+  "genres": [
+   "Fantasy",
+   "Action",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/doctor-strange-in-the-multiverse-of-madness/",
+  "poster": "assets/posters/doctor-strange-in-the-multiverse-of-madness-2022.jpg"
+ },
+ {
   "title": "Dolly Kitty Aur Woh Chamakte Sitare",
   "year": 2020,
   "genres": [
@@ -971,6 +1423,18 @@ window.LOG = [
   "poster": "assets/posters/ek-ladki-ko-dekha-toh-aisa-laga.jpg"
  },
  {
+  "title": "Elektra",
+  "year": 2005,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/elektra/",
+  "poster": "assets/posters/elektra-2005.jpg"
+ },
+ {
   "title": "English Vinglish",
   "year": 2012,
   "genres": [
@@ -982,6 +1446,18 @@ window.LOG = [
   "poster": "assets/posters/english-vinglish.jpg"
  },
  {
+  "title": "Eternals",
+  "year": 2021,
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/eternals/",
+  "poster": "assets/posters/eternals-2021.jpg"
+ },
+ {
   "title": "Fan",
   "year": 2016,
   "genres": [
@@ -991,6 +1467,42 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/fan-2016/",
   "poster": "assets/posters/fan-2016.jpg"
+ },
+ {
+  "title": "Fantastic Four",
+  "year": 2005,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Fantasy",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/fantastic-four-2005/",
+  "poster": "assets/posters/fantastic-four-2005.jpg"
+ },
+ {
+  "title": "Fantastic Four",
+  "year": 2015,
+  "genres": [
+   "Science Fiction",
+   "Adventure",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/fantastic-four/",
+  "poster": "assets/posters/fantastic-four-2015.jpg"
+ },
+ {
+  "title": "Fantastic Four: Rise of the Silver Surfer",
+  "year": 2007,
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/fantastic-four-rise-of-the-silver-surfer/",
+  "poster": "assets/posters/fantastic-four-rise-of-the-silver-surfer-2007.jpg"
  },
  {
   "title": "Finding Dory",
@@ -1057,6 +1569,30 @@ window.LOG = [
   "poster": "assets/posters/gangubai-kathiawadi.jpg"
  },
  {
+  "title": "Ghost Rider",
+  "year": 2007,
+  "genres": [
+   "Fantasy",
+   "Thriller",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/ghost-rider/",
+  "poster": "assets/posters/ghost-rider-2007.jpg"
+ },
+ {
+  "title": "Ghost Rider: Spirit of Vengeance",
+  "year": 2011,
+  "genres": [
+   "Thriller",
+   "Action",
+   "Fantasy",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/ghost-rider-spirit-of-vengeance/",
+  "poster": "assets/posters/ghost-rider-spirit-of-vengeance-2011.jpg"
+ },
+ {
   "title": "Ginny Weds Sunny",
   "year": 2020,
   "genres": [
@@ -1089,6 +1625,18 @@ window.LOG = [
   "poster": "assets/posters/gori-tere-pyaar-mein.jpg"
  },
  {
+  "title": "Green Lantern",
+  "year": 2011,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science Fiction",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/green-lantern/",
+  "poster": "assets/posters/green-lantern-2011.jpg"
+ },
+ {
   "title": "Grown Ups",
   "year": 2010,
   "genres": [
@@ -1105,6 +1653,42 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/grown-ups-2/",
   "poster": "assets/posters/grown-ups-2.jpg"
+ },
+ {
+  "title": "Guardians of the Galaxy",
+  "year": 2014,
+  "genres": [
+   "Adventure",
+   "Action",
+   "Science Fiction",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/guardians-of-the-galaxy/",
+  "poster": "assets/posters/guardians-of-the-galaxy-2014.jpg"
+ },
+ {
+  "title": "Guardians of the Galaxy Vol. 2",
+  "year": 2017,
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/guardians-of-the-galaxy-vol-2/",
+  "poster": "assets/posters/guardians-of-the-galaxy-vol-2-2017.jpg"
+ },
+ {
+  "title": "Guardians of the Galaxy Vol. 3",
+  "year": 2023,
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/guardians-of-the-galaxy-vol-3/",
+  "poster": "assets/posters/guardians-of-the-galaxy-vol-3-2023.jpg"
  },
  {
   "title": "Guru",
@@ -1308,6 +1892,18 @@ window.LOG = [
   "poster": "assets/posters/how-to-lose-a-guy-in-10-days.jpg"
  },
  {
+  "title": "Howard the Duck",
+  "year": 1986,
+  "genres": [
+   "Comedy",
+   "Adventure",
+   "Science Fiction",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/howard-the-duck/",
+  "poster": "assets/posters/howard-the-duck-1986.jpg"
+ },
+ {
   "title": "Howl's Moving Castle",
   "year": 2004,
   "genres": [
@@ -1317,6 +1913,18 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/howls-moving-castle/",
   "poster": "assets/posters/howl-s-moving-castle-2004.jpg"
+ },
+ {
+  "title": "Hulk",
+  "year": 2003,
+  "genres": [
+   "Drama",
+   "Adventure",
+   "Science Fiction",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/hulk/",
+  "poster": "assets/posters/hulk-2003.jpg"
  },
  {
   "title": "Humpty Sharma Ki Dulhania",
@@ -1459,6 +2067,42 @@ window.LOG = [
   "poster": "assets/posters/interstellar-2014.jpg"
  },
  {
+  "title": "Iron Man",
+  "year": 2008,
+  "genres": [
+   "Adventure",
+   "Science Fiction",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/iron-man-2008/",
+  "poster": "assets/posters/iron-man-2008.jpg"
+ },
+ {
+  "title": "Iron Man 2",
+  "year": 2010,
+  "genres": [
+   "Adventure",
+   "Science Fiction",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/iron-man-2/",
+  "poster": "assets/posters/iron-man-2-2010.jpg"
+ },
+ {
+  "title": "Iron Man 3",
+  "year": 2013,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science Fiction",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/iron-man-3/",
+  "poster": "assets/posters/iron-man-3-2013.jpg"
+ },
+ {
   "title": "Ishaqzaade",
   "year": 2012,
   "genres": [
@@ -1567,6 +2211,42 @@ window.LOG = [
   "poster": "assets/posters/john-wick-chapter-4.jpg"
  },
  {
+  "title": "Joker",
+  "year": 2019,
+  "genres": [
+   "Drama",
+   "Thriller",
+   "Crime",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/joker-2019/",
+  "poster": "assets/posters/joker-2019.jpg"
+ },
+ {
+  "title": "Joker: Folie à Deux",
+  "year": 2024,
+  "genres": [
+   "Thriller",
+   "Crime",
+   "Drama",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/joker-folie-a-deux/",
+  "poster": "assets/posters/joker-folie-a-deux-2024.jpg"
+ },
+ {
+  "title": "Jonah Hex",
+  "year": 2010,
+  "genres": [
+   "Fantasy",
+   "Western",
+   "Thriller",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/jonah-hex/",
+  "poster": "assets/posters/jonah-hex-2010.jpg"
+ },
+ {
   "title": "Jumbo",
   "year": 2008,
   "genres": [
@@ -1584,6 +2264,18 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/jumbo-2/",
   "poster": "assets/posters/jumbo-2-the-return-of-the-big-elephant-2011.jpg"
+ },
+ {
+  "title": "Justice League",
+  "year": 2017,
+  "genres": [
+   "Adventure",
+   "Action",
+   "Science Fiction",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/justice-league/",
+  "poster": "assets/posters/justice-league-2017.jpg"
  },
  {
   "title": "Kabhi Alvida Naa Kehna",
@@ -1712,6 +2404,18 @@ window.LOG = [
   "poster": "assets/posters/khufiya.jpg"
  },
  {
+  "title": "Kraven the Hunter",
+  "year": 2024,
+  "genres": [
+   "Adventure",
+   "Thriller",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/kraven-the-hunter/",
+  "poster": "assets/posters/kraven-the-hunter-2024.jpg"
+ },
+ {
   "title": "Kuch Kuch Hota Hai",
   "year": 1998,
   "genres": [
@@ -1787,6 +2491,18 @@ window.LOG = [
   "poster": "assets/posters/life-in-a-metro.jpg"
  },
  {
+  "title": "Logan",
+  "year": 2017,
+  "genres": [
+   "Drama",
+   "Science Fiction",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/logan-2017/",
+  "poster": "assets/posters/logan-2017.jpg"
+ },
+ {
   "title": "Luck by Chance",
   "year": 2009,
   "genres": [
@@ -1840,6 +2556,17 @@ window.LOG = [
   "poster": "assets/posters/maa-behen.jpg"
  },
  {
+  "title": "Madame Web",
+  "year": 2024,
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/madame-web/",
+  "poster": "assets/posters/madame-web-2024.jpg"
+ },
+ {
   "title": "Maharaj",
   "year": 2024,
   "genres": [
@@ -1886,7 +2613,8 @@ window.LOG = [
   "genres": [
    "Action",
    "Adventure",
-   "Sci-fi"
+   "Sci-fi",
+   "DC"
   ],
   "url": "https://letterboxd.com/film/man-of-steel/",
   "poster": "assets/posters/man-of-steel.jpg"
@@ -2099,6 +2827,18 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/monica-o-my-darling/",
   "poster": "assets/posters/monica-o-my-darling.jpg"
+ },
+ {
+  "title": "Morbius",
+  "year": 2022,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Fantasy",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/morbius/",
+  "poster": "assets/posters/morbius-2022.jpg"
  },
  {
   "title": "Mrs. Chatterjee Vs Norway",
@@ -2417,6 +3157,17 @@ window.LOG = [
   "poster": "assets/posters/provoked-2006.jpg"
  },
  {
+  "title": "Punisher: War Zone",
+  "year": 2008,
+  "genres": [
+   "Action",
+   "Crime",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/punisher-war-zone/",
+  "poster": "assets/posters/punisher-war-zone-2008.jpg"
+ },
+ {
   "title": "Qala",
   "year": 2022,
   "genres": [
@@ -2457,6 +3208,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/raat-akeli-hai/",
   "poster": "assets/posters/raat-akeli-hai.jpg"
+ },
+ {
+  "title": "Raat Akeli Hai: The Bansal Murders",
+  "year": 2025,
+  "genres": [
+   "Thriller",
+   "Mystery",
+   "Crime"
+  ],
+  "url": "https://letterboxd.com/film/raat-akeli-hai-the-bansal-murders/",
+  "poster": "assets/posters/raat-akeli-hai-the-bansal-murders-2025.jpg"
  },
  {
   "title": "Raazi",
@@ -2613,6 +3375,42 @@ window.LOG = [
   "poster": "assets/posters/serious-men.jpg"
  },
  {
+  "title": "Shang-Chi and the Legend of the Ten Rings",
+  "year": 2021,
+  "genres": [
+   "Adventure",
+   "Fantasy",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/shang-chi-and-the-legend-of-the-ten-rings/",
+  "poster": "assets/posters/shang-chi-and-the-legend-of-the-ten-rings-2021.jpg"
+ },
+ {
+  "title": "Shazam!",
+  "year": 2019,
+  "genres": [
+   "Action",
+   "Comedy",
+   "Fantasy",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/shazam/",
+  "poster": "assets/posters/shazam-2019.jpg"
+ },
+ {
+  "title": "Shazam! Fury of the Gods",
+  "year": 2023,
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Comedy",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/shazam-fury-of-the-gods/",
+  "poster": "assets/posters/shazam-fury-of-the-gods-2023.jpg"
+ },
+ {
   "title": "Shrek",
   "year": 2001,
   "genres": [
@@ -2659,7 +3457,8 @@ window.LOG = [
   "year": 2002,
   "genres": [
    "Action",
-   "Sci-fi"
+   "Sci-fi",
+   "Marvel"
   ],
   "url": "https://letterboxd.com/film/spider-man-2002/",
   "poster": "assets/posters/spider-man-2002.jpg"
@@ -2670,7 +3469,8 @@ window.LOG = [
   "genres": [
    "Action",
    "Sci-fi",
-   "Adventure"
+   "Adventure",
+   "Marvel"
   ],
   "url": "https://letterboxd.com/film/spider-man-2/",
   "poster": "assets/posters/spider-man-2.jpg"
@@ -2681,7 +3481,8 @@ window.LOG = [
   "genres": [
    "Sci-fi",
    "Action",
-   "Adventure"
+   "Adventure",
+   "Marvel"
   ],
   "url": "https://letterboxd.com/film/spider-man-3/",
   "poster": "assets/posters/spider-man-3.jpg"
@@ -2693,10 +3494,22 @@ window.LOG = [
    "Animation",
    "Sci-fi",
    "Adventure",
-   "Action"
+   "Marvel"
   ],
   "url": "https://letterboxd.com/film/spider-man-across-the-spider-verse/",
   "poster": "assets/posters/spider-man-across-the-spider-verse.jpg"
+ },
+ {
+  "title": "Spider-Man: Brand New Day",
+  "year": 2026,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/spider-man-brand-new-day/",
+  "poster": "assets/posters/spider-man-brand-new-day-2026.jpg"
  },
  {
   "title": "Spider-Man: Far From Home",
@@ -2704,7 +3517,8 @@ window.LOG = [
   "genres": [
    "Sci-fi",
    "Adventure",
-   "Action"
+   "Action",
+   "Marvel"
   ],
   "url": "https://letterboxd.com/film/spider-man-far-from-home/",
   "poster": "assets/posters/spider-man-far-from-home.jpg"
@@ -2715,10 +3529,23 @@ window.LOG = [
   "genres": [
    "Action",
    "Adventure",
-   "Sci-fi"
+   "Sci-fi",
+   "Marvel"
   ],
   "url": "https://letterboxd.com/film/spider-man-homecoming/",
   "poster": "assets/posters/spider-man-homecoming.jpg"
+ },
+ {
+  "title": "Spider-Man: Into the Spider-Verse",
+  "year": 2018,
+  "genres": [
+   "Adventure",
+   "Animation",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/spider-man-into-the-spider-verse/",
+  "poster": "assets/posters/spider-man-into-the-spider-verse-2018.jpg"
  },
  {
   "title": "Spider-Man: No Way Home",
@@ -2726,7 +3553,8 @@ window.LOG = [
   "genres": [
    "Adventure",
    "Action",
-   "Sci-fi"
+   "Sci-fi",
+   "Marvel"
   ],
   "url": "https://letterboxd.com/film/spider-man-no-way-home-2021/",
   "poster": "assets/posters/spider-man-no-way-home-2021.jpg"
@@ -2742,6 +3570,18 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/spirited-away/",
   "poster": "assets/posters/spirited-away.jpg"
+ },
+ {
+  "title": "Steel",
+  "year": 1997,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Fantasy",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/steel/",
+  "poster": "assets/posters/steel-1997.jpg"
  },
  {
   "title": "Stree",
@@ -2791,10 +3631,107 @@ window.LOG = [
   "genres": [
    "Action",
    "Adventure",
-   "Fantasy"
+   "Fantasy",
+   "DC"
   ],
   "url": "https://letterboxd.com/film/suicide-squad-2016/",
   "poster": "assets/posters/suicide-squad-2016.jpg"
+ },
+ {
+  "title": "Supergirl",
+  "year": 1984,
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Adventure",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/supergirl/",
+  "poster": "assets/posters/supergirl-1984.jpg"
+ },
+ {
+  "title": "Supergirl",
+  "year": 2026,
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Adventure",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/supergirl-2026/",
+  "poster": "assets/posters/supergirl-2026.jpg"
+ },
+ {
+  "title": "Superman",
+  "year": 1978,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science Fiction",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/superman/",
+  "poster": "assets/posters/superman-1978.jpg"
+ },
+ {
+  "title": "Superman",
+  "year": 2025,
+  "genres": [
+   "Science Fiction",
+   "Adventure",
+   "Action",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/superman-2025/",
+  "poster": "assets/posters/superman-2025.jpg"
+ },
+ {
+  "title": "Superman II",
+  "year": 1980,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science Fiction",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/superman-ii/",
+  "poster": "assets/posters/superman-ii-1980.jpg"
+ },
+ {
+  "title": "Superman III",
+  "year": 1983,
+  "genres": [
+   "Comedy",
+   "Adventure",
+   "Action",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/superman-iii/",
+  "poster": "assets/posters/superman-iii-1983.jpg"
+ },
+ {
+  "title": "Superman IV: The Quest for Peace",
+  "year": 1987,
+  "genres": [
+   "Adventure",
+   "Action",
+   "Science Fiction",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/superman-iv-the-quest-for-peace/",
+  "poster": "assets/posters/superman-iv-the-quest-for-peace-1987.jpg"
+ },
+ {
+  "title": "Superman Returns",
+  "year": 2006,
+  "genres": [
+   "Adventure",
+   "Action",
+   "Science Fiction",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/superman-returns/",
+  "poster": "assets/posters/superman-returns-2006.jpg"
  },
  {
   "title": "Suzume",
@@ -2916,7 +3853,8 @@ window.LOG = [
   "genres": [
    "Sci-fi",
    "Adventure",
-   "Action"
+   "Action",
+   "Marvel"
   ],
   "url": "https://letterboxd.com/film/the-amazing-spider-man-2012/",
   "poster": "assets/posters/the-amazing-spider-man-2012.jpg"
@@ -2927,7 +3865,8 @@ window.LOG = [
   "genres": [
    "Sci-fi",
    "Action",
-   "Adventure"
+   "Adventure",
+   "Marvel"
   ],
   "url": "https://letterboxd.com/film/the-amazing-spider-man-2/",
   "poster": "assets/posters/the-amazing-spider-man-2.jpg"
@@ -2953,6 +3892,30 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/the-angry-birds-movie-2/",
   "poster": "assets/posters/the-angry-birds-movie-2-2019.jpg"
+ },
+ {
+  "title": "The Avengers",
+  "year": 2012,
+  "genres": [
+   "Science Fiction",
+   "Adventure",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/the-avengers-2012/",
+  "poster": "assets/posters/the-avengers-2012.jpg"
+ },
+ {
+  "title": "The Batman",
+  "year": 2022,
+  "genres": [
+   "Crime",
+   "Mystery",
+   "Thriller",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/the-batman/",
+  "poster": "assets/posters/the-batman-2022.jpg"
  },
  {
   "title": "The Chronicles of Narnia: Prince Caspian",
@@ -2988,6 +3951,30 @@ window.LOG = [
   "poster": "assets/posters/the-chronicles-of-narnia-the-voyage-of-the-dawn-treader.jpg"
  },
  {
+  "title": "The Dark Knight",
+  "year": 2008,
+  "genres": [
+   "Thriller",
+   "Action",
+   "Crime",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/the-dark-knight/",
+  "poster": "assets/posters/the-dark-knight-2008.jpg"
+ },
+ {
+  "title": "The Dark Knight Rises",
+  "year": 2012,
+  "genres": [
+   "Thriller",
+   "Crime",
+   "Action",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/the-dark-knight-rises/",
+  "poster": "assets/posters/the-dark-knight-rises-2012.jpg"
+ },
+ {
   "title": "The Dictator",
   "year": 2012,
   "genres": [
@@ -3006,6 +3993,30 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/the-drama/",
   "poster": "assets/posters/the-drama.jpg"
+ },
+ {
+  "title": "The Fantastic 4: First Steps",
+  "year": 2025,
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/the-fantastic-4-first-steps/",
+  "poster": "assets/posters/the-fantastic-4-first-steps-2025.jpg"
+ },
+ {
+  "title": "The Flash",
+  "year": 2023,
+  "genres": [
+   "Adventure",
+   "Action",
+   "Science Fiction",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/the-flash/",
+  "poster": "assets/posters/the-flash-2023.jpg"
  },
  {
   "title": "The Girlfriend",
@@ -3070,6 +4081,18 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/the-housemaid-2025/",
   "poster": "assets/posters/the-housemaid-2025.jpg"
+ },
+ {
+  "title": "The Incredible Hulk",
+  "year": 2008,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/the-incredible-hulk/",
+  "poster": "assets/posters/the-incredible-hulk-2008.jpg"
  },
  {
   "title": "The Incredibles",
@@ -3179,6 +4202,29 @@ window.LOG = [
   "poster": "assets/posters/the-lunchbox.jpg"
  },
  {
+  "title": "The Marvels",
+  "year": 2023,
+  "genres": [
+   "Science Fiction",
+   "Adventure",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/the-marvels/",
+  "poster": "assets/posters/the-marvels-2023.jpg"
+ },
+ {
+  "title": "The New Mutants",
+  "year": 2020,
+  "genres": [
+   "Horror",
+   "Science Fiction",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/the-new-mutants/",
+  "poster": "assets/posters/the-new-mutants-2020.jpg"
+ },
+ {
   "title": "The Odyssey",
   "year": 2026,
   "genres": [
@@ -3207,6 +4253,18 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/the-perfect-date-2019/",
   "poster": "assets/posters/the-perfect-date-2019.jpg"
+ },
+ {
+  "title": "The Punisher",
+  "year": 2004,
+  "genres": [
+   "Crime",
+   "Action",
+   "Drama",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/the-punisher-2004/",
+  "poster": "assets/posters/the-punisher-2004.jpg"
  },
  {
   "title": "The Sabarmati Report",
@@ -3281,7 +4339,8 @@ window.LOG = [
   "genres": [
    "Action",
    "Comedy",
-   "Adventure"
+   "Adventure",
+   "DC"
   ],
   "url": "https://letterboxd.com/film/the-suicide-squad/",
   "poster": "assets/posters/the-suicide-squad.jpg"
@@ -3309,6 +4368,18 @@ window.LOG = [
   "poster": "assets/posters/the-wild-robot-2024.jpg"
  },
  {
+  "title": "The Wolverine",
+  "year": 2013,
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/the-wolverine/",
+  "poster": "assets/posters/the-wolverine-2013.jpg"
+ },
+ {
   "title": "They Call Him OG",
   "year": 2025,
   "genres": [
@@ -3329,16 +4400,52 @@ window.LOG = [
   "poster": "assets/posters/thoda-pyaar-thoda-magic.jpg"
  },
  {
+  "title": "Thor",
+  "year": 2011,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/thor/",
+  "poster": "assets/posters/thor-2011.jpg"
+ },
+ {
+  "title": "Thor: Love and Thunder",
+  "year": 2022,
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Comedy",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/thor-love-and-thunder/",
+  "poster": "assets/posters/thor-love-and-thunder-2022.jpg"
+ },
+ {
   "title": "Thor: Ragnarok",
   "year": 2017,
   "genres": [
    "Comedy",
    "Adventure",
    "Science Fiction",
-   "Action"
+   "Marvel"
   ],
   "url": "https://letterboxd.com/film/thor-ragnarok/",
   "poster": "assets/posters/thor-ragnarok.jpg"
+ },
+ {
+  "title": "Thor: The Dark World",
+  "year": 2013,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/thor-the-dark-world/",
+  "poster": "assets/posters/thor-the-dark-world-2013.jpg"
  },
  {
   "title": "Thrash",
@@ -3349,6 +4456,18 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/thrash/",
   "poster": "assets/posters/thrash.jpg"
+ },
+ {
+  "title": "Thunderbolts*",
+  "year": 2025,
+  "genres": [
+   "Science Fiction",
+   "Adventure",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/thunderbolts/",
+  "poster": "assets/posters/thunderbolts-2025.jpg"
  },
  {
   "title": "To All the Boys I've Loved Before",
@@ -3508,6 +4627,18 @@ window.LOG = [
   "poster": "assets/posters/undertone-2025.jpg"
  },
  {
+  "title": "V for Vendetta",
+  "year": 2005,
+  "genres": [
+   "Thriller",
+   "Science Fiction",
+   "Action",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/v-for-vendetta/",
+  "poster": "assets/posters/v-for-vendetta-2005.jpg"
+ },
+ {
   "title": "Veer-Zaara",
   "year": 2004,
   "genres": [
@@ -3516,6 +4647,53 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/veer-zaara/",
   "poster": "assets/posters/veer-zaara.jpg"
+ },
+ {
+  "title": "Venom",
+  "year": 2018,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/venom-2018/",
+  "poster": "assets/posters/venom-2018.jpg"
+ },
+ {
+  "title": "Venom: Let There Be Carnage",
+  "year": 2021,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/venom-let-there-be-carnage/",
+  "poster": "assets/posters/venom-let-there-be-carnage-2021.jpg"
+ },
+ {
+  "title": "Venom: The Last Dance",
+  "year": 2024,
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/venom-the-last-dance/",
+  "poster": "assets/posters/venom-the-last-dance-2024.jpg"
+ },
+ {
+  "title": "Watchmen",
+  "year": 2009,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Mystery",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/watchmen/",
+  "poster": "assets/posters/watchmen-2009.jpg"
  },
  {
   "title": "Weathering with You",
@@ -3562,6 +4740,30 @@ window.LOG = [
   "poster": "assets/posters/wild-wild-punjab.jpg"
  },
  {
+  "title": "Wonder Woman",
+  "year": 2017,
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Adventure",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/wonder-woman-2017/",
+  "poster": "assets/posters/wonder-woman-2017.jpg"
+ },
+ {
+  "title": "Wonder Woman 1984",
+  "year": 2020,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/wonder-woman-1984/",
+  "poster": "assets/posters/wonder-woman-1984-2020.jpg"
+ },
+ {
   "title": "Work It",
   "year": 2020,
   "genres": [
@@ -3570,6 +4772,90 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/work-it/",
   "poster": "assets/posters/work-it-2020.jpg"
+ },
+ {
+  "title": "X-Men",
+  "year": 2000,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/x-men/",
+  "poster": "assets/posters/x-men-2000.jpg"
+ },
+ {
+  "title": "X-Men Origins: Wolverine",
+  "year": 2009,
+  "genres": [
+   "Science Fiction",
+   "Adventure",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/x-men-origins-wolverine/",
+  "poster": "assets/posters/x-men-origins-wolverine-2009.jpg"
+ },
+ {
+  "title": "X-Men: Apocalypse",
+  "year": 2016,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Fantasy",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/x-men-apocalypse/",
+  "poster": "assets/posters/x-men-apocalypse-2016.jpg"
+ },
+ {
+  "title": "X-Men: Days of Future Past",
+  "year": 2014,
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/x-men-days-of-future-past/",
+  "poster": "assets/posters/x-men-days-of-future-past-2014.jpg"
+ },
+ {
+  "title": "X-Men: First Class",
+  "year": 2011,
+  "genres": [
+   "Science Fiction",
+   "Adventure",
+   "Action",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/x-men-first-class/",
+  "poster": "assets/posters/x-men-first-class-2011.jpg"
+ },
+ {
+  "title": "X-Men: The Last Stand",
+  "year": 2006,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/x-men-the-last-stand/",
+  "poster": "assets/posters/x-men-the-last-stand-2006.jpg"
+ },
+ {
+  "title": "X2",
+  "year": 2003,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure",
+   "Marvel"
+  ],
+  "url": "https://letterboxd.com/film/x2/",
+  "poster": "assets/posters/x2-2003.jpg"
  },
  {
   "title": "Yeh Dillagi",
@@ -3602,6 +4888,18 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/your-name/",
   "poster": "assets/posters/your-name-2016.jpg"
+ },
+ {
+  "title": "Zack Snyder's Justice League",
+  "year": 2021,
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Adventure",
+   "DC"
+  ],
+  "url": "https://letterboxd.com/film/zack-snyders-justice-league/",
+  "poster": "assets/posters/zack-snyder-s-justice-league-2021.jpg"
  },
  {
   "title": "Zathura: A Space Adventure",
