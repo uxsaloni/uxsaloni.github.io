@@ -13,6 +13,7 @@ import html
 import json
 import os
 import re
+import subprocess
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -206,6 +207,18 @@ def substack_image(url, name):
         src = "https://substackcdn.com/image/fetch/w_848,c_limit,f_jpg,q_80/" + urllib.request.quote(url, safe="")
         return save_image(src, f"assets/notes/{name}.jpg")
     except Exception as e:
+        print("  (substack resized image failed", e, "- trying the original)")
+    try:  # fall back to the original upload, shrunk to a jpg with macOS sips
+        rel = f"assets/notes/{name}.jpg"
+        path = os.path.join(ROOT, rel)
+        tmp = path + ".orig"
+        with open(tmp, "wb") as f:
+            f.write(get(url, binary=True))
+        subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "80",
+                        "--resampleWidth", "848", tmp, "--out", path], check=True, capture_output=True)
+        os.remove(tmp)
+        return rel
+    except Exception as e:
         print("  (substack image failed", e, ")")
         return ""
 
@@ -237,6 +250,8 @@ def sync_substack_notes():
             img = substack_image(pics[0]["imageUrl"], slugify(title))
             if img:
                 entry["image"] = img
+                if (pics[0].get("imageHeight") or 0) > 1.2 * (pics[0].get("imageWidth") or 1):
+                    entry["poster"] = True  # tall screenshots show as a portrait card
         entry.update({"excerpt": excerpt_from(list(reversed(body))), "body": body, "url": url})
         add_note(entry)
         notes_text = read_notes_text()
