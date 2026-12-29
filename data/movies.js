@@ -3411,6 +3411,17 @@ window.LOG = [
   "poster": "assets/posters/shazam-fury-of-the-gods-2023.jpg"
  },
  {
+  "title": "Sholay",
+  "year": 1975,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/sholay/",
+  "poster": "assets/posters/sholay-1975.jpg"
+ },
+ {
   "title": "Shrek",
   "year": 2001,
   "genres": [
