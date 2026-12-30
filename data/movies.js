@@ -1948,6 +1948,17 @@ window.LOG = [
   "poster": "assets/posters/i-feel-pretty.jpg"
  },
  {
+  "title": "I Hate Luv Storys",
+  "year": 2010,
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/i-hate-luv-storys/",
+  "poster": "assets/posters/i-hate-luv-storys-2010.jpg"
+ },
+ {
   "title": "Ice Age",
   "year": 2002,
   "genres": [
