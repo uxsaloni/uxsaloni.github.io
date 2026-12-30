@@ -377,6 +377,28 @@ window.LOG = [
   "poster": "assets/posters/bao-2018.jpg"
  },
  {
+  "title": "Barbie Fairytopia: Magic of the Rainbow",
+  "year": 2007,
+  "genres": [
+   "Family",
+   "Fantasy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/barbie-fairytopia-magic-of-the-rainbow/",
+  "poster": "assets/posters/barbie-fairytopia-magic-of-the-rainbow-2007.jpg"
+ },
+ {
+  "title": "Barbie Fairytopia: Mermaidia",
+  "year": 2006,
+  "genres": [
+   "Fantasy",
+   "Family",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/barbie-fairytopia-mermaidia/",
+  "poster": "assets/posters/barbie-fairytopia-mermaidia-2006.jpg"
+ },
+ {
   "title": "Barbie in the Pink Shoes",
   "year": 2013,
   "genres": [
@@ -395,6 +417,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/barbie-of-swan-lake/",
   "poster": "assets/posters/barbie-of-swan-lake-2003.jpg"
+ },
+ {
+  "title": "Barbie: Fairytopia",
+  "year": 2005,
+  "genres": [
+   "Animation",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/barbie-fairytopia/",
+  "poster": "assets/posters/barbie-fairytopia-2005.jpg"
  },
  {
   "title": "Barbie: Princess Charm School",
