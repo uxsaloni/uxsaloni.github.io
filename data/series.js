@@ -73,6 +73,17 @@ window.LOG = [
   "poster": "assets/posters/tv-breaking-bad.jpg"
  },
  {
+  "title": "Campus Diaries",
+  "year": 2022,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/search/Campus%20Diaries/",
+  "poster": "assets/posters/tv-campus-diaries.jpg"
+ },
+ {
   "title": "Chainsaw Man",
   "year": 2022,
   "genres": [
@@ -82,6 +93,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/search/Chainsaw%20Man/",
   "poster": "assets/posters/tv-chainsaw-man.jpg"
+ },
+ {
+  "title": "College Romance",
+  "year": 2018,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/search/College%20Romance/",
+  "poster": "assets/posters/tv-college-romance.jpg"
  },
  {
   "title": "Dark",
@@ -117,6 +139,16 @@ window.LOG = [
   "poster": "assets/posters/tv-demon-slayer.jpg"
  },
  {
+  "title": "Flames",
+  "year": 2018,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/search/Flames/",
+  "poster": "assets/posters/tv-flames.jpg"
+ },
+ {
   "title": "Game of Thrones",
   "year": 2011,
   "genres": [
@@ -147,6 +179,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/search/Gossip%20Girl/",
   "poster": "assets/posters/tv-gossip-girl.jpg"
+ },
+ {
+  "title": "Gullak",
+  "year": 2019,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/search/Gullak/",
+  "poster": "assets/posters/tv-gullak.jpg"
  },
  {
   "title": "Heeramandi",
@@ -416,6 +459,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/search/XO%2C%20Kitty/",
   "poster": "assets/posters/tv-xo-kitty.jpg"
+ },
+ {
+  "title": "Yeh Meri Family",
+  "year": 2018,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/search/Yeh%20Meri%20Family/",
+  "poster": "assets/posters/tv-yeh-meri-family.jpg"
  },
  {
   "title": "You",
