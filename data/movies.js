@@ -2684,6 +2684,27 @@ window.LOG = [
   "poster": "assets/posters/luv-ka-the-end.jpg"
  },
  {
+  "title": "M3GAN",
+  "year": 2022,
+  "genres": [
+   "Science Fiction",
+   "Horror"
+  ],
+  "url": "https://letterboxd.com/film/m3gan/",
+  "poster": "assets/posters/m3gan-2022.jpg"
+ },
+ {
+  "title": "M3GAN 2.0",
+  "year": 2025,
+  "genres": [
+   "Action",
+   "Thriller",
+   "Science Fiction"
+  ],
+  "url": "https://letterboxd.com/film/m3gan-20/",
+  "poster": "assets/posters/m3gan-20-2025.jpg"
+ },
+ {
   "title": "Maa Behen",
   "year": 2026,
   "genres": [
