@@ -4873,6 +4873,15 @@ window.LOG = [
   "poster": "assets/posters/thrash.jpg"
  },
  {
+  "title": "Three of Us",
+  "year": 2022,
+  "genres": [
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/three-of-us-2022/",
+  "poster": "assets/posters/three-of-us-2022.jpg"
+ },
+ {
   "title": "Thunderbolts*",
   "year": 2025,
   "genres": [
