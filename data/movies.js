@@ -3073,6 +3073,16 @@ window.LOG = [
   "poster": "assets/posters/minions-the-rise-of-gru-2022.jpg"
  },
  {
+  "title": "Miss Americana",
+  "year": 2020,
+  "genres": [
+   "Documentary",
+   "Music"
+  ],
+  "url": "https://letterboxd.com/film/miss-americana/",
+  "poster": "assets/posters/miss-americana-2020.jpg"
+ },
+ {
   "title": "Moana",
   "year": 2016,
   "genres": [
