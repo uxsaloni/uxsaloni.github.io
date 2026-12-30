@@ -1675,6 +1675,15 @@ window.LOG = [
   "poster": "assets/posters/gangubai-kathiawadi.jpg"
  },
  {
+  "title": "Garam Masala",
+  "year": 2005,
+  "genres": [
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/garam-masala/",
+  "poster": "assets/posters/garam-masala-2005.jpg"
+ },
+ {
   "title": "Ghost Rider",
   "year": 2007,
   "genres": [
@@ -1719,6 +1728,46 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/gold-2018/",
   "poster": "assets/posters/gold-2018.jpg"
+ },
+ {
+  "title": "Golmaal 3",
+  "year": 2010,
+  "genres": [
+   "Comedy",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/golmaal-3/",
+  "poster": "assets/posters/golmaal-3-2010.jpg"
+ },
+ {
+  "title": "Golmaal Again",
+  "year": 2017,
+  "genres": [
+   "Comedy",
+   "Horror",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/golmaal-again/",
+  "poster": "assets/posters/golmaal-again-2017.jpg"
+ },
+ {
+  "title": "Golmaal Returns",
+  "year": 2008,
+  "genres": [
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/golmaal-returns/",
+  "poster": "assets/posters/golmaal-returns-2008.jpg"
+ },
+ {
+  "title": "Golmaal: Fun Unlimited",
+  "year": 2006,
+  "genres": [
+   "Comedy",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/golmaal-fun-unlimited/",
+  "poster": "assets/posters/golmaal-fun-unlimited-2006.jpg"
  },
  {
   "title": "Gori Tere Pyaar Mein",
@@ -1946,6 +1995,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/her/",
   "poster": "assets/posters/her-2013.jpg"
+ },
+ {
+  "title": "Hera Pheri",
+  "year": 2000,
+  "genres": [
+   "Crime",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/hera-pheri/",
+  "poster": "assets/posters/hera-pheri-2000.jpg"
  },
  {
   "title": "HIT: The First Case",
@@ -2607,6 +2666,16 @@ window.LOG = [
   "poster": "assets/posters/kathal.jpg"
  },
  {
+  "title": "Khatta Meetha",
+  "year": 2010,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/khatta-meetha/",
+  "poster": "assets/posters/khatta-meetha-2010.jpg"
+ },
+ {
   "title": "Khel Khel Mein",
   "year": 2024,
   "genres": [
@@ -2648,6 +2717,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/kraven-the-hunter/",
   "poster": "assets/posters/kraven-the-hunter-2024.jpg"
+ },
+ {
+  "title": "Krishna Cottage",
+  "year": 2004,
+  "genres": [
+   "Mystery",
+   "Horror",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/krishna-cottage/",
+  "poster": "assets/posters/krishna-cottage-2004.jpg"
  },
  {
   "title": "Kuch Kuch Hota Hai",
@@ -3446,6 +3526,15 @@ window.LOG = [
   "poster": "assets/posters/phir-aayi-hasseen-dillruba.jpg"
  },
  {
+  "title": "Phir Hera Pheri",
+  "year": 2006,
+  "genres": [
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/phir-hera-pheri/",
+  "poster": "assets/posters/phir-hera-pheri-2006.jpg"
+ },
+ {
   "title": "Photograph",
   "year": 2019,
   "genres": [
@@ -3739,6 +3828,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/shazam-fury-of-the-gods/",
   "poster": "assets/posters/shazam-fury-of-the-gods-2023.jpg"
+ },
+ {
+  "title": "Shivaay",
+  "year": 2016,
+  "genres": [
+   "Adventure",
+   "Thriller",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/shivaay/",
+  "poster": "assets/posters/shivaay-2016.jpg"
  },
  {
   "title": "Sholay",
@@ -5159,6 +5259,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/weathering-with-you/",
   "poster": "assets/posters/weathering-with-you-2019.jpg"
+ },
+ {
+  "title": "Welcome",
+  "year": 2007,
+  "genres": [
+   "Comedy",
+   "Crime",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/welcome/",
+  "poster": "assets/posters/welcome-2007.jpg"
  },
  {
   "title": "Welcome Home",
