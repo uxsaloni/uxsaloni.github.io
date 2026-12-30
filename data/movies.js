@@ -2383,6 +2383,71 @@ window.LOG = [
   "poster": "assets/posters/jumbo-2-the-return-of-the-big-elephant-2011.jpg"
  },
  {
+  "title": "Jurassic Park",
+  "year": 1993,
+  "genres": [
+   "Science Fiction",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/jurassic-park/",
+  "poster": "assets/posters/jurassic-park-1993.jpg"
+ },
+ {
+  "title": "Jurassic Park III",
+  "year": 2001,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/jurassic-park-iii/",
+  "poster": "assets/posters/jurassic-park-iii-2001.jpg"
+ },
+ {
+  "title": "Jurassic World",
+  "year": 2015,
+  "genres": [
+   "Adventure",
+   "Thriller",
+   "Science Fiction"
+  ],
+  "url": "https://letterboxd.com/film/jurassic-world/",
+  "poster": "assets/posters/jurassic-world-2015.jpg"
+ },
+ {
+  "title": "Jurassic World Dominion",
+  "year": 2022,
+  "genres": [
+   "Thriller",
+   "Science Fiction",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/jurassic-world-dominion/",
+  "poster": "assets/posters/jurassic-world-dominion-2022.jpg"
+ },
+ {
+  "title": "Jurassic World Rebirth",
+  "year": 2025,
+  "genres": [
+   "Adventure",
+   "Science Fiction",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/jurassic-world-rebirth/",
+  "poster": "assets/posters/jurassic-world-rebirth-2025.jpg"
+ },
+ {
+  "title": "Jurassic World: Fallen Kingdom",
+  "year": 2018,
+  "genres": [
+   "Adventure",
+   "Science Fiction",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/jurassic-world-fallen-kingdom/",
+  "poster": "assets/posters/jurassic-world-fallen-kingdom-2018.jpg"
+ },
+ {
   "title": "Justice League",
   "year": 2017,
   "genres": [
@@ -4476,6 +4541,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/the-lord-of-the-rings-the-two-towers/",
   "poster": "assets/posters/the-lord-of-the-rings-the-two-towers.jpg"
+ },
+ {
+  "title": "The Lost World: Jurassic Park",
+  "year": 1997,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure"
+  ],
+  "url": "https://letterboxd.com/film/the-lost-world-jurassic-park/",
+  "poster": "assets/posters/the-lost-world-jurassic-park-1997.jpg"
  },
  {
   "title": "The Lunchbox",
