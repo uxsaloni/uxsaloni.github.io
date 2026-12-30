@@ -2768,6 +2768,17 @@ window.LOG = [
   "poster": "assets/posters/main-vaapas-aaunga.jpg"
  },
  {
+  "title": "Maleficent",
+  "year": 2014,
+  "genres": [
+   "Romance",
+   "Fantasy",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/maleficent/",
+  "poster": "assets/posters/maleficent-2014.jpg"
+ },
+ {
   "title": "Man of Steel",
   "year": 2013,
   "genres": [
@@ -3009,6 +3020,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/morbius/",
   "poster": "assets/posters/morbius-2022.jpg"
+ },
+ {
+  "title": "Mr. & Mrs. Smith",
+  "year": 2005,
+  "genres": [
+   "Drama",
+   "Thriller",
+   "Action"
+  ],
+  "url": "https://letterboxd.com/film/mr-mrs-smith-2005/",
+  "poster": "assets/posters/mr-mrs-smith-2005.jpg"
  },
  {
   "title": "Mrs. Chatterjee Vs Norway",
