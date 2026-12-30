@@ -2512,6 +2512,26 @@ window.LOG = [
   "poster": "assets/posters/kabhi-khushi-kabhie-gham.jpg"
  },
  {
+  "title": "Kahaani",
+  "year": 2012,
+  "genres": [
+   "Mystery",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/kahaani/",
+  "poster": "assets/posters/kahaani-2012.jpg"
+ },
+ {
+  "title": "Kahaani 2",
+  "year": 2016,
+  "genres": [
+   "Thriller",
+   "Mystery"
+  ],
+  "url": "https://letterboxd.com/film/kahaani-2/",
+  "poster": "assets/posters/kahaani-2-2016.jpg"
+ },
+ {
   "title": "Kalank",
   "year": 2019,
   "genres": [
