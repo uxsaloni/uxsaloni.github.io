@@ -7,6 +7,17 @@ window.LOG_SAMPLE = false;
 
 window.LOG = [
  {
+  "title": "(500) Days of Summer",
+  "year": 2009,
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/500-days-of-summer/",
+  "poster": "assets/posters/500-days-of-summer-2009.jpg"
+ },
+ {
   "title": "A Death in the Gunj",
   "year": 2016,
   "genres": [
@@ -26,6 +37,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/a-silent-voice-the-movie/",
   "poster": "assets/posters/a-silent-voice-2016.jpg"
+ },
+ {
+  "title": "A Simple Favor",
+  "year": 2018,
+  "genres": [
+   "Thriller",
+   "Mystery",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/a-simple-favor/",
+  "poster": "assets/posters/a-simple-favor-2018.jpg"
  },
  {
   "title": "A Whisker Away",
@@ -119,6 +141,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/ankur-arora-murder-case/",
   "poster": "assets/posters/ankur-arora-murder-case.jpg"
+ },
+ {
+  "title": "Another Simple Favor",
+  "year": 2025,
+  "genres": [
+   "Mystery",
+   "Comedy",
+   "Thriller"
+  ],
+  "url": "https://letterboxd.com/film/another-simple-favor/",
+  "poster": "assets/posters/another-simple-favor-2025.jpg"
  },
  {
   "title": "Ant-Man",
@@ -600,6 +633,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/blue-beetle/",
   "poster": "assets/posters/blue-beetle-2023.jpg"
+ },
+ {
+  "title": "Blue Valentine",
+  "year": 2010,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/blue-valentine/",
+  "poster": "assets/posters/blue-valentine-2010.jpg"
  },
  {
   "title": "Blurr",
@@ -1456,6 +1499,17 @@ window.LOG = [
   "poster": "assets/posters/english-vinglish.jpg"
  },
  {
+  "title": "Eternal Sunshine of the Spotless Mind",
+  "year": 2004,
+  "genres": [
+   "Science Fiction",
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/eternal-sunshine-of-the-spotless-mind/",
+  "poster": "assets/posters/eternal-sunshine-of-the-spotless-mind-2004.jpg"
+ },
+ {
   "title": "Eternals",
   "year": 2021,
   "genres": [
@@ -1851,6 +1905,17 @@ window.LOG = [
   "poster": "assets/posters/haseen-dillruba.jpg"
  },
  {
+  "title": "Her",
+  "year": 2013,
+  "genres": [
+   "Science Fiction",
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/her/",
+  "poster": "assets/posters/her-2013.jpg"
+ },
+ {
   "title": "HIT: The First Case",
   "year": 2022,
   "genres": [
@@ -2143,6 +2208,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/ishaqzaade/",
   "poster": "assets/posters/ishaqzaade-2012.jpg"
+ },
+ {
+  "title": "It Ends with Us",
+  "year": 2024,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/it-ends-with-us/",
+  "poster": "assets/posters/it-ends-with-us-2024.jpg"
  },
  {
   "title": "Ittefaq",
@@ -2481,6 +2556,17 @@ window.LOG = [
   "poster": "assets/posters/kuch-naa-kaho.jpg"
  },
  {
+  "title": "La La Land",
+  "year": 2016,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/la-la-land/",
+  "poster": "assets/posters/la-la-land-2016.jpg"
+ },
+ {
   "title": "Laapataa Ladies",
   "year": 2023,
   "genres": [
@@ -2724,6 +2810,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/margarita-with-a-straw/",
   "poster": "assets/posters/margarita-with-a-straw.jpg"
+ },
+ {
+  "title": "Me Before You",
+  "year": 2016,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/me-before-you/",
+  "poster": "assets/posters/me-before-you-2016.jpg"
  },
  {
   "title": "Men in Black",
@@ -3912,6 +4008,17 @@ window.LOG = [
   "poster": "assets/posters/the-adam-project.jpg"
  },
  {
+  "title": "The Age of Adaline",
+  "year": 2015,
+  "genres": [
+   "Drama",
+   "Fantasy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/the-age-of-adaline/",
+  "poster": "assets/posters/the-age-of-adaline-2015.jpg"
+ },
+ {
   "title": "The Amazing Spider-Man",
   "year": 2012,
   "genres": [
@@ -4015,6 +4122,17 @@ window.LOG = [
   "poster": "assets/posters/the-chronicles-of-narnia-the-voyage-of-the-dawn-treader.jpg"
  },
  {
+  "title": "The Curious Case of Benjamin Button",
+  "year": 2008,
+  "genres": [
+   "Drama",
+   "Romance",
+   "Fantasy"
+  ],
+  "url": "https://letterboxd.com/film/the-curious-case-of-benjamin-button/",
+  "poster": "assets/posters/the-curious-case-of-benjamin-button-2008.jpg"
+ },
+ {
   "title": "The Dark Knight",
   "year": 2008,
   "genres": [
@@ -4069,6 +4187,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/the-fantastic-4-first-steps/",
   "poster": "assets/posters/the-fantastic-4-first-steps-2025.jpg"
+ },
+ {
+  "title": "The Fault in Our Stars",
+  "year": 2014,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/the-fault-in-our-stars/",
+  "poster": "assets/posters/the-fault-in-our-stars-2014.jpg"
  },
  {
   "title": "The Flash",
@@ -4191,6 +4319,36 @@ window.LOG = [
   "poster": "assets/posters/the-jungle-book-1967.jpg"
  },
  {
+  "title": "The Kissing Booth",
+  "year": 2018,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/the-kissing-booth/",
+  "poster": "assets/posters/the-kissing-booth-2018.jpg"
+ },
+ {
+  "title": "The Kissing Booth 2",
+  "year": 2020,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/the-kissing-booth-2/",
+  "poster": "assets/posters/the-kissing-booth-2-2020.jpg"
+ },
+ {
+  "title": "The Kissing Booth 3",
+  "year": 2021,
+  "genres": [
+   "Romance",
+   "Comedy"
+  ],
+  "url": "https://letterboxd.com/film/the-kissing-booth-3/",
+  "poster": "assets/posters/the-kissing-booth-3-2021.jpg"
+ },
+ {
   "title": "The Last House",
   "year": 2026,
   "genres": [
@@ -4287,6 +4445,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/the-new-mutants/",
   "poster": "assets/posters/the-new-mutants-2020.jpg"
+ },
+ {
+  "title": "The Notebook",
+  "year": 2004,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/the-notebook/",
+  "poster": "assets/posters/the-notebook-2004.jpg"
  },
  {
   "title": "The Odyssey",
