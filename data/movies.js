@@ -2631,6 +2631,17 @@ window.LOG = [
   "poster": "assets/posters/logan-2017.jpg"
  },
  {
+  "title": "Love & Other Drugs",
+  "year": 2010,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "url": "https://letterboxd.com/film/love-other-drugs/",
+  "poster": "assets/posters/love-other-drugs-2010.jpg"
+ },
+ {
   "title": "Luck by Chance",
   "year": 2009,
   "genres": [
@@ -4157,6 +4168,16 @@ window.LOG = [
   "poster": "assets/posters/the-dark-knight-rises-2012.jpg"
  },
  {
+  "title": "The Devil Wears Prada",
+  "year": 2006,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/the-devil-wears-prada/",
+  "poster": "assets/posters/the-devil-wears-prada-2006.jpg"
+ },
+ {
   "title": "The Dictator",
   "year": 2012,
   "genres": [
@@ -4485,6 +4506,17 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/the-perfect-date-2019/",
   "poster": "assets/posters/the-perfect-date-2019.jpg"
+ },
+ {
+  "title": "The Princess Diaries",
+  "year": 2001,
+  "genres": [
+   "Comedy",
+   "Romance",
+   "Family"
+  ],
+  "url": "https://letterboxd.com/film/the-princess-diaries/",
+  "poster": "assets/posters/the-princess-diaries-2001.jpg"
  },
  {
   "title": "The Punisher",
@@ -5004,6 +5036,16 @@ window.LOG = [
   ],
   "url": "https://letterboxd.com/film/work-it/",
   "poster": "assets/posters/work-it-2020.jpg"
+ },
+ {
+  "title": "Wuthering Heights",
+  "year": 2026,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/wuthering-heights-2026/",
+  "poster": "assets/posters/wuthering-heights-2026.jpg"
  },
  {
   "title": "X-Men",
