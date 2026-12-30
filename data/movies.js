@@ -2135,6 +2135,17 @@ window.LOG = [
   "poster": "assets/posters/jaane-jaan.jpg"
  },
  {
+  "title": "Jaane Tu... Ya Jaane Na",
+  "year": 2008,
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "url": "https://letterboxd.com/film/jaane-tu-ya-jaane-na/",
+  "poster": "assets/posters/jaane-tu-ya-jaane-na-2008.jpg"
+ },
+ {
   "title": "Jab Tak Hai Jaan",
   "year": 2012,
   "genres": [
